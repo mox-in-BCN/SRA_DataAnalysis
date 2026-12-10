@@ -290,6 +290,9 @@ The international benchmark is the IMF’s **Sugar No. 11, World** series distri
 
 ### Calendar alignment and regional averages
 
+The **URC-Negros average** gives equal weight to reporting URC mills on Negros each month. SONEDCO and URSUMCO are included throughout the study window. La Carlota enters in October 2020, the first full month after the acquisition closed. Tolong exits in January 2021, the month URC disclosed that it executed the sale. The benchmark can move as ownership and reporting coverage change. [URC 2022 Definitive Information Statement](https://www.urc.com.ph/uploads/downloadables/2022/04/URC%202022%20Definitive%20Information%20Statement.pdf#page=153)
+
+
 Use calendar month as the join key. A month with one world quote retains that value. If the source contains multiple dated quotes in a month, take the arithmetic mean of its available positive daily values before calculating a change. The audit reports how often aggregation was necessary. A missing month stays missing. For domestic benchmarks, first give each mill one monthly price and then average across reporting mills. **Negros** includes the 13 sampled mills on Negros, including La Carlota. The paper’s mill directory places OPTION MPC in Sagay City, Negros Occidental, consistent with its SAGAY_DANAO district in the workbook. Both this report and the exploratory notebook use the mill locations in `03_data/mill_regions.csv`. **Philippines** includes every reporting mill in the panel, including Negros. These are descriptive, overlapping averages weighted equally across mills. The regression continues to use individual mill prices and the nine comparison mills defined above.
 
 ```{r world-data}
@@ -317,12 +320,19 @@ monthly_mean <- function(data, label) {
     summarise(level = mean_obs(price), mills = sum(!is.na(price)), .groups = "drop") |>
     mutate(series = label)
 }
-series_names <- c("World No. 11", "La Carlota", "Negros average", "Philippine average")
+# Use monthly membership based on the La Carlota closing and Tolong sale.
+urc_negros <- panel |>
+  filter(mill %in% c("URC_SONEDCO", "URC_URSUMCO") |
+           (mill == "TOLONG" & date < as.Date("2021-01-01")) |
+           (mill == target & date >= closing))
+series_names <- c("World No. 11", "La Carlota", "Negros average", "Philippine average",
+                  "URC-Negros average")
 levels <- bind_rows(transmute(world_window, date, level = world, mills = NA_integer_,
                               series = series_names[1]),
                     monthly_mean(filter(local, lc == 1), series_names[2]),
                     monthly_mean(filter(panel, SRA_REGION == "Negros"), series_names[3]),
-                    monthly_mean(panel, series_names[4])) |>
+                    monthly_mean(panel, series_names[4]),
+                    monthly_mean(urc_negros, series_names[5])) |>
   complete(series = series_names, date = months) |> mutate(series = factor(series, series_names)) |>
   arrange(series, date)
 base_month <- levels |> group_by(date) |> summarise(common = all(!is.na(level)), .groups = "drop") |>
@@ -352,15 +362,15 @@ ggplot(comparison, aes(date, change)) +
   facet_wrap(~series, ncol = 2) + labs(x = NULL, y = "Change from previous month (%)")
 ```
 
-```{r comparative-index, fig.cap="Cumulative movement from the first common observed month. Each series starts at 100 on that date."}
+```{r comparative-index, fig.cap="Cumulative movement from the first common observed month. La Carlota enters the URC-Negros average in October 2020."}
 ggplot(comparison, aes(date, index, colour = series)) +
   geom_hline(yintercept = 100, colour = "grey75") + markers +
   geom_line(linewidth = 0.75, na.rm = TRUE) + geom_point(size = 0.8, na.rm = TRUE) +
-  scale_colour_manual(values = c("#222222", "#bd5130", "#007c74", "#5675ae")) +
+  scale_colour_manual(values = c("#222222", "#bd5130", "#007c74", "#5675ae", "#875293")) +
   labs(x = NULL, y = paste0("Index (", format(base_month, "%b %Y"), " = 100)"), colour = NULL)
 ```
 
-The index shows how far each price has moved from the common base when reporting resumes. During the 2022–23 crop year, La Carlota reached an index of **`r fmt(max(comparison$index[comparison$series == "La Carlota" & between(comparison$date, as.Date("2022-09-01"), as.Date("2023-08-01"))], na.rm = TRUE), 0)`**. Across those same La Carlota reporting months, the world index peaked at **`r fmt(max(comparison$index[comparison$series == "World No. 11" & comparison$date %in% local$date[local$lc == 1 & local$crop == 2022 & !is.na(local$price)]]), 0)`**. These are peaks over a common set of months and may occur on different dates. Monthly percentage changes require an observed price in two consecutive months. Regional averages can also change when the set of reporting mills changes. Neither regional series is used as an untreated counterfactual.
+The index shows how far each price has moved from the common base when reporting resumes. During the 2022–23 crop year, La Carlota reached an index of **`r fmt(max(comparison$index[comparison$series == "La Carlota" & between(comparison$date, as.Date("2022-09-01"), as.Date("2023-08-01"))], na.rm = TRUE), 0)`**. Across those same La Carlota reporting months, the world index peaked at **`r fmt(max(comparison$index[comparison$series == "World No. 11" & comparison$date %in% local$date[local$lc == 1 & local$crop == 2022 & !is.na(local$price)]]), 0)`**. These are peaks over a common set of months and may occur on different dates. Monthly percentage changes require an observed price in two consecutive months. Regional averages can also change when the set of reporting mills changes. The regional and ownership-group series are descriptive.
 
 ### Does differential exposure to world prices explain the closing-date estimate?
 

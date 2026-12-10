@@ -343,6 +343,14 @@ points.
 
 ### Calendar alignment and regional averages
 
+The **URC-Negros average** gives equal weight to reporting URC mills on
+Negros each month. SONEDCO and URSUMCO are included throughout the study
+window. La Carlota enters in October 2020, the first full month after
+the acquisition closed. Tolong exits in January 2021, the month URC
+disclosed that it executed the sale. The benchmark can move as ownership
+and reporting coverage change. [URC 2022 Definitive Information
+Statement](https://www.urc.com.ph/uploads/downloadables/2022/04/URC%202022%20Definitive%20Information%20Statement.pdf#page=153)
+
 Use calendar month as the join key. A month with one world quote retains
 that value. If the source contains multiple dated quotes in a month,
 take the arithmetic mean of its available positive daily values before
@@ -371,6 +379,7 @@ World price coverage within the study window
 | La Carlota         |                57 |                  50 |                    1 |                    1 |
 | Negros average     |                75 |                  70 |                    1 |                   13 |
 | Philippine average |                75 |                  70 |                    1 |                   27 |
+| URC-Negros average |                64 |                  57 |                    1 |                    3 |
 
 Benchmark coverage. ¹Among months with a price. Mill counts apply to
 domestic series.
@@ -397,10 +406,10 @@ current or previous months have no point.
 
 <div class="figure" style="text-align: center">
 
-<img src="figures/urc_rhi/comparative-index-1.png" alt="Cumulative movement from the first common observed month. Each series starts at 100 on that date."  />
+<img src="figures/urc_rhi/comparative-index-1.png" alt="Cumulative movement from the first common observed month. La Carlota enters the URC-Negros average in October 2020."  />
 <p class="caption">
-Cumulative movement from the first common observed month. Each series
-starts at 100 on that date.
+Cumulative movement from the first common observed month. La Carlota
+enters the URC-Negros average in October 2020.
 </p>
 
 </div>
@@ -411,8 +420,8 @@ index of **215**. Across those same La Carlota reporting months, the
 world index peaked at **228**. These are peaks over a common set of
 months and may occur on different dates. Monthly percentage changes
 require an observed price in two consecutive months. Regional averages
-can also change when the set of reporting mills changes. Neither
-regional series is used as an untreated counterfactual.
+can also change when the set of reporting mills changes. The regional
+and ownership-group series are descriptive.
 
 ### Does differential exposure to world prices explain the closing-date estimate?
 
