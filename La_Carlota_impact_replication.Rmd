@@ -1,0 +1,350 @@
+---
+title: "La Carlota and the price of domestic raw sugar"
+subtitle: "Replication of the October 2026 empirical assessment and sensitivity to world sugar prices"
+output:
+  html_document:
+    toc: true
+    toc_depth: 2
+    code_folding: hide
+    fig_caption: true
+---
+
+```{r setup, include=FALSE}
+library(readxl)
+library(dplyr)
+library(tidyr)
+library(ggplot2)
+library(fixest)
+knitr::opts_chunk$set(echo = TRUE, message = FALSE, fig.width = 9, fig.height = 4.6,
+                      dpi = 120, fig.align = "center")
+theme_set(theme_minimal(base_size = 12) + theme(legend.position = "bottom",
+          panel.grid.minor = element_blank(), plot.title.position = "plot"))
+tab <- function(x, caption, digits = 3) knitr::kable(x, caption = caption, digits = digits,
+                                                      row.names = FALSE, format.args = list(big.mark = ","))
+fmt <- function(x, digits = 2) formatC(x, format = "f", digits = digits)
+pct <- function(b) 100 * expm1(b)
+percent <- function(x) paste0(fmt(x), "%")
+start <- as.Date("2018-09-01")
+end <- as.Date("2025-08-01")
+closing <- as.Date("2020-10-01")
+announce <- as.Date("2020-06-01")
+stable <- as.Date("2021-02-01")
+months <- seq(start, end, by = "month")
+month_id <- function(x) as.integer(format(x, "%Y")) * 12L + as.integer(format(x, "%m"))
+month_start <- function(x) as.Date(format(as.Date(x), "%Y-%m-01"))
+controls <- c("FIRST_FARMERS", "HAWAIIAN_PH", "VICTORIAS", "LOPEZ", "SAGAY", "BISCOM")
+target <- "LA_CARLOTA"
+broad_controls <- c(controls, "BAIS", "HDJ_BAYAWAN")
+negros <- c(target, broad_controls, "TOLONG", "URC_SONEDCO", "URC_URSUMCO", "OPTION_MPC")
+mill_names <- c("First Farmers", "Hawaiian-Philippine", "Victorias", "Lopez", "Sagay", "BISCOM")
+sra_file <- "03_data/Sugar price data_consolidated_as of 24Sep2026.xlsx"
+world_file <- "03_data/PSUGAISAUSDM.xlsx"
+mean_obs <- function(x) if (all(is.na(x))) NA_real_ else mean(x, na.rm = TRUE)
+```
+
+## Question and counterfactual
+
+Did La Carlota’s Class B warehouse price change after URC acquired the milling assets on 30 September 2020, relative to what comparable mills experienced? The outcome is the reported price of domestic raw sugar in pesos per 50-kg bag (LKg). A change in this price alone cannot establish how milling fees, planters’ net receipts, or retail sugar prices changed.
+
+The preferred counterfactual uses First Farmers, Hawaiian-Philippine, Victorias, Lopez, Sagay and BISCOM in Negros Occidental. These mills face many of the same seasonal and regional shocks as La Carlota. A causal interpretation requires that their prices would have moved in parallel in the absence of the acquisition and that the acquisition did not materially influence the controls’ prices. Local competitive responses could violate the second assumption. The wider comparison adds Bais and HDJ Bayawan, holding the September 2018 start fixed.
+
+## Data and price coverage
+
+The SRA workbook supplies one monthly average for each observed mill and month. The analysis uses `classB_newPrice_ave` on the **Consolidated as of 22Sep2026** sheet. It retains positive prices, leaves unreported months missing, and gives each reporting mill-month equal weight. All windows use calendar months. September–August crop years are used only for the descriptive table.
+
+```{r domestic-data}
+panel <- read_excel(sra_file, sheet = "Consolidated as of 22Sep2026") |>
+  transmute(mill = MILLER, district = `MILL DISTRICT`, date = month_start(MILL_DATE),
+            price = as.numeric(classB_newPrice_ave), area = as.numeric(area_harvested),
+            cane = as.numeric(cane_production)) |>
+  filter(between(date, start, end)) |>
+  mutate(price = if_else(is.finite(price) & price > 0, price, NA_real_),
+         lp = log(price), lc = as.integer(mill == target), post = date >= closing,
+         did = lc * post, event = month_id(date) - month_id(closing),
+         year = as.integer(format(date, "%Y")),
+         crop = year - as.integer(as.integer(format(date, "%m")) < 9L)) |>
+  arrange(mill, date)
+stopifnot(!anyDuplicated(panel[c("mill", "date")]), all(negros %in% panel$mill))
+local <- filter(panel, mill %in% c(target, controls))
+broad <- filter(panel, mill %in% c(target, broad_controls))
+coverage <- expand_grid(mill = c(target, controls), date = months) |>
+  left_join(select(local, mill, date, price), by = c("mill", "date")) |>
+  mutate(Group = if_else(mill == target, "La Carlota", "Six comparison mills"),
+         Period = if_else(date < closing, "Before October 2020", "October 2020 onward")) |>
+  group_by(Group, Period) |>
+  summarise(Potential = n(), Observed = sum(!is.na(price)), Mean = mean_obs(price),
+            SD = sd(price, na.rm = TRUE), .groups = "drop")
+tab(coverage, "Price coverage and dispersion (PHP per LKg)", 2)
+```
+
+Of `r sum(coverage$Potential)` potential observations, `r sum(coverage$Observed)` have a price. The pre/post means pool observed mill-months. Changes in those means reflect both market-wide price movements and differences in which mills report.
+
+```{r crop-years}
+crop_prices <- local |>
+  mutate(group = if_else(lc == 1, "La Carlota", "Six controls")) |>
+  group_by(crop, group) |> summarise(value = mean_obs(price), .groups = "drop") |>
+  pivot_wider(names_from = group, values_from = value) |>
+  transmute(`Crop year` = paste(crop, crop + 1L, sep = "–"),
+            `La Carlota`, `Six controls`, `Gap (%)` = 100 * (`La Carlota` / `Six controls` - 1))
+tab(crop_prices, "Crop-year mean Class B prices and La Carlota’s percentage gap", c(0, 0, 0, 1))
+```
+
+```{r local-figure, fig.cap="Class B warehouse prices. Points mark observed monthly means. Gaps indicate missing prices."}
+local_month <- local |>
+  mutate(group = if_else(lc == 1, "La Carlota", "Six local controls")) |>
+  group_by(date, group) |> summarise(price = mean_obs(price), .groups = "drop") |>
+  complete(date = months, group)
+markers <- list(geom_vline(xintercept = announce, linetype = "dotted", colour = "grey45"),
+                geom_vline(xintercept = closing, linetype = "dashed", colour = "grey35"))
+ggplot(local_month, aes(date, price, colour = group)) +
+  markers + geom_line(na.rm = TRUE) + geom_point(size = 1, na.rm = TRUE) +
+  labs(x = NULL, y = "PHP per LKg", colour = NULL,
+       subtitle = "June 2020 announcement (dotted) and October 2020 first post-closing month (dashed)")
+```
+
+For 2023–24 the gap is `r fmt(crop_prices[["Gap (%)"]][6], 1)`% when calculated before rounding. Using the two displayed whole-peso means gives `r fmt(100 * (round(crop_prices[["La Carlota"]][6]) / round(crop_prices[["Six controls"]][6]) - 1), 1)`%, which explains the difference from the paper’s crop-year table.
+
+Both groups experienced a sharp increase in 2022–23. Month-year fixed effects allow every calendar month its own common price shock. The regression asks whether La Carlota’s position relative to the controls changed within those market conditions.
+
+## Event study and identification
+
+With October 2020 as event month zero, estimate
+$$\log P_{it}=\alpha_i+\lambda_t+\sum_{k\ne-5}\beta_k\,LC_i\,1(t-t_0=k)+\epsilon_{it}.$$
+The omitted month, May 2020 ($k=-5$), is the last observed La Carlota price before closing. The plotted window runs from 25 months before to 24 months after October 2020. Missing point estimates represent months without identifying variation. The bars are pointwise 95% confidence intervals, clustered by mill district. The local comparison has only seven districts and one treated mill, so the intervals and tests warrant caution.
+
+```{r event-study, fig.height=6.4, fig.cap="La Carlota’s relative log price against two control groups. The vertical line marks October 2020."}
+fit <- function(formula, data) feols(formula, data = data, vcov = ~district,
+                                     fixef.rm = "singleton", notes = FALSE)
+event_fit <- function(data) fit(lp ~ i(event, lc, ref = -5) | mill + date,
+                                filter(data, between(event, -25L, 24L)))
+es <- list("Six Negros Occidental controls" = event_fit(local),
+           "Broader Negros controls" = event_fit(broad))
+event_points <- function(model, label) {
+  ci <- confint(model)
+  tibble(group = label, k = as.integer(sub("^event::(-?[0-9]+):lc$", "\\1", names(coef(model)))),
+         b = unname(coef(model)), lower = ci[, 1], upper = ci[, 2])
+}
+points <- bind_rows(Map(event_points, es, names(es)))
+ggplot(points, aes(k, b)) +
+  geom_hline(yintercept = 0, colour = "grey65") + geom_vline(xintercept = 0, linetype = 2) +
+  geom_linerange(aes(ymin = lower, ymax = upper), colour = "#34627b") +
+  geom_point(size = 1.6) + facet_wrap(~group, ncol = 1) +
+  scale_x_continuous(breaks = seq(-24, 24, 6)) +
+  labs(x = "Months relative to October 2020", y = "Log-price gap relative to May 2020")
+```
+
+In April 2020, the relative log-price difference from May was `r fmt(coef(es[[1]])["event::-6:lc"], 3)` using the preferred controls and `r fmt(coef(es[[2]])["event::-6:lc"], 3)` using the broader group. Planning for the acquisition and the early pandemic overlap this period. The June–September reporting gap prevents the event study from locating a change at the announcement or closing.
+
+```{r short-pretrend}
+early <- local |> filter(date <= as.Date("2019-01-01")) |>
+  mutate(t = month_id(date) - month_id(start))
+slope <- fit(lp ~ lc:t | mill + date, early)
+monthly_pre <- fit(lp ~ i(t, lc, ref = 0) | mill + date, early)
+joint <- wald(monthly_pre, keep = "^t::", print = FALSE)
+tab(tibble(Diagnostic = c(sprintf("Joint monthly differences, F(%d, %d)", joint$df1, joint$df2),
+                          "Differential linear trend (log points/month)"),
+           Estimate = c(joint$stat, coef(slope)[1]), `p-value` = c(joint$p, pvalue(slope)[1])),
+    "Pre-prohibition checks, September 2018–January 2019", c(0, 4, 3))
+```
+
+The joint test compares the four monthly gaps with September 2018. The linear test asks whether the gap drifted over the same five months. This short window provides limited power to detect divergence and does not cover the subsequent strategic and planning periods.
+
+## Average post-closing difference
+
+The main model is $\log P_{it}=\alpha_i+\lambda_t+\beta(LC_i\times Post_t)+\epsilon_{it}$, where $Post_t$ begins in October 2020. The relative percentage change is $100[\exp(\beta)-1]$. All price regressions use mill and calendar month-year fixed effects, district-clustered inference and the same singleton-removal convention as the paper’s reported estimation counts.
+
+```{r closing-models}
+did_fit <- function(data) fit(lp ~ did | mill + date, data)
+early_stable <- function(data) filter(data, date <= as.Date("2019-01-01") | date >= stable)
+timing_models <- list(
+  "Six local controls" = did_fit(local),
+  "Broader Negros, matched start" = did_fit(broad),
+  "Exclude June 2020–January 2021" = did_fit(filter(local, date < announce | date >= stable)),
+  "Early vs stable post, local" = did_fit(early_stable(local)),
+  "Early vs stable post, broader" = did_fit(early_stable(broad))
+)
+row_result <- function(model, label, term = "did") {
+  ct <- coeftable(model)
+  ci <- confint(model, parm = term)
+  tibble(Specification = label, Beta = unname(ct[term, 1]), SE = unname(ct[term, 2]),
+         `Change (%)` = pct(Beta), `Lower 95% (%)` = pct(ci[1, 1]),
+         `Upper 95% (%)` = pct(ci[1, 2]), `p-value` = unname(ct[term, 4]), N = nobs(model))
+}
+model_rows <- function(models) bind_rows(Map(row_result, models, names(models)))
+show_results <- function(x, caption) tab(x, caption, c(0, 4, 4, 2, 2, 2, 3, 0))
+timing <- model_rows(timing_models)
+show_results(timing, "Post-closing and alternative timing estimates")
+```
+
+The preferred estimate is **`r percent(timing[["Change (%)"]][1])`** (district-clustered $p=$ `r fmt(timing[["p-value"]][1],3)`). The preferred regression uses `r timing$N[1]` observations from `r sum(coverage$Observed)` reported prices. A month with only one reporting mill provides no within-month comparison. Broadening the controls gives `r percent(timing[["Change (%)"]][2])`. Removing the announcement and immediate integration interval gives `r percent(timing[["Change (%)"]][3])`. The early-versus-stable estimates also include any change in the gap between early 2019 and closing.
+
+```{r phase-model}
+phases <- local |> filter(date != as.Date("2019-02-01")) |>
+  mutate(phase = case_when(date < as.Date("2019-03-01") ~ "Reference",
+                           date < as.Date("2020-03-01") ~ "Strategic",
+                           date < announce ~ "Planning", date < closing ~ "Announcement",
+                           date < stable ~ "Transition", TRUE ~ "Stable"))
+phase_model <- fit(lp ~ i(phase, lc, ref = "Reference") | mill + date, phases)
+phase_keys <- c("Strategic", "Planning", "Announcement", "Transition", "Stable")
+phase_labels <- c("March 2019–February 2020", "March–May 2020", "June–September 2020",
+                  "October 2020–January 2021", "February 2021 onward")
+phase_table <- tibble(Phase = paste(phase_keys, phase_labels, sep = ", "),
+                      `La Carlota price months` = vapply(phase_keys, function(k)
+                        sum(phases$phase == k & phases$lc == 1 & !is.na(phases$price)), integer(1)),
+                      `Relative difference (%)` = unname(pct(coef(phase_model)[paste0("phase::", phase_keys, ":lc")])))
+tab(phase_table, "Percentage gap relative to September 2018–January 2019. February 2019 is excluded.", 2)
+```
+
+The strategic-period gap was already `r percent(phase_table[["Relative difference (%)"]][1])` above its early reference, compared with `r percent(phase_table[["Relative difference (%)"]][5])` in the stable post period. No La Carlota price was observed during the announcement phase. The timing evidence limits how much of the later gap can be attributed to closing.
+
+## Supply conditions and comparison-mill sensitivity
+
+To reproduce the source code, take the first available annual supply value within each mill and **calendar year** of the preferred sample. Join that value to the following calendar year before taking logs. This construction preserves the first year’s missing lag and prevents a missing year from being skipped. Compare all four models on the same rows with both lagged measures present.
+
+```{r supply-and-omissions}
+first_value <- function(x) dplyr::first(x[!is.na(x)], default = NA_real_)
+annual <- local |> arrange(mill, date) |> group_by(mill, year) |>
+  summarise(area = first_value(area), cane = first_value(cane), .groups = "drop") |>
+  filter(area > 0, cane > 0) |> transmute(mill, year = year + 1L,
+                                          lag_area = log(area), lag_cane = log(cane))
+supply_data <- inner_join(local, annual, by = c("mill", "year"))
+supply_models <- list("Same rows, no supply controls" = did_fit(supply_data),
+                      "Lagged harvested area" = fit(lp ~ did + lag_area | mill + date, supply_data),
+                      "Lagged cane production" = fit(lp ~ did + lag_cane | mill + date, supply_data),
+                      "Both supply measures" = fit(lp ~ did + lag_area + lag_cane | mill + date, supply_data))
+supply_results <- model_rows(supply_models)
+show_results(supply_results, "Sensitivity to lagged cane supply")
+```
+
+The estimate moves from `r percent(timing[["Change (%)"]][1])` in the full sample to `r percent(supply_results[["Change (%)"]][1])` on the supply-data rows before a control is added. Relative to this matched baseline, the area and cane specifications yield `r percent(supply_results[["Change (%)"]][2])` and `r percent(supply_results[["Change (%)"]][3])`. Coverage accounts for part of the difference from the headline estimate. Later lagged supply outcomes could themselves reflect earlier post-closing decisions.
+
+```{r leave-one-out}
+omit_models <- setNames(lapply(controls, function(m) did_fit(filter(local, mill != m))), mill_names)
+omit_results <- model_rows(omit_models)
+show_results(omit_results, "Closing-date estimate after omitting the named comparison mill")
+```
+
+The six estimates range from `r percent(min(omit_results[["Change (%)"]]))` to `r percent(max(omit_results[["Change (%)"]]))`. The direction survives each omission, while precision varies. These checks address dependence on the choice of a particular mill. Spillovers shared by several nearby mills remain possible.
+
+
+## World sugar prices and domestic price movements
+
+The international benchmark is the IMF’s **Sugar No. 11, World** series distributed by FRED (PSUGAISAUSDM). Its `Monthly` sheet reports nominal US cents per pound. SRA quotes nominal Philippine pesos per LKg. Percentage changes and indices compare movements in each series’ own currency. Differences can therefore reflect exchange-rate movements as well as domestic supply, policy and the different products and pricing points.
+
+### Calendar alignment and regional averages
+
+Use calendar month as the join key. A month with one world quote retains that value. If the source contains multiple dated quotes in a month, take the arithmetic mean of its available positive daily values before calculating a change. The audit reports how often aggregation was necessary. A missing month stays missing. For domestic benchmarks, first give each mill one monthly price and then average across reporting mills. **Negros** includes the 13 sampled mills on Negros, including La Carlota. The paper’s mill directory places OPTION MPC in Sagay City, Negros Occidental, consistent with its SAGAY_DANAO district in the workbook. It is included here despite its Mindanao label in the exploratory notebook. The broader DiD retains the paper’s eight named controls. **Philippines** includes every reporting mill in the panel, including Negros. These are descriptive, overlapping averages weighted equally across mills. The regression continues to use individual mill prices and the paper’s comparison groups.
+
+```{r world-data}
+quotes <- read_excel(world_file, sheet = "Monthly") |>
+  transmute(day = as.Date(observation_date), quote = as.numeric(PSUGAISAUSDM)) |>
+  filter(!is.na(day)) |>
+  mutate(quote = if_else(is.finite(quote) & quote > 0, quote, NA_real_))
+stopifnot(!anyDuplicated(quotes$day))
+world <- quotes |> group_by(date = month_start(day)) |>
+  summarise(world = mean_obs(quote), quotes = sum(!is.na(quote)), .groups = "drop") |>
+  complete(date = seq(min(c(date, start)), max(c(date, end)), by = "month"),
+           fill = list(quotes = 0L)) |>
+  arrange(date) |>
+  mutate(log_world = log(world), shock = log_world - lag(log_world),
+         lag_shock = lag(shock))
+world_window <- filter(world, between(date, start, end))
+tab(tibble(`Calendar months` = length(months),
+           `With world price` = sum(world_window$quotes > 0),
+           `With multiple quotes` = sum(world_window$quotes > 1),
+           `With no quote` = sum(world_window$quotes == 0)),
+    "World price coverage within the study window", 0)
+
+monthly_mean <- function(data, label) {
+  data |> group_by(date) |>
+    summarise(level = mean_obs(price), mills = sum(!is.na(price)), .groups = "drop") |>
+    mutate(series = label)
+}
+series_names <- c("World No. 11", "La Carlota", "Negros average", "Philippine average")
+levels <- bind_rows(transmute(world_window, date, level = world, mills = NA_integer_,
+                              series = series_names[1]),
+                    monthly_mean(filter(local, lc == 1), series_names[2]),
+                    monthly_mean(filter(panel, mill %in% negros), series_names[3]),
+                    monthly_mean(panel, series_names[4])) |>
+  complete(series = series_names, date = months) |> mutate(series = factor(series, series_names)) |>
+  arrange(series, date)
+base_month <- levels |> group_by(date) |> summarise(common = all(!is.na(level)), .groups = "drop") |>
+  filter(common) |> pull(date) |> min()
+stopifnot(is.finite(as.numeric(base_month)))
+comparison <- levels |> group_by(series) |> mutate(index = 100 * level / level[date == base_month],
+                          change = 100 * (level / lag(level) - 1)) |> ungroup()
+tab(comparison |> group_by(series) |>
+      summarise(`Months with price` = sum(!is.na(level)), `Consecutive changes` = sum(!is.na(change)),
+                `Min reporting mills¹` = if (all(is.na(mills))) NA_integer_ else min(mills[level > 0], na.rm = TRUE),
+                `Max reporting mills¹` = if (all(is.na(mills))) NA_integer_ else max(mills, na.rm = TRUE),
+                .groups = "drop"),
+    "Benchmark coverage. ¹Among months with a price. Mill counts apply to domestic series.", 0)
+```
+
+```{r world-growth, fig.cap="World No. 11 monthly price change, measured in the benchmark’s original currency."}
+ggplot(filter(comparison, series == "World No. 11"), aes(date, change)) +
+  geom_col(fill = "#286981", width = 23, na.rm = TRUE) + geom_hline(yintercept = 0) +
+  markers + labs(x = NULL, y = "Change from previous month (%)")
+```
+
+```{r comparative-growth, fig.height=6, fig.cap="Month-on-month price changes on a common percentage scale. Missing current or previous months have no point."}
+ggplot(comparison, aes(date, change)) +
+  geom_hline(yintercept = 0, colour = "grey70") + markers +
+  geom_line(linewidth = 0.55, colour = "#326c7f", na.rm = TRUE) +
+  geom_point(size = 1, colour = "#326c7f", na.rm = TRUE) +
+  facet_wrap(~series, ncol = 2) + labs(x = NULL, y = "Change from previous month (%)")
+```
+
+```{r comparative-index, fig.cap="Cumulative movement from the first common observed month. Each series starts at 100 on that date."}
+ggplot(comparison, aes(date, index, colour = series)) +
+  geom_hline(yintercept = 100, colour = "grey75") + markers +
+  geom_line(linewidth = 0.75, na.rm = TRUE) + geom_point(size = 0.8, na.rm = TRUE) +
+  scale_colour_manual(values = c("#222222", "#bd5130", "#007c74", "#5675ae")) +
+  labs(x = NULL, y = paste0("Index (", format(base_month, "%b %Y"), " = 100)"), colour = NULL)
+```
+
+The index shows how far each price has moved from the common base when reporting resumes. During the 2022–23 crop year, La Carlota reached an index of **`r fmt(max(comparison$index[comparison$series == "La Carlota" & between(comparison$date, as.Date("2022-09-01"), as.Date("2023-08-01"))], na.rm = TRUE), 0)`**. Across those same La Carlota reporting months, the world index peaked at **`r fmt(max(comparison$index[comparison$series == "World No. 11" & comparison$date %in% local$date[local$lc == 1 & local$crop == 2022 & !is.na(local$price)]]), 0)`**. These are peaks over a common set of months and may occur on different dates. Monthly percentage changes require an observed price in two consecutive months. Regional averages can also change when the set of reporting mills changes. Neither regional series is used as an untreated counterfactual.
+
+### Does differential exposure to world prices explain the closing-date estimate?
+
+A common world-price series is perfectly collinear with calendar month-year fixed effects. To preserve the original comparison, allow La Carlota’s sensitivity to the world benchmark to differ from that of the local controls:
+
+$$\log P_{it}=\alpha_i+\lambda_t+\beta (LC_i\times Post_t)+\theta(LC_i\times\log W_t)+\epsilon_{it}.$$
+
+The level specification permits a persistent differential elasticity. A second specification interacts the La Carlota indicator with the **current and previous month’s log change** in world prices. This allows short-run adjustment without imposing a persistent relationship in levels. The world series is completed to a continuous calendar **before** the lags are formed. Both adjusted models are compared with an unadjusted model on identical rows. The models assume a stable differential exposure over the period and cannot isolate import policy or exchange-rate pass-through.
+
+```{r world-models}
+matched <- local |> inner_join(select(world, date, log_world, shock, lag_shock), by = "date") |>
+  filter(is.finite(lp), is.finite(log_world), is.finite(shock), is.finite(lag_shock))
+world_models <- list(
+  "Matched rows, no world interaction" = did_fit(matched),
+  "Differential log world price" = fit(lp ~ did + lc:log_world | mill + date, matched),
+  "Differential current and lagged world changes" =
+    fit(lp ~ did + lc:shock + lc:lag_shock | mill + date, matched)
+)
+world_results <- model_rows(world_models)
+stopifnot(length(unique(world_results$N)) == 1L)
+show_results(world_results, "Relative post-closing price difference, same world-data observations")
+exposure <- bind_rows(row_result(world_models[[2]], "Log world price", "lc:log_world"),
+                      row_result(world_models[[3]], "Current world log change", "lc:shock"),
+                      row_result(world_models[[3]], "Previous world log change", "lc:lag_shock"))
+tab(select(exposure, Specification, Beta, SE, `p-value`),
+    "La Carlota’s additional log-price sensitivity relative to controls", c(0, 4, 4, 3))
+```
+
+On the common world-data sample ($N=$ `r world_results$N[1]`), the baseline estimate is **`r percent(world_results[["Change (%)"]][1])`**. Allowing differential sensitivity to the world price level yields **`r percent(world_results[["Change (%)"]][2])`** ($p=$ `r fmt(world_results[["p-value"]][2], 3)`). Allowing differential responses to current and lagged price changes yields **`r percent(world_results[["Change (%)"]][3])`** ($p=$ `r fmt(world_results[["p-value"]][3], 3)`). The corresponding shifts from the matched baseline are `r fmt(world_results[["Change (%)"]][2] - world_results[["Change (%)"]][1])` and `r fmt(world_results[["Change (%)"]][3] - world_results[["Change (%)"]][1])` percentage points.
+
+## Assessment
+
+The preferred closing-date estimate measures a change in La Carlota’s relative warehouse price. The local mills saw a much larger common increase in price levels. The phase estimates date part of La Carlota’s relative movement to the period after the February 2019 prohibition and before the September 2020 closing. A missing treated price throughout June–September 2020, possible responses by competing mills, and inference based on one treated district limit causal attribution. Allowing La Carlota to respond differently to world prices changes the estimated post-closing gap by about `r fmt(abs(world_results[["Change (%)"]][2] - world_results[["Change (%)"]][1]))` percentage points in the level model. A similar estimate under the short-run specification suggests that differential exposure, as modeled here, explains little of the preferred relative price movement. The remaining gap still admits explanations other than the acquisition.
+
+## Reproduce the report
+
+From the repository root, run `rmarkdown::render("La_Carlota_impact_replication.Rmd")`. The analysis reads the two checked-in workbooks and runs offline with R, Pandoc and the packages loaded above, plus `knitr` and `rmarkdown`. Input file checksums and package versions identify the data and software used for this run.
+
+```{r provenance}
+tab(tibble(File = basename(c(sra_file, world_file)),
+           MD5 = unname(tools::md5sum(c(sra_file, world_file)))), "Input workbooks")
+sessionInfo()
+```
+
