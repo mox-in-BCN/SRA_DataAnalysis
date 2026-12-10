@@ -26,18 +26,17 @@ Universal Robina Corporation (URC) acquired Roxas Holdings, Inc. (RHI)
 assets in La Carlota City in September 2020. This study asks whether
 ownership changed the price of raw sugar for the domestic market and
 whether the mill’s operations moved in a direction consistent with that
-change. The central comparison follows the same mill and six nearby
-competitors from September 2018 through August 2025. Broader regional
-averages describe the industry, while world prices provide a benchmark
-for international shocks.
+change. The central comparison follows the same mill and nine comparison
+mills across Negros from September 2018 through August 2025. Broader
+regional averages describe the industry, while world prices provide a
+benchmark for international shocks.
 
-On the repository data, the estimated post-closing difference is roughly
-three quarters of one percent. Part of the relative price movement
-preceded closing, and La Carlota has no reported price during the
-announcement-to-closing interval. The evidence is more informative about
-the magnitude of the observed price gap than about the precise date or
-cause of its emergence. The sections below calculate the estimates,
-intervals and supporting diagnostics from source.
+The study excludes June–September 2020 from estimation because mills,
+traders and planters could have responded to the publicly announced
+transaction before closing. The SRA data supplied for the study contain
+no La Carlota prices for those months. The results compare
+pre-announcement prices with prices after closing and use earlier timing
+checks to assess when La Carlota’s relative price began moving.
 
 ## Transaction and competition questions
 
@@ -63,15 +62,15 @@ expectations before the La Carlota closing. [2019 PCC
 decision](https://www.phcc.gov.ph/resource-details/commission-decision-no-03-m-021-2019-in-the-matter-of-the-proposed-acquisition-by-universal-robina-corporation-urc-of-assets-of-central-azucarera-don-pedro-inc-cadpi-and-roxas-holdings-inc-rhi)
 · [2020 clearance announcement](https://www.pna.gov.ph/articles/1114695)
 
-| Date                        | Institutional event                                                  | Use in the analysis                                       |
-|-----------------------------|----------------------------------------------------------------------|-----------------------------------------------------------|
-| September 2018–January 2019 | First five months with target prices, before the earlier prohibition | Early reference for trend and phase tests                 |
-| February 2019               | Decision on the Batangas proposal                                    | Exclude this boundary month from the phase model          |
-| March 2019–February 2020    | Interval after prohibition and before reported board approval        | Test whether a relative gap had appeared before planning  |
-| March–May 2020              | Reported board approval and early pandemic disruption                | Estimate a separate planning-period gap                   |
-| June–September 2020         | Announcement, clearance and closing                                  | Audit missing prices and test sensitivity to anticipation |
-| October 2020–January 2021   | First four full months following closing                             | Distinguish immediate integration from later observations |
-| February 2021–August 2025   | Stable post-closing window used in the paper                         | Compare with both the conventional and early baselines    |
+| Date                        | Institutional event                                                  | Use in the analysis                                                      |
+|-----------------------------|----------------------------------------------------------------------|--------------------------------------------------------------------------|
+| September 2018–January 2019 | First five months with target prices, before the earlier prohibition | Early reference for trend and phase tests                                |
+| February 2019               | Decision on the Batangas proposal                                    | Exclude this boundary month from the phase model                         |
+| March 2019–February 2020    | Interval after prohibition and before reported board approval        | Test whether a relative gap had appeared before planning                 |
+| March–May 2020              | Reported board approval and early pandemic disruption                | Estimate a separate planning-period gap                                  |
+| June–September 2020         | Announcement, clearance and closing                                  | Exclude from estimation for all mills as a potential anticipation window |
+| October 2020–January 2021   | First four full months following closing                             | Distinguish immediate integration from later observations                |
+| February 2021–August 2025   | Stable post-closing window used in the paper                         | Compare with both the conventional and early baselines                   |
 
 ## Sugar production, trading and market scope
 
@@ -98,11 +97,11 @@ order](https://www.sra.gov.ph/view_file/sugar_order/N4vAH8P9eOlxTO1) ·
 [SRA import
 order](https://www.sra.gov.ph/view_file/sugar_order/wOWFllnf9FyWQJQ)
 
-| Economic question                                                              | Scope used in the study                                                         | Evidence and limitation                                                                                                                                                       |
-|--------------------------------------------------------------------------------|---------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Could a planter switch cane deliveries if milling terms worsened?              | Sugarcane milling services on Negros Island                                     | Rival capacity, seasonal schedules, transloading and transport costs determine feasible alternatives. Warehouse prices alone cannot measure these terms.                      |
-| Could a buyer switch suppliers of standard raw sugar?                          | Wholesale standard raw sugar in the Philippines                                 | Storage, interisland shipment and receipt trading connect mills to buyers beyond Negros. Washed or premium sugar involves additional processing and may serve different uses. |
-| Did La Carlota’s observed warehouse price change relative to comparable mills? | La Carlota and six non-URC Negros Occidental mills, with a broader Negros check | Neighbouring mills share supply and seasonal conditions. A local control group is an estimation choice within a wider trading market.                                         |
+| Economic question                                                              | Scope used in the study                         | Evidence and limitation                                                                                                                                                       |
+|--------------------------------------------------------------------------------|-------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Could a planter switch cane deliveries if milling terms worsened?              | Sugarcane milling services on Negros Island     | Rival capacity, seasonal schedules, transloading and transport costs determine feasible alternatives. Warehouse prices alone cannot measure these terms.                      |
+| Could a buyer switch suppliers of standard raw sugar?                          | Wholesale standard raw sugar in the Philippines | Storage, interisland shipment and receipt trading connect mills to buyers beyond Negros. Washed or premium sugar involves additional processing and may serve different uses. |
+| Did La Carlota’s observed warehouse price change relative to comparable mills? | La Carlota and nine Negros comparison mills     | Neighbouring mills share supply and seasonal conditions. A local control group is an estimation choice within a wider trading market.                                         |
 
 Changes in local capacity, disruptions from Typhoon Odette in December
 2021, input and fuel costs, the peso exchange rate and import policy all
@@ -128,14 +127,37 @@ pesos per 50-kg bag (LKg). A change in this price alone cannot establish
 how milling fees, planters’ net receipts, or retail sugar prices
 changed.
 
-The preferred counterfactual uses First Farmers, Hawaiian-Philippine,
-Victorias, Lopez, Sagay and BISCOM in Negros Occidental. These mills
-face many of the same seasonal and regional shocks as La Carlota. A
-causal interpretation requires that their prices would have moved in
-parallel in the absence of the acquisition and that the acquisition did
-not materially influence the controls’ prices. Local competitive
-responses could violate the second assumption. The wider comparison adds
-Bais and HDJ Bayawan, holding the September 2018 start fixed.
+The preferred comparison uses seven mills in Negros Occidental (First
+Farmers, Hawaiian-Philippine, Victorias, Lopez, Sagay, BISCOM and OPTION
+MPC) and two in Negros Oriental (Bais and HDJ Bayawan). These mills
+share the island’s milling season and regional supply conditions. A
+causal interpretation requires parallel trends outside the excluded
+window and limited spillovers to comparison mills. The original six and
+the eight-mill group that includes Bais and HDJ Bayawan provide
+sensitivity checks on the same dates.
+
+### Anticipation window
+
+The baseline allows for **anticipation effects**, meaning that market
+participants may change conduct before the acquisition legally closes.
+Once the deal was publicly announced in June 2020, expectations of the
+transfer could have affected pricing, sales or cane deliveries. We
+therefore exclude June–September 2020 symmetrically for La Carlota and
+all comparison mills. The pre-period ends in May 2020 and the
+post-period starts in October 2020, the first full month after closing.
+This is a limited-anticipation assumption with a four-month window.
+[Callaway and Sant’Anna
+(2021)](https://doi.org/10.1016/j.jeconom.2020.12.001)
+
+The SRA extract supplied for this study contains no La Carlota warehouse
+prices for those four months. Since the design excludes them on economic
+grounds, estimating the pre-announcement versus post-closing contrast
+does not require imputing those prices. The study cannot measure
+anticipation directly during the gap. Expectations could also have
+shifted before June, given the reported board approval in March. The
+planning-period estimate, the March–September exclusion and the
+earlier-reference specifications address that possibility, with the
+usual caveat that other events can also change the relative price.
 
 ### Data and price coverage
 
@@ -146,44 +168,40 @@ months missing, and gives each reporting mill-month equal weight. All
 windows use calendar months. September–August crop years are used only
 for the descriptive table.
 
-| Group                | Period              | Potential | Observed |     Mean |     SD |
-|:---------------------|:--------------------|----------:|---------:|---------:|-------:|
-| La Carlota           | Before October 2020 |        25 |       16 | 1,506.52 |  60.12 |
-| La Carlota           | October 2020 onward |        59 |       41 | 2,382.58 | 627.67 |
-| Six comparison mills | Before October 2020 |       150 |      114 | 1,540.84 |  65.88 |
-| Six comparison mills | October 2020 onward |       354 |      272 | 2,437.71 | 621.47 |
+| Group                 | Period              | Potential | Observed |     Mean |     SD |
+|:----------------------|:--------------------|----------:|---------:|---------:|-------:|
+| La Carlota            | Before October 2020 |        21 |       16 | 1,506.52 |  60.12 |
+| La Carlota            | October 2020 onward |        59 |       41 | 2,382.58 | 627.67 |
+| Nine comparison mills | Before October 2020 |       189 |      140 | 1,536.59 |  61.20 |
+| Nine comparison mills | October 2020 onward |       531 |      392 | 2,429.84 | 617.21 |
 
 Price coverage and dispersion (PHP per LKg)
 
-Of 588 potential observations, 443 have a price. The pre/post means pool
+Of 800 potential observations, 589 have a price. The pre/post means pool
 observed mill-months. Changes in those means reflect both market-wide
 price movements and differences in which mills report.
 
-| Crop year | La Carlota | Six controls | Gap (%) |
-|:----------|-----------:|-------------:|--------:|
-| 2018–2019 |      1,530 |        1,569 |    -2.5 |
-| 2019–2020 |      1,483 |        1,515 |    -2.1 |
-| 2020–2021 |      1,548 |        1,583 |    -2.2 |
-| 2021–2022 |      1,970 |        1,988 |    -0.9 |
-| 2022–2023 |      3,225 |        3,279 |    -1.6 |
-| 2023–2024 |      2,594 |        2,608 |    -0.6 |
-| 2024–2025 |      2,706 |        2,750 |    -1.6 |
+| Crop year | La Carlota | Nine controls | Gap (%) |
+|:----------|-----------:|--------------:|--------:|
+| 2018–2019 |      1,530 |         1,561 |    -1.9 |
+| 2019–2020 |      1,483 |         1,513 |    -2.0 |
+| 2020–2021 |      1,548 |         1,585 |    -2.3 |
+| 2021–2022 |      1,970 |         1,990 |    -1.0 |
+| 2022–2023 |      3,225 |         3,261 |    -1.1 |
+| 2023–2024 |      2,594 |         2,593 |     0.0 |
+| 2024–2025 |      2,706 |         2,734 |    -1.0 |
 
 Crop-year mean Class B prices and La Carlota’s percentage gap
 
 <div class="figure" style="text-align: center">
 
-<img src="figures/urc_rhi/local-figure-1.png" alt="Class B warehouse prices. Points mark observed monthly means. Gaps indicate missing prices."  />
+<img src="figures/urc_rhi/local-figure-1.png" alt="Class B warehouse prices. Points mark observed monthly means. Gaps indicate missing prices or the excluded June–September 2020 window."  />
 <p class="caption">
 Class B warehouse prices. Points mark observed monthly means. Gaps
-indicate missing prices.
+indicate missing prices or the excluded June–September 2020 window.
 </p>
 
 </div>
-
-For 2023–24 the gap is -0.6% when calculated before rounding. Using the
-two displayed whole-peso means gives -0.5%, which explains the
-difference from the paper’s crop-year table.
 
 Both groups experienced a sharp increase in 2022–23. Month-year fixed
 effects allow every calendar month its own common price shock. The
@@ -198,8 +216,8 @@ The omitted month, May 2020 ($k=-5$), is the last observed La Carlota
 price before closing. The plotted window runs from 25 months before to
 24 months after October 2020. Missing point estimates represent months
 without identifying variation. The bars are pointwise 95% confidence
-intervals, clustered by mill district. The local comparison has only
-seven districts and one treated mill, so the intervals and tests warrant
+intervals, clustered by mill district. The preferred comparison has nine
+districts and one treated mill, so the intervals and tests warrant
 caution.
 
 <div class="figure" style="text-align: center">
@@ -212,16 +230,16 @@ line marks October 2020.
 
 </div>
 
-In April 2020, the relative log-price difference from May was -0.038
-using the preferred controls and -0.036 using the broader group.
-Planning for the acquisition and the early pandemic overlap this period.
-The June–September reporting gap prevents the event study from locating
-a change at the announcement or closing.
+In April 2020, the relative log-price difference from May was -0.039
+using the preferred controls and -0.038 using the original six. Planning
+for the acquisition and the early pandemic overlap this period.
+June–September is excluded from both event studies. The path compares
+prices before the public announcement and after closing.
 
 | Diagnostic                                   | Estimate | p-value |
 |:---------------------------------------------|---------:|--------:|
-| Joint monthly differences, F(4, 6)           |   1.7470 |   0.258 |
-| Differential linear trend (log points/month) |  -0.0024 |   0.649 |
+| Joint monthly differences, F(4, 7)           |   0.3967 |   0.806 |
+| Differential linear trend (log points/month) |  -0.0017 |   0.728 |
 
 Pre-prohibition checks, September 2018–January 2019
 
@@ -239,39 +257,38 @@ $100[\exp(\beta)-1]$. All price regressions use mill and calendar
 month-year fixed effects, district-clustered inference and the same
 singleton-removal convention as the paper’s reported estimation counts.
 
-| Specification                  |   Beta |     SE | Change (%) | Lower 95% (%) | Upper 95% (%) | p-value |   N |
-|:-------------------------------|-------:|-------:|-----------:|--------------:|--------------:|--------:|----:|
-| Six local controls             | 0.0074 | 0.0023 |       0.75 |          0.19 |          1.31 |   0.017 | 438 |
-| Broader Negros, matched start  | 0.0087 | 0.0022 |       0.88 |          0.36 |          1.40 |   0.004 | 535 |
-| Exclude June 2020–January 2021 | 0.0067 | 0.0024 |       0.68 |          0.08 |          1.28 |   0.032 | 402 |
-| Early vs stable post, local    | 0.0173 | 0.0053 |       1.74 |          0.43 |          3.06 |   0.017 | 315 |
-| Early vs stable post, broader  | 0.0197 | 0.0057 |       1.99 |          0.67 |          3.33 |   0.008 | 389 |
+| Specification                                 |   Beta |     SE | Change (%) | Lower 95% (%) | Upper 95% (%) | p-value |   N |
+|:----------------------------------------------|-------:|-------:|-----------:|--------------:|--------------:|--------:|----:|
+| Preferred nine controls                       | 0.0087 | 0.0020 |       0.87 |          0.40 |          1.35 |   0.003 | 587 |
+| Original six controls, same dates             | 0.0074 | 0.0023 |       0.75 |          0.19 |          1.31 |   0.017 | 430 |
+| Eight controls, same dates                    | 0.0087 | 0.0022 |       0.88 |          0.36 |          1.40 |   0.004 | 527 |
+| Nine controls, exclude March–September 2020   | 0.0077 | 0.0027 |       0.77 |          0.15 |          1.40 |   0.021 | 558 |
+| Nine controls, stable post from February 2021 | 0.0083 | 0.0022 |       0.83 |          0.32 |          1.35 |   0.006 | 551 |
+| Nine controls, early pre vs stable post       | 0.0195 | 0.0052 |       1.97 |          0.77 |          3.19 |   0.005 | 435 |
+| Six controls, early pre vs stable post        | 0.0173 | 0.0053 |       1.74 |          0.43 |          3.06 |   0.017 | 315 |
 
 Post-closing and alternative timing estimates
 
-The preferred estimate is **0.75%** (district-clustered $p=$ 0.017). The
-preferred regression uses 438 observations from 443 reported prices. A
-month with only one reporting mill provides no within-month comparison.
-Broadening the controls gives 0.88%. Removing the announcement and
-immediate integration interval gives 0.68%. The early-versus-stable
-estimates also include any change in the gap between early 2019 and
-closing.
+The preferred estimate is **0.87%** (district-clustered $p=$ 0.003) on
+587 observations. The original six controls give 0.75% over the same
+months. Starting the post-period in February 2021 omits the first four
+full months of integration. The early-versus-stable comparisons also
+capture any relative movement between early 2019 and closing.
 
 | Phase                                 | La Carlota price months | Relative difference (%) |
 |:--------------------------------------|------------------------:|------------------------:|
-| Strategic, March 2019–February 2020   |                       7 |                    2.05 |
-| Planning, March–May 2020              |                       3 |                    0.40 |
-| Announcement, June–September 2020     |                       0 |                      NA |
-| Transition, October 2020–January 2021 |                       4 |                    2.47 |
-| Stable, February 2021 onward          |                      37 |                    1.73 |
+| Strategic, March 2019–February 2020   |                       7 |                    2.08 |
+| Planning, March–May 2020              |                       3 |                    0.72 |
+| Transition, October 2020–January 2021 |                       4 |                    2.43 |
+| Stable, February 2021 onward          |                      37 |                    1.98 |
 
 Percentage gap relative to September 2018–January 2019. February 2019 is
 excluded.
 
-The strategic-period gap was already 2.05% above its early reference,
-compared with 1.73% in the stable post period. No La Carlota price was
-observed during the announcement phase. The timing evidence limits how
-much of the later gap can be attributed to closing.
+The strategic-period gap was already 2.08% above its early reference,
+compared with 1.98% in the stable post period. The phase model excludes
+the anticipation window. The timing evidence limits how much of the
+later gap can be attributed to closing.
 
 ## Supply conditions and comparison-mill sensitivity
 
@@ -287,57 +304,38 @@ rows with both lagged measures present.
 
 | Specification                 |   Beta |     SE | Change (%) | Lower 95% (%) | Upper 95% (%) | p-value |   N |
 |:------------------------------|-------:|-------:|-----------:|--------------:|--------------:|--------:|----:|
-| Same rows, no supply controls | 0.0034 | 0.0018 |       0.34 |         -0.10 |          0.79 |   0.104 | 370 |
-| Lagged harvested area         | 0.0034 | 0.0019 |       0.34 |         -0.13 |          0.80 |   0.127 | 370 |
-| Lagged cane production        | 0.0024 | 0.0024 |       0.25 |         -0.35 |          0.84 |   0.351 | 370 |
-| Both supply measures          | 0.0042 | 0.0015 |       0.43 |          0.06 |          0.79 |   0.029 | 370 |
+| Same rows, no supply controls | 0.0036 | 0.0013 |       0.36 |          0.06 |          0.66 |   0.024 | 456 |
+| Lagged harvested area         | 0.0033 | 0.0013 |       0.33 |          0.03 |          0.64 |   0.034 | 456 |
+| Lagged cane production        | 0.0012 | 0.0018 |       0.12 |         -0.30 |          0.53 |   0.530 | 456 |
+| Both supply measures          | 0.0016 | 0.0018 |       0.16 |         -0.27 |          0.58 |   0.408 | 456 |
 
 Sensitivity to lagged cane supply
 
-The estimate moves from 0.75% in the full sample to 0.34% on the
+The estimate moves from 0.87% in the full sample to 0.36% on the
 supply-data rows before a control is added. Relative to this matched
-baseline, the area and cane specifications yield 0.34% and 0.25%.
+baseline, the area and cane specifications yield 0.33% and 0.12%.
 Coverage accounts for part of the difference from the headline estimate.
 Later lagged supply outcomes could themselves reflect earlier
 post-closing decisions.
 
 | Specification       |   Beta |     SE | Change (%) | Lower 95% (%) | Upper 95% (%) | p-value |   N |
 |:--------------------|-------:|-------:|-----------:|--------------:|--------------:|--------:|----:|
-| First Farmers       | 0.0059 | 0.0020 |       0.59 |          0.09 |          1.09 |   0.030 | 371 |
-| Hawaiian-Philippine | 0.0084 | 0.0024 |       0.84 |          0.22 |          1.46 |   0.017 | 376 |
-| Victorias           | 0.0081 | 0.0028 |       0.82 |          0.10 |          1.54 |   0.033 | 370 |
-| Lopez               | 0.0082 | 0.0025 |       0.82 |          0.17 |          1.47 |   0.022 | 375 |
-| Sagay               | 0.0064 | 0.0025 |       0.64 |         -0.01 |          1.29 |   0.052 | 370 |
-| BISCOM              | 0.0077 | 0.0028 |       0.77 |          0.05 |          1.50 |   0.040 | 381 |
+| First Farmers       | 0.0078 | 0.0023 |       0.79 |          0.25 |          1.33 |   0.011 | 521 |
+| Hawaiian-Philippine | 0.0100 | 0.0019 |       1.00 |          0.55 |          1.46 |   0.001 | 527 |
+| Victorias           | 0.0092 | 0.0023 |       0.92 |          0.37 |          1.48 |   0.006 | 519 |
+| Lopez               | 0.0093 | 0.0021 |       0.94 |          0.44 |          1.44 |   0.003 | 521 |
+| Sagay               | 0.0079 | 0.0021 |       0.79 |          0.30 |          1.28 |   0.006 | 522 |
+| BISCOM              | 0.0091 | 0.0024 |       0.91 |          0.35 |          1.48 |   0.006 | 530 |
+| Bais                | 0.0081 | 0.0020 |       0.81 |          0.32 |          1.30 |   0.006 | 538 |
+| HDJ Bayawan         | 0.0082 | 0.0021 |       0.83 |          0.34 |          1.32 |   0.005 | 540 |
+| OPTION MPC          | 0.0087 | 0.0022 |       0.88 |          0.36 |          1.40 |   0.004 | 527 |
 
 Closing-date estimate after omitting the named comparison mill
 
-The six estimates range from 0.59% to 0.84%. The direction survives each
-omission, while precision varies. These checks address dependence on the
-choice of a particular mill. Spillovers shared by several nearby mills
-remain possible.
-
-### Does including OPTION MPC as a comparison mill matter?
-
-The geographic tag determines which mills enter the regional benchmark.
-The preferred DiD selects six mills by name, and the paper’s broader
-check adds two more by name. As a separate control-group sensitivity,
-add OPTION MPC to each set, with the same dates, outcome and district
-clustering. OPTION MPC and Sagay share a mill district, so adding the
-mill adds observations without adding an independent district cluster.
-
-| Specification                  |   Beta |     SE | Change (%) | Lower 95% (%) | Upper 95% (%) | p-value |   N |
-|:-------------------------------|-------:|-------:|-----------:|--------------:|--------------:|--------:|----:|
-| Preferred six controls         | 0.0074 | 0.0023 |       0.75 |          0.19 |          1.31 |   0.017 | 438 |
-| Six controls plus OPTION MPC   | 0.0075 | 0.0021 |       0.75 |          0.24 |          1.27 |   0.011 | 502 |
-| Broader eight controls         | 0.0087 | 0.0022 |       0.88 |          0.36 |          1.40 |   0.004 | 535 |
-| Eight controls plus OPTION MPC | 0.0087 | 0.0020 |       0.87 |          0.40 |          1.35 |   0.003 | 598 |
-
-Effect of explicitly adding OPTION MPC to the comparison group
-
-Adding OPTION MPC moves the preferred estimate from 0.75% to 0.75%. The
-broader estimate moves from 0.88% to 0.87%. This tests a change in the
-counterfactual beyond the geographic correction.
+The leave-one-out estimates range from 0.79% to 1.00%. The table shows
+how sensitive the estimate is to removing each mill. These checks
+address dependence on the choice of a particular mill. Spillovers shared
+by several nearby mills remain possible.
 
 ## World sugar prices and domestic price movements
 
@@ -361,11 +359,11 @@ mills. **Negros** includes the 13 sampled mills on Negros, including La
 Carlota. The paper’s mill directory places OPTION MPC in Sagay City,
 Negros Occidental, consistent with its SAGAY_DANAO district in the
 workbook. Both this report and the exploratory notebook use the mill
-locations in `03_data/mill_regions.csv`. The broader DiD retains the
-paper’s eight named controls. **Philippines** includes every reporting
-mill in the panel, including Negros. These are descriptive, overlapping
-averages weighted equally across mills. The regression continues to use
-individual mill prices and the paper’s comparison groups.
+locations in `03_data/mill_regions.csv`. **Philippines** includes every
+reporting mill in the panel, including Negros. These are descriptive,
+overlapping averages weighted equally across mills. The regression
+continues to use individual mill prices and the comparison groups
+defined above.
 
 | Calendar months | With world price | With multiple quotes | With no quote |
 |----------------:|-----------------:|---------------------:|--------------:|
@@ -443,32 +441,32 @@ or exchange-rate pass-through.
 
 | Specification                                 |   Beta |     SE | Change (%) | Lower 95% (%) | Upper 95% (%) | p-value |   N |
 |:----------------------------------------------|-------:|-------:|-----------:|--------------:|--------------:|--------:|----:|
-| Matched rows, no world interaction            | 0.0074 | 0.0023 |       0.75 |          0.19 |          1.31 |   0.017 | 438 |
-| Differential log world price                  | 0.0070 | 0.0026 |       0.70 |          0.07 |          1.33 |   0.034 | 438 |
-| Differential current and lagged world changes | 0.0070 | 0.0023 |       0.70 |          0.14 |          1.27 |   0.022 | 438 |
+| Matched rows, no world interaction            | 0.0087 | 0.0020 |       0.87 |          0.40 |          1.35 |   0.003 | 587 |
+| Differential log world price                  | 0.0076 | 0.0021 |       0.76 |          0.27 |          1.26 |   0.007 | 587 |
+| Differential current and lagged world changes | 0.0084 | 0.0021 |       0.84 |          0.36 |          1.33 |   0.004 | 587 |
 
 Relative post-closing price difference, same world-data observations
 
 | Specification             |    Beta |     SE | p-value |
 |:--------------------------|--------:|-------:|--------:|
-| Log world price           |  0.0010 | 0.0024 |   0.694 |
-| Current world log change  | -0.0212 | 0.0075 |   0.030 |
-| Previous world log change |  0.0364 | 0.0074 |   0.003 |
+| Log world price           |  0.0024 | 0.0027 |   0.400 |
+| Current world log change  | -0.0245 | 0.0091 |   0.027 |
+| Previous world log change |  0.0279 | 0.0094 |   0.018 |
 
 La Carlota’s additional log-price sensitivity relative to controls
 
-On the common world-data sample ($N=$ 438), the baseline estimate is
-**0.75%**. Allowing differential sensitivity to the world price level
-yields **0.70%** ($p=$ 0.034). Allowing differential responses to
-current and lagged price changes yields **0.70%** ($p=$ 0.022). The
-corresponding shifts from the matched baseline are -0.04 and -0.04
+On the common world-data sample ($N=$ 587), the baseline estimate is
+**0.87%**. Allowing differential sensitivity to the world price level
+yields **0.76%** ($p=$ 0.007). Allowing differential responses to
+current and lagged price changes yields **0.84%** ($p=$ 0.004). The
+corresponding shifts from the matched baseline are -0.11 and -0.03
 percentage points.
 
 ## Output, cane throughput and operating performance
 
 The price comparison cannot distinguish a change in market power from a
 change in costs. To examine possible mechanisms, compare La Carlota’s
-raw sugar output and tons of cane milled with the same six controls,
+raw sugar output and tons of cane milled with the same nine controls,
 followed by annual utilization and recovery. Keeping the directly
 acquired mill as the treated unit answers the study’s operating
 question. A portfolio indicator would instead combine La Carlota with
@@ -478,29 +476,29 @@ excludes contemporaneous production and utilization.
 
 | Outcome                                  |  Estimate |     Lower |     Upper | p-value |   N |
 |:-----------------------------------------|----------:|----------:|----------:|--------:|----:|
-| Raw sugar (metric tons/month)            |  1,001.81 |    626.09 |  1,377.53 |   0.001 | 546 |
-| Cane milled (metric tons/month)          | 29,724.40 | 25,678.52 | 33,770.28 |   0.000 | 586 |
-| Capacity utilization (percentage points) |     16.31 |      8.95 |     23.66 |   0.002 |  28 |
-| Sugar recovery (workbook scale, points)  |      3.63 |      1.98 |      5.27 |   0.002 |  28 |
+| Raw sugar (metric tons/month)            |   -645.15 | -2,136.54 |    846.25 |   0.348 | 724 |
+| Cane milled (metric tons/month)          | 10,917.31 | -5,470.32 | 27,304.95 |   0.163 | 783 |
+| Capacity utilization (percentage points) |     13.51 |      7.49 |     19.54 |   0.001 |  40 |
+| Sugar recovery (workbook scale, points)  |      2.42 |      0.06 |      4.78 |   0.046 |  40 |
 
 Post-closing differences in original units, with 95% district-clustered
 intervals
 
 The monthly estimates compare levels, including zero-output months, and
-use all available physical observations independently of price coverage.
-La Carlota’s estimated relative change was 1,002 metric tons of raw
-sugar and 29,724 metric tons of cane per month. The annual models
-collapse repeated records to one mill-year, omit the mixed-ownership
-year 2020 and start the post period in 2021. The last observed
-utilization year for La Carlota is 2022. Changes in output or recovery
-could reflect cane availability, weather, reporting, operating schedules
-or mill improvements. La Carlota’s annual utilization difference was
-16.31 percentage points above the controls’ change. Utilization also
-depends on rated capacity, so a higher utilization rate alone cannot
-establish improved technical efficiency. The annual comparisons rest on
-only 28 mill-years for utilization, with the same few districts as the
-price analysis. None of these measures directly identifies marginal cost
-or planter welfare.
+use all available physical observations outside the anticipation window,
+independently of price coverage. La Carlota’s estimated relative change
+was -645 metric tons of raw sugar and 10,917 metric tons of cane per
+month. The annual models collapse repeated records to one mill-year,
+omit the mixed-ownership year 2020 and start the post period in 2021.
+The last observed utilization year for La Carlota is 2022. Changes in
+output or recovery could reflect cane availability, weather, reporting,
+operating schedules or mill improvements. La Carlota’s annual
+utilization difference was 13.51 percentage points above the controls’
+change. Utilization also depends on rated capacity, so a higher
+utilization rate alone cannot establish improved technical efficiency.
+The annual comparisons rest on only 40 mill-years for utilization, with
+the same few districts as the price analysis. None of these measures
+directly identifies marginal cost or planter welfare.
 
 ## Conclusions and implications for merger review
 
@@ -508,15 +506,16 @@ The preferred closing-date estimate measures a change in La Carlota’s
 relative warehouse price. The local mills saw a much larger common
 increase in price levels. The phase estimates date part of La Carlota’s
 relative movement to the period after the February 2019 prohibition and
-before the September 2020 closing. A missing treated price throughout
-June–September 2020, possible responses by competing mills, and
-inference based on one treated district limit causal attribution.
-Allowing La Carlota to respond differently to world prices changes the
-estimated post-closing gap by about 0.04 percentage points in the level
-model. A similar estimate under the short-run specification suggests
-that differential exposure, as modeled here, explains little of the
-preferred relative price movement. The remaining gap still admits
-explanations other than the acquisition.
+before the September 2020 closing. Excluding the anticipation window
+leaves a comparison between the periods before the public announcement
+and after closing. Earlier anticipation, possible spillovers to
+competing mills, and inference based on one treated district still limit
+causal attribution. Allowing La Carlota to respond differently to world
+prices changes the estimated post-closing gap by about 0.11 percentage
+points in the level model. A similar estimate under the short-run
+specification suggests that differential exposure, as modeled here,
+explains little of the preferred relative price movement. The remaining
+gap still admits explanations other than the acquisition.
 
 The results support a narrow conclusion for merger review. La Carlota
 traded at a modestly higher price relative to its own pre-closing
@@ -542,21 +541,21 @@ following table shows which mills identify each comparison and how much
 directly observed price support each one supplies. Price months are
 counted before fixed-effect singleton removal.
 
-| mill          | district     | role                           | Pre-closing prices | Post-closing prices |
-|:--------------|:-------------|:-------------------------------|-------------------:|--------------------:|
-| BAIS          | BAIS_URSUMCO | Broader control                |                 13 |                  36 |
-| BISCOM        | BISCOM       | Preferred and broader control  |                 16 |                  41 |
-| FIRST_FARMERS | FF/BACMUR    | Preferred and broader control  |                 19 |                  47 |
-| HAWAIIAN_PH   | HPCO         | Preferred and broader control  |                 19 |                  43 |
-| HDJ_BAYAWAN   | BAYAWAN      | Broader control                |                  7 |                  39 |
-| LA_CARLOTA    | LA_CARLOTA   | Treated mill                   |                 16 |                  41 |
-| LOPEZ         | LOPEZ        | Preferred and broader control  |                 19 |                  47 |
-| OPTION_MPC    | SAGAY_DANAO  | Additional control sensitivity |                 17 |                  45 |
-| SAGAY         | SAGAY_DANAO  | Preferred and broader control  |                 21 |                  46 |
-| TOLONG        | TOLONG       | Regional average only          |                 15 |                  28 |
-| URC_SONEDCO   | SONEDCO      | Regional average only          |                 16 |                  43 |
-| URC_URSUMCO   | BAIS_URSUMCO | Regional average only          |                 11 |                  36 |
-| VICTORIAS     | VICTORIAS    | Preferred and broader control  |                 20 |                  48 |
+| mill          | district     | role                               | Pre-closing prices | Post-closing prices |
+|:--------------|:-------------|:-----------------------------------|-------------------:|--------------------:|
+| BAIS          | BAIS_URSUMCO | Preferred control                  |                 13 |                  36 |
+| BISCOM        | BISCOM       | Preferred and original-six control |                 16 |                  41 |
+| FIRST_FARMERS | FF/BACMUR    | Preferred and original-six control |                 18 |                  47 |
+| HAWAIIAN_PH   | HPCO         | Preferred and original-six control |                 17 |                  43 |
+| HDJ_BAYAWAN   | BAYAWAN      | Preferred control                  |                  7 |                  39 |
+| LA_CARLOTA    | LA_CARLOTA   | Treated mill                       |                 16 |                  41 |
+| LOPEZ         | LOPEZ        | Preferred and original-six control |                 17 |                  47 |
+| OPTION_MPC    | SAGAY_DANAO  | Preferred control                  |                 15 |                  45 |
+| SAGAY         | SAGAY_DANAO  | Preferred and original-six control |                 19 |                  46 |
+| TOLONG        | TOLONG       | Regional average only              |                 14 |                  28 |
+| URC_SONEDCO   | SONEDCO      | Regional average only              |                 16 |                  43 |
+| URC_URSUMCO   | BAIS_URSUMCO | Regional average only              |                 11 |                  36 |
+| VICTORIAS     | VICTORIAS    | Preferred and original-six control |                 18 |                  48 |
 
 Negros mills in the consolidated price workbook
 
