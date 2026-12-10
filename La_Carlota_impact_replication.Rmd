@@ -1,12 +1,16 @@
 ---
-title: "La Carlota and the price of domestic raw sugar"
-subtitle: "Replication of the October 2026 empirical assessment and sensitivity to world sugar prices"
+title: "URC–RHI impact evaluation"
+subtitle: "The La Carlota acquisition, domestic raw sugar prices and mill performance"
 output:
   html_document:
     toc: true
     toc_depth: 2
     code_folding: hide
     fig_caption: true
+  github_document:
+    html_preview: false
+    toc: true
+    toc_depth: 2
 ---
 
 ```{r setup, include=FALSE}
@@ -15,8 +19,9 @@ library(dplyr)
 library(tidyr)
 library(ggplot2)
 library(fixest)
-knitr::opts_chunk$set(echo = TRUE, message = FALSE, fig.width = 9, fig.height = 4.6,
+knitr::opts_chunk$set(echo = knitr::pandoc_to("html"), message = FALSE, fig.width = 9, fig.height = 4.6,
                       dpi = 120, fig.align = "center")
+if (!knitr::pandoc_to("html")) knitr::opts_chunk$set(fig.path = "figures/urc_rhi/")
 theme_set(theme_minimal(base_size = 12) + theme(legend.position = "bottom",
           panel.grid.minor = element_blank(), plot.title.position = "plot"))
 tab <- function(x, caption, digits = 3) knitr::kable(x, caption = caption, digits = digits,
@@ -35,20 +40,60 @@ month_start <- function(x) as.Date(format(as.Date(x), "%Y-%m-01"))
 controls <- c("FIRST_FARMERS", "HAWAIIAN_PH", "VICTORIAS", "LOPEZ", "SAGAY", "BISCOM")
 target <- "LA_CARLOTA"
 broad_controls <- c(controls, "BAIS", "HDJ_BAYAWAN")
-negros <- c(target, broad_controls, "TOLONG", "URC_SONEDCO", "URC_URSUMCO", "OPTION_MPC")
+region_file <- "03_data/mill_regions.csv"
+regions <- read.csv(region_file, stringsAsFactors = FALSE)
+stopifnot(!anyDuplicated(regions$MILL))
 mill_names <- c("First Farmers", "Hawaiian-Philippine", "Victorias", "Lopez", "Sagay", "BISCOM")
 sra_file <- "03_data/Sugar price data_consolidated_as of 24Sep2026.xlsx"
 world_file <- "03_data/PSUGAISAUSDM.xlsx"
 mean_obs <- function(x) if (all(is.na(x))) NA_real_ else mean(x, na.rm = TRUE)
 ```
 
-## Question and counterfactual
+## Executive summary
+
+Universal Robina Corporation (URC) acquired Roxas Holdings, Inc. (RHI) assets in La Carlota City in September 2020. This study asks whether ownership changed the price of raw sugar for the domestic market and whether the mill’s operations moved in a direction consistent with that change. The central comparison follows the same mill and six nearby competitors from September 2018 through August 2025. Broader regional averages describe the industry, while world prices provide a benchmark for international shocks.
+
+On the repository data, the estimated post-closing difference is roughly three quarters of one percent. Part of the relative price movement preceded closing, and La Carlota has no reported price during the announcement-to-closing interval. The evidence is more informative about the magnitude of the observed price gap than about the precise date or cause of its emergence. The sections below calculate the estimates, intervals and supporting diagnostics from source.
+
+## Transaction and competition questions
+
+URC purchased assets supporting the sugar mill of Central Azucarera de la Carlota and the ethanol business of Roxol Bioenergy, along with RHI’s interest in Najalin Agri-Ventures. This was an asset transaction involving several activities. La Carlota is the directly acquired milling operation observed in the SRA panel. The acquisition closed on 30 September 2020. The first full month under the new ownership was October. [URC transaction announcement](https://urc-assets.s3.ap-southeast-1.amazonaws.com/urc/uploads/downloadables/2020/06/Press%20Release%20entitled%20URC%20to%20purchase%20RHI%20assets.pdf) · [URC closing disclosure](https://www.urc.com.ph/uploads/downloadables/2021/04/URC%202021%20Definitive%20Information%20Statement.pdf)
+
+An earlier proposed URC acquisition of RHI’s Central Azucarera Don Pedro assets in Batangas was prohibited in February 2019. In Negros, the clearance assessment considered the competing mills available to planters, their ability to accept additional cane, and suppliers serving national wholesale sugar buyers. The two decisions concern different assets and different competitive alternatives. The earlier decision matters empirically because it could have affected conduct or expectations before the La Carlota closing. [2019 PCC decision](https://www.phcc.gov.ph/resource-details/commission-decision-no-03-m-021-2019-in-the-matter-of-the-proposed-acquisition-by-universal-robina-corporation-urc-of-assets-of-central-azucarera-don-pedro-inc-cadpi-and-roxas-holdings-inc-rhi) · [2020 clearance announcement](https://www.pna.gov.ph/articles/1114695)
+
+| Date | Institutional event | Use in the analysis |
+|---|---|---|
+| September 2018–January 2019 | First five months with target prices, before the earlier prohibition | Early reference for trend and phase tests |
+| February 2019 | Decision on the Batangas proposal | Exclude this boundary month from the phase model |
+| March 2019–February 2020 | Interval after prohibition and before reported board approval | Test whether a relative gap had appeared before planning |
+| March–May 2020 | Reported board approval and early pandemic disruption | Estimate a separate planning-period gap |
+| June–September 2020 | Announcement, clearance and closing | Audit missing prices and test sensitivity to anticipation |
+| October 2020–January 2021 | First four full months following closing | Distinguish immediate integration from later observations |
+| February 2021–August 2025 | Stable post-closing window used in the paper | Compare with both the conventional and early baselines |
+
+## Sugar production, trading and market scope
+
+A planter delivers cane to a mill, which crushes it to produce raw sugar and molasses. Cane deteriorates after harvest. Haulage distance, collection points, milling schedules, recovery and available grinding capacity all affect the return from switching mills. Transloading stations can extend a mill’s reach across a district boundary. Where the planter and mill divide the sugar produced, the planter’s net return also depends on the sharing ratio, delivery incentives and transport costs.
+
+Raw sugar can be stored and traded after milling. A *quedan* is a warehouse receipt representing title to sugar. Trading the receipt can transfer ownership ahead of physical withdrawal or shipment. Under the SRA allocation system, Class B designates sugar for the domestic market. The observed warehouse price therefore captures a different stage of the chain from milling terms and retail sales. Production and shipments follow the milling season, while sugar orders can alter domestic availability through allocations or authorized imports. The study follows September–August crop years for descriptive comparisons. [SRA crop-year allocation order](https://www.sra.gov.ph/view_file/sugar_order/N4vAH8P9eOlxTO1) · [SRA import order](https://www.sra.gov.ph/view_file/sugar_order/wOWFllnf9FyWQJQ)
+
+| Economic question | Scope used in the study | Evidence and limitation |
+|---|---|---|
+| Could a planter switch cane deliveries if milling terms worsened? | Sugarcane milling services on Negros Island | Rival capacity, seasonal schedules, transloading and transport costs determine feasible alternatives. Warehouse prices alone cannot measure these terms. |
+| Could a buyer switch suppliers of standard raw sugar? | Wholesale standard raw sugar in the Philippines | Storage, interisland shipment and receipt trading connect mills to buyers beyond Negros. Washed or premium sugar involves additional processing and may serve different uses. |
+| Did La Carlota’s observed warehouse price change relative to comparable mills? | La Carlota and six non-URC Negros Occidental mills, with a broader Negros check | Neighbouring mills share supply and seasonal conditions. A local control group is an estimation choice within a wider trading market. |
+
+Changes in local capacity, disruptions from Typhoon Odette in December 2021, input and fuel costs, the peso exchange rate and import policy all provide competing explanations for movements in domestic prices. The sharp rise during crop year 2022–23 motivates a within-month comparison and the separate world-price checks. Common month effects absorb shared shocks. A shock with greater local impact at La Carlota can still confound the estimated relative change. The paper also draws on miller interviews about sharing and delivery incentives. The workbooks do not contain interview records or a monthly series of these terms, so the quantitative conclusions below are confined to the outcomes actually observed. [USDA 2022 sugar market report](https://apps.fas.usda.gov/newgainapi/api/Report/DownloadReportByFileName?fileName=Sugar+Semi-annual_Manila_Philippines_RP2022-0052.pdf)
+
+## Empirical framework
+
+### Treatment, outcome and counterfactual
 
 Did La Carlota’s Class B warehouse price change after URC acquired the milling assets on 30 September 2020, relative to what comparable mills experienced? The outcome is the reported price of domestic raw sugar in pesos per 50-kg bag (LKg). A change in this price alone cannot establish how milling fees, planters’ net receipts, or retail sugar prices changed.
 
 The preferred counterfactual uses First Farmers, Hawaiian-Philippine, Victorias, Lopez, Sagay and BISCOM in Negros Occidental. These mills face many of the same seasonal and regional shocks as La Carlota. A causal interpretation requires that their prices would have moved in parallel in the absence of the acquisition and that the acquisition did not materially influence the controls’ prices. Local competitive responses could violate the second assumption. The wider comparison adds Bais and HDJ Bayawan, holding the September 2018 start fixed.
 
-## Data and price coverage
+### Data and price coverage
 
 The SRA workbook supplies one monthly average for each observed mill and month. The analysis uses `classB_newPrice_ave` on the **Consolidated as of 22Sep2026** sheet. It retains positive prices, leaves unreported months missing, and gives each reporting mill-month equal weight. All windows use calendar months. September–August crop years are used only for the descriptive table.
 
@@ -56,7 +101,9 @@ The SRA workbook supplies one monthly average for each observed mill and month. 
 panel <- read_excel(sra_file, sheet = "Consolidated as of 22Sep2026") |>
   transmute(mill = MILLER, district = `MILL DISTRICT`, date = month_start(MILL_DATE),
             price = as.numeric(classB_newPrice_ave), area = as.numeric(area_harvested),
-            cane = as.numeric(cane_production)) |>
+            cane = as.numeric(cane_production), raw_mt = as.numeric(RAW_SUGAR_MT),
+            cane_mt = as.numeric(TONS_MILLED), utilization = as.numeric(capacity_utilization),
+            recovery = as.numeric(recovery)) |>
   filter(between(date, start, end)) |>
   mutate(price = if_else(is.finite(price) & price > 0, price, NA_real_),
          lp = log(price), lc = as.integer(mill == target), post = date >= closing,
@@ -64,7 +111,8 @@ panel <- read_excel(sra_file, sheet = "Consolidated as of 22Sep2026") |>
          year = as.integer(format(date, "%Y")),
          crop = year - as.integer(as.integer(format(date, "%m")) < 9L)) |>
   arrange(mill, date)
-stopifnot(!anyDuplicated(panel[c("mill", "date")]), all(negros %in% panel$mill))
+stopifnot(!anyDuplicated(panel[c("mill", "date")]), all(panel$mill %in% regions$MILL))
+panel <- left_join(panel, regions, by = c("mill" = "MILL"))
 local <- filter(panel, mill %in% c(target, controls))
 broad <- filter(panel, mill %in% c(target, broad_controls))
 coverage <- expand_grid(mill = c(target, controls), date = months) |>
@@ -199,7 +247,9 @@ The strategic-period gap was already `r percent(phase_table[["Relative differenc
 
 ## Supply conditions and comparison-mill sensitivity
 
-To reproduce the source code, take the first available annual supply value within each mill and **calendar year** of the preferred sample. Join that value to the following calendar year before taking logs. This construction preserves the first year’s missing lag and prevents a missing year from being skipped. Compare all four models on the same rows with both lagged measures present.
+The supply specification is
+$$\log P_{it}=\alpha_i+\lambda_t+\beta(LC_i\times Post_t)+\gamma Z_{i,y(t)-1}+\epsilon_{it},$$
+where $Z$ is log harvested area, log cane production, or both for the preceding calendar year. Take the first available annual supply value within each mill and **calendar year** of the preferred sample. Join that value to the following calendar year before taking logs. This construction preserves the first year’s missing lag and prevents a missing year from being skipped. Compare all four models on the same rows with both lagged measures present.
 
 ```{r supply-and-omissions}
 first_value <- function(x) dplyr::first(x[!is.na(x)], default = NA_real_)
@@ -227,13 +277,31 @@ show_results(omit_results, "Closing-date estimate after omitting the named compa
 The six estimates range from `r percent(min(omit_results[["Change (%)"]]))` to `r percent(max(omit_results[["Change (%)"]]))`. The direction survives each omission, while precision varies. These checks address dependence on the choice of a particular mill. Spillovers shared by several nearby mills remain possible.
 
 
+### Does including OPTION MPC as a comparison mill matter?
+
+The geographic tag determines which mills enter the regional benchmark. The preferred DiD selects six mills by name, and the paper’s broader check adds two more by name. As a separate control-group sensitivity, add OPTION MPC to each set, with the same dates, outcome and district clustering. OPTION MPC and Sagay share a mill district, so adding the mill adds observations without adding an independent district cluster.
+
+```{r option-control}
+option_models <- list(
+  "Preferred six controls" = timing_models[[1]],
+  "Six controls plus OPTION MPC" = did_fit(filter(panel, mill %in% c(target, controls, "OPTION_MPC"))),
+  "Broader eight controls" = timing_models[[2]],
+  "Eight controls plus OPTION MPC" = did_fit(filter(panel, mill %in% c(target, broad_controls, "OPTION_MPC")))
+)
+option_results <- model_rows(option_models)
+show_results(option_results, "Effect of explicitly adding OPTION MPC to the comparison group")
+```
+
+Adding OPTION MPC moves the preferred estimate from `r percent(option_results[["Change (%)"]][1])` to `r percent(option_results[["Change (%)"]][2])`. The broader estimate moves from `r percent(option_results[["Change (%)"]][3])` to `r percent(option_results[["Change (%)"]][4])`. This tests a change in the counterfactual beyond the geographic correction.
+
+
 ## World sugar prices and domestic price movements
 
 The international benchmark is the IMF’s **Sugar No. 11, World** series distributed by FRED (PSUGAISAUSDM). Its `Monthly` sheet reports nominal US cents per pound. SRA quotes nominal Philippine pesos per LKg. Percentage changes and indices compare movements in each series’ own currency. Differences can therefore reflect exchange-rate movements as well as domestic supply, policy and the different products and pricing points.
 
 ### Calendar alignment and regional averages
 
-Use calendar month as the join key. A month with one world quote retains that value. If the source contains multiple dated quotes in a month, take the arithmetic mean of its available positive daily values before calculating a change. The audit reports how often aggregation was necessary. A missing month stays missing. For domestic benchmarks, first give each mill one monthly price and then average across reporting mills. **Negros** includes the 13 sampled mills on Negros, including La Carlota. The paper’s mill directory places OPTION MPC in Sagay City, Negros Occidental, consistent with its SAGAY_DANAO district in the workbook. It is included here despite its Mindanao label in the exploratory notebook. The broader DiD retains the paper’s eight named controls. **Philippines** includes every reporting mill in the panel, including Negros. These are descriptive, overlapping averages weighted equally across mills. The regression continues to use individual mill prices and the paper’s comparison groups.
+Use calendar month as the join key. A month with one world quote retains that value. If the source contains multiple dated quotes in a month, take the arithmetic mean of its available positive daily values before calculating a change. The audit reports how often aggregation was necessary. A missing month stays missing. For domestic benchmarks, first give each mill one monthly price and then average across reporting mills. **Negros** includes the 13 sampled mills on Negros, including La Carlota. The paper’s mill directory places OPTION MPC in Sagay City, Negros Occidental, consistent with its SAGAY_DANAO district in the workbook. Both this report and the exploratory notebook use the mill locations in `03_data/mill_regions.csv`. The broader DiD retains the paper’s eight named controls. **Philippines** includes every reporting mill in the panel, including Negros. These are descriptive, overlapping averages weighted equally across mills. The regression continues to use individual mill prices and the paper’s comparison groups.
 
 ```{r world-data}
 quotes <- read_excel(world_file, sheet = "Monthly") |>
@@ -264,7 +332,7 @@ series_names <- c("World No. 11", "La Carlota", "Negros average", "Philippine av
 levels <- bind_rows(transmute(world_window, date, level = world, mills = NA_integer_,
                               series = series_names[1]),
                     monthly_mean(filter(local, lc == 1), series_names[2]),
-                    monthly_mean(filter(panel, mill %in% negros), series_names[3]),
+                    monthly_mean(filter(panel, SRA_REGION == "Negros"), series_names[3]),
                     monthly_mean(panel, series_names[4])) |>
   complete(series = series_names, date = months) |> mutate(series = factor(series, series_names)) |>
   arrange(series, date)
@@ -334,17 +402,92 @@ tab(select(exposure, Specification, Beta, SE, `p-value`),
 
 On the common world-data sample ($N=$ `r world_results$N[1]`), the baseline estimate is **`r percent(world_results[["Change (%)"]][1])`**. Allowing differential sensitivity to the world price level yields **`r percent(world_results[["Change (%)"]][2])`** ($p=$ `r fmt(world_results[["p-value"]][2], 3)`). Allowing differential responses to current and lagged price changes yields **`r percent(world_results[["Change (%)"]][3])`** ($p=$ `r fmt(world_results[["p-value"]][3], 3)`). The corresponding shifts from the matched baseline are `r fmt(world_results[["Change (%)"]][2] - world_results[["Change (%)"]][1])` and `r fmt(world_results[["Change (%)"]][3] - world_results[["Change (%)"]][1])` percentage points.
 
-## Assessment
+## Output, cane throughput and operating performance
+
+The price comparison cannot distinguish a change in market power from a change in costs. To examine possible mechanisms, compare La Carlota’s raw sugar output and tons of cane milled with the same six controls, followed by annual utilization and recovery. Keeping the directly acquired mill as the treated unit answers the study’s operating question. A portfolio indicator would instead combine La Carlota with mills that were already under URC ownership. Operating outcomes may themselves respond to the transaction, so the headline price equation excludes contemporaneous production and utilization.
+
+```{r mill-operations}
+# Monthly physical quantities are outcomes in their recorded units.
+# A reported zero is potentially informative. Negative or missing output is unusable.
+operating <- local |>
+  mutate(raw_mt = if_else(raw_mt >= 0, raw_mt, NA_real_),
+         cane_mt = if_else(cane_mt >= 0, cane_mt, NA_real_))
+monthly_ops <- list("Raw sugar (metric tons/month)" =
+                      fit(raw_mt ~ did | mill + date, operating),
+                    "Cane milled (metric tons/month)" =
+                      fit(cane_mt ~ did | mill + date, operating))
+# The workbook repeats the annual values. Verify uniqueness within mill-year.
+annual_fields <- c("utilization", "recovery")
+distinct_values <- operating |> group_by(mill, year) |>
+  summarise(across(all_of(annual_fields), ~n_distinct(.x, na.rm = TRUE)), .groups = "drop")
+stopifnot(all(as.matrix(distinct_values[annual_fields]) <= 1))
+annual_ops <- operating |> group_by(mill, district, lc, year) |>
+  summarise(across(all_of(annual_fields), first_value), .groups = "drop") |>
+  filter(year != 2020) |> mutate(did = lc * (year >= 2021))
+annual_models <- list("Capacity utilization (percentage points)" =
+                        fit(utilization ~ did | mill + year, annual_ops),
+                      "Sugar recovery (workbook scale, points)" =
+                        fit(recovery ~ did | mill + year, annual_ops))
+ops_row <- function(model, label) {
+  ci <- confint(model, parm = "did")
+  tibble(Outcome = label, Estimate = unname(coef(model)["did"]),
+         Lower = ci[1, 1], Upper = ci[1, 2], `p-value` = unname(pvalue(model)["did"]), N = nobs(model))
+}
+all_ops <- c(monthly_ops, annual_models)
+ops_results <- bind_rows(Map(ops_row, all_ops, names(all_ops)))
+tab(ops_results, "Post-closing differences in original units, with 95% district-clustered intervals",
+    c(0, 2, 2, 2, 3, 0))
+```
+
+The monthly estimates compare levels, including zero-output months, and use all available physical observations independently of price coverage. La Carlota’s estimated relative change was `r format(round(ops_results$Estimate[1]), big.mark=",")` metric tons of raw sugar and `r format(round(ops_results$Estimate[2]), big.mark=",")` metric tons of cane per month. The annual models collapse repeated records to one mill-year, omit the mixed-ownership year 2020 and start the post period in 2021. The last observed utilization year for La Carlota is `r max(annual_ops$year[annual_ops$lc == 1 & !is.na(annual_ops$utilization)])`. Changes in output or recovery could reflect cane availability, weather, reporting, operating schedules or mill improvements. La Carlota’s annual utilization difference was `r fmt(ops_results$Estimate[3])` percentage points above the controls’ change. Utilization also depends on rated capacity, so a higher utilization rate alone cannot establish improved technical efficiency. The annual comparisons rest on only `r ops_results$N[3]` mill-years for utilization, with the same few districts as the price analysis. None of these measures directly identifies marginal cost or planter welfare.
+
+
+## Conclusions and implications for merger review
 
 The preferred closing-date estimate measures a change in La Carlota’s relative warehouse price. The local mills saw a much larger common increase in price levels. The phase estimates date part of La Carlota’s relative movement to the period after the February 2019 prohibition and before the September 2020 closing. A missing treated price throughout June–September 2020, possible responses by competing mills, and inference based on one treated district limit causal attribution. Allowing La Carlota to respond differently to world prices changes the estimated post-closing gap by about `r fmt(abs(world_results[["Change (%)"]][2] - world_results[["Change (%)"]][1]))` percentage points in the level model. A similar estimate under the short-run specification suggests that differential exposure, as modeled here, explains little of the preferred relative price movement. The remaining gap still admits explanations other than the acquisition.
 
-## Reproduce the report
+The results support a narrow conclusion for merger review. La Carlota traded at a modestly higher price relative to its own pre-closing position against nearby mills, even as the island experienced a much larger swing in price levels. This evidence is consistent with the clearance assessment that other suppliers would continue to constrain wholesale raw sugar pricing. It provides limited evidence on whether planters retained the same net return or how much spare capacity competing mills had at peak harvest.
 
-From the repository root, run `rmarkdown::render("La_Carlota_impact_replication.Rmd")`. The analysis reads the two checked-in workbooks and runs offline with R, Pandoc and the packages loaded above, plus `knitr` and `rmarkdown`. Input file checksums and package versions identify the data and software used for this run.
+For a future retrospective, the most informative additions would be dated mill-level bids or warehouse sales in June–September 2020, actual planter switching and haulage records, and monthly milling shares and delivery incentives. These would address the missing event window and test the upstream competitive mechanism directly. Information on mill-specific import exposure and peso-denominated landed costs would also distinguish international transmission from domestic policy shocks.
+
+## Annex. Mill coverage on Negros
+
+The regional benchmark uses every reporting mill on the island. The following table shows which mills identify each comparison and how much directly observed price support each one supplies. Price months are counted before fixed-effect singleton removal.
+
+```{r negros-coverage}
+mill_coverage <- panel |> filter(SRA_REGION == "Negros") |>
+  mutate(role = case_when(mill == target ~ "Treated mill",
+                          mill %in% controls ~ "Preferred and broader control",
+                          mill %in% broad_controls ~ "Broader control",
+                          mill == "OPTION_MPC" ~ "Additional control sensitivity",
+                          TRUE ~ "Regional average only")) |>
+  group_by(mill, district, role) |>
+  summarise(`Pre-closing prices` = sum(!post & !is.na(price)),
+            `Post-closing prices` = sum(post & !is.na(price)), .groups = "drop")
+tab(mill_coverage, "Negros mills in the consolidated price workbook", 0)
+```
+
+## Sources and reproducibility
+
+The research design follows the treated-versus-comparison approach in Ashenfelter and Hosken (2010), *The Effect of Mergers on Consumer Prices: Evidence from Five Mergers on the Enforcement Margin*. The Philippine application follows the October 2026 study’s Sections IV–V and adds the world-price and operating-performance analyses. [Journal article](https://doi.org/10.1086/605092)
+
+The consolidated SRA workbook supplies the domestic empirical series. The IMF Primary Commodity Prices series, distributed through FRED, supplies the monthly world benchmark. The regional notebook uses the earlier combined mill file in `02_output`; its relative levels are descriptive and cover its own data period. The price models in this study use the consolidated workbook in `03_data`. [World Sugar No. 11 series and units](https://fred.stlouisfed.org/series/PSUGAISAUSDM)
+
+### Render the study
+
+The GitHub study and the HTML report are generated from [the R Markdown source](La_Carlota_impact_replication.Rmd). Run the following from the repository root to regenerate both editions.
+
+```r
+rmarkdown::render("La_Carlota_impact_replication.Rmd", output_format = "html_document")
+rmarkdown::render("La_Carlota_impact_replication.Rmd", output_format = "github_document",
+                  output_file = "README.md")
+```
+
+The analysis reads the two checked-in workbooks and the mill-region crosswalk and runs offline with R, Pandoc and the packages loaded above, plus `knitr` and `rmarkdown`. Input file checksums and package versions identify the data and software used for this run.
 
 ```{r provenance}
-tab(tibble(File = basename(c(sra_file, world_file)),
-           MD5 = unname(tools::md5sum(c(sra_file, world_file)))), "Input workbooks")
+tab(tibble(File = basename(c(sra_file, world_file, region_file)),
+           MD5 = unname(tools::md5sum(c(sra_file, world_file, region_file)))), "Input files")
 sessionInfo()
 ```
 
