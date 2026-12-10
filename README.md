@@ -132,9 +132,7 @@ Farmers, Hawaiian-Philippine, Victorias, Lopez, Sagay, BISCOM and OPTION
 MPC) and two in Negros Oriental (Bais and HDJ Bayawan). These mills
 share the island’s milling season and regional supply conditions. A
 causal interpretation requires parallel trends outside the excluded
-window and limited spillovers to comparison mills. The original six and
-the eight-mill group that includes Bais and HDJ Bayawan provide
-sensitivity checks on the same dates.
+window and limited spillovers to comparison mills.
 
 ### Anticipation window
 
@@ -222,18 +220,17 @@ caution.
 
 <div class="figure" style="text-align: center">
 
-<img src="figures/urc_rhi/event-study-1.png" alt="La Carlota’s relative log price against two control groups. The vertical line marks October 2020."  />
+<img src="figures/urc_rhi/event-study-1.png" alt="La Carlota’s relative log price against nine Negros comparison mills. The vertical line marks October 2020."  />
 <p class="caption">
-La Carlota’s relative log price against two control groups. The vertical
-line marks October 2020.
+La Carlota’s relative log price against nine Negros comparison mills.
+The vertical line marks October 2020.
 </p>
 
 </div>
 
-In April 2020, the relative log-price difference from May was -0.039
-using the preferred controls and -0.038 using the original six. Planning
-for the acquisition and the early pandemic overlap this period.
-June–September is excluded from both event studies. The path compares
+In April 2020, the relative log-price difference from May was -0.039.
+Planning for the acquisition and the early pandemic overlap this period.
+June–September is excluded from the event study. The path compares
 prices before the public announcement and after closing.
 
 | Diagnostic                                   | Estimate | p-value |
@@ -254,26 +251,23 @@ The main model is
 $\log P_{it}=\alpha_i+\lambda_t+\beta(LC_i\times Post_t)+\epsilon_{it}$,
 where $Post_t$ begins in October 2020. The relative percentage change is
 $100[\exp(\beta)-1]$. All price regressions use mill and calendar
-month-year fixed effects, district-clustered inference and the same
-singleton-removal convention as the paper’s reported estimation counts.
+month-year fixed effects, district-clustered inference and recursive
+removal of fixed-effect singletons.
 
 | Specification                                 |   Beta |     SE | Change (%) | Lower 95% (%) | Upper 95% (%) | p-value |   N |
 |:----------------------------------------------|-------:|-------:|-----------:|--------------:|--------------:|--------:|----:|
 | Preferred nine controls                       | 0.0087 | 0.0020 |       0.87 |          0.40 |          1.35 |   0.003 | 587 |
-| Original six controls, same dates             | 0.0074 | 0.0023 |       0.75 |          0.19 |          1.31 |   0.017 | 430 |
-| Eight controls, same dates                    | 0.0087 | 0.0022 |       0.88 |          0.36 |          1.40 |   0.004 | 527 |
 | Nine controls, exclude March–September 2020   | 0.0077 | 0.0027 |       0.77 |          0.15 |          1.40 |   0.021 | 558 |
 | Nine controls, stable post from February 2021 | 0.0083 | 0.0022 |       0.83 |          0.32 |          1.35 |   0.006 | 551 |
 | Nine controls, early pre vs stable post       | 0.0195 | 0.0052 |       1.97 |          0.77 |          3.19 |   0.005 | 435 |
-| Six controls, early pre vs stable post        | 0.0173 | 0.0053 |       1.74 |          0.43 |          3.06 |   0.017 | 315 |
 
 Post-closing and alternative timing estimates
 
 The preferred estimate is **0.87%** (district-clustered $p=$ 0.003) on
-587 observations. The original six controls give 0.75% over the same
-months. Starting the post-period in February 2021 omits the first four
-full months of integration. The early-versus-stable comparisons also
-capture any relative movement between early 2019 and closing.
+587 observations. Starting the post-period in February 2021 omits the
+first four full months of integration. The early-versus-stable
+comparison also captures any relative movement between early 2019 and
+closing.
 
 | Phase                                 | La Carlota price months | Relative difference (%) |
 |:--------------------------------------|------------------------:|------------------------:|
@@ -362,7 +356,7 @@ workbook. Both this report and the exploratory notebook use the mill
 locations in `03_data/mill_regions.csv`. **Philippines** includes every
 reporting mill in the panel, including Negros. These are descriptive,
 overlapping averages weighted equally across mills. The regression
-continues to use individual mill prices and the comparison groups
+continues to use individual mill prices and the nine comparison mills
 defined above.
 
 | Calendar months | With world price | With multiple quotes | With no quote |
@@ -541,21 +535,21 @@ following table shows which mills identify each comparison and how much
 directly observed price support each one supplies. Price months are
 counted before fixed-effect singleton removal.
 
-| mill          | district     | role                               | Pre-closing prices | Post-closing prices |
-|:--------------|:-------------|:-----------------------------------|-------------------:|--------------------:|
-| BAIS          | BAIS_URSUMCO | Preferred control                  |                 13 |                  36 |
-| BISCOM        | BISCOM       | Preferred and original-six control |                 16 |                  41 |
-| FIRST_FARMERS | FF/BACMUR    | Preferred and original-six control |                 18 |                  47 |
-| HAWAIIAN_PH   | HPCO         | Preferred and original-six control |                 17 |                  43 |
-| HDJ_BAYAWAN   | BAYAWAN      | Preferred control                  |                  7 |                  39 |
-| LA_CARLOTA    | LA_CARLOTA   | Treated mill                       |                 16 |                  41 |
-| LOPEZ         | LOPEZ        | Preferred and original-six control |                 17 |                  47 |
-| OPTION_MPC    | SAGAY_DANAO  | Preferred control                  |                 15 |                  45 |
-| SAGAY         | SAGAY_DANAO  | Preferred and original-six control |                 19 |                  46 |
-| TOLONG        | TOLONG       | Regional average only              |                 14 |                  28 |
-| URC_SONEDCO   | SONEDCO      | Regional average only              |                 16 |                  43 |
-| URC_URSUMCO   | BAIS_URSUMCO | Regional average only              |                 11 |                  36 |
-| VICTORIAS     | VICTORIAS    | Preferred and original-six control |                 18 |                  48 |
+| mill          | district     | role                  | Pre-closing prices | Post-closing prices |
+|:--------------|:-------------|:----------------------|-------------------:|--------------------:|
+| BAIS          | BAIS_URSUMCO | Preferred control     |                 13 |                  36 |
+| BISCOM        | BISCOM       | Preferred control     |                 16 |                  41 |
+| FIRST_FARMERS | FF/BACMUR    | Preferred control     |                 18 |                  47 |
+| HAWAIIAN_PH   | HPCO         | Preferred control     |                 17 |                  43 |
+| HDJ_BAYAWAN   | BAYAWAN      | Preferred control     |                  7 |                  39 |
+| LA_CARLOTA    | LA_CARLOTA   | Treated mill          |                 16 |                  41 |
+| LOPEZ         | LOPEZ        | Preferred control     |                 17 |                  47 |
+| OPTION_MPC    | SAGAY_DANAO  | Preferred control     |                 15 |                  45 |
+| SAGAY         | SAGAY_DANAO  | Preferred control     |                 19 |                  46 |
+| TOLONG        | TOLONG       | Regional average only |                 14 |                  28 |
+| URC_SONEDCO   | SONEDCO      | Regional average only |                 16 |                  43 |
+| URC_URSUMCO   | BAIS_URSUMCO | Regional average only |                 11 |                  36 |
+| VICTORIAS     | VICTORIAS    | Preferred control     |                 18 |                  48 |
 
 Negros mills in the consolidated price workbook
 
