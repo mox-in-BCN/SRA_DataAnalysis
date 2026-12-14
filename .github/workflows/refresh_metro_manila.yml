@@ -9,23 +9,54 @@ on:
       - '.github/workflows/refresh_metro_manila.yml'
 permissions:
   contents: write
+concurrency:
+  group: sra-metro-manila-main
+  cancel-in-progress: false
 jobs:
   scrape:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+          fetch-depth: 0
+          lfs: true
+      - uses: actions/setup-python@v6
         with:
           python-version: '3.11'
-      - run: pip install requests beautifulsoup4 pdfplumber pandas
+      - run: pip install requests beautifulsoup4 pdfplumber pandas matplotlib openpyxl nbconvert ipykernel
       - name: Extract and aggregate SRA PDF archive
         run: python scripts/scrape_metro_manila_prices.py
+      - name: Preserve extracted CSVs
+        uses: actions/upload-artifact@v4
+        with:
+          name: metro-manila-data
+          path: 03_data/metro_manila*.csv
       - name: Commit refreshed data
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add 03_data/metro_manila_prices_monthly.csv 03_data/metro_manila_monthly_averages.csv 03_data/metro_manila_pdf_audit.csv
+          git add 03_data/metro_manila*.csv
           if ! git diff --cached --quiet; then
             git commit -m "data: refresh Metro Manila SRA monthly prices"
-            git push
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
+      - name: Execute EDA and embed charts
+        run: |
+          jupyter nbconvert --to notebook --execute --inplace --ExecutePreprocessor.timeout=600 Metro_Manila_Sugar_Prices_EDA.ipynb
+      - name: Preserve executed notebook
+        uses: actions/upload-artifact@v4
+        with:
+          name: metro-manila-eda
+          path: |
+            Metro_Manila_Sugar_Prices_EDA.ipynb
+            03_data/metro_manila_negros_comparison_monthly.csv
+      - name: Commit executed notebook
+        run: |
+          git add Metro_Manila_Sugar_Prices_EDA.ipynb 03_data/metro_manila_negros_comparison_monthly.csv
+          if ! git diff --cached --quiet; then
+            git commit -m "analysis: execute Metro Manila sugar price EDA"
+            git pull --rebase origin main
+            git push origin HEAD:main
           fi
