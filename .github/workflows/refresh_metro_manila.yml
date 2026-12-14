@@ -1,0 +1,31 @@
+name: Refresh SRA Metro Manila monthly prices
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '15 4 1 * *'
+  push:
+    paths:
+      - 'scripts/scrape_metro_manila_prices.py'
+      - '.github/workflows/refresh_metro_manila.yml'
+permissions:
+  contents: write
+jobs:
+  scrape:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install requests beautifulsoup4 pdfplumber pandas
+      - name: Extract and aggregate SRA PDF archive
+        run: python scripts/scrape_metro_manila_prices.py
+      - name: Commit refreshed data
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add 03_data/metro_manila_prices_monthly.csv 03_data/metro_manila_monthly_averages.csv 03_data/metro_manila_pdf_audit.csv
+          if ! git diff --cached --quiet; then
+            git commit -m "data: refresh Metro Manila SRA monthly prices"
+            git push
+          fi
