@@ -15,7 +15,7 @@ date,price_level,retail_channel,sugar_type,price_php_per_kg,aggregation,observat
 2018-05-01,wholesale,,refined,48.460000,mean_of_unique_weekly_reports,8,https://www.sra.gov.ph/view_file/metro_manila_prices/VglPq4zNiiIZyNC | https://www.sra.gov.ph/view_file/metro_manila_prices/mRsXsRtbvdL9o0q
 2018-05-01,wholesale,,washed,40.912500,mean_of_unique_weekly_reports,8,https://www.sra.gov.ph/view_file/metro_manila_prices/VglPq4zNiiIZyNC | https://www.sra.gov.ph/view_file/metro_manila_prices/mRsXsRtbvdL9o0q
 2018-06-01,wholesale,,raw,42.280000,mean_of_unique_weekly_reports,6,https://www.sra.gov.ph/view_file/metro_manila_prices/WeiNIDz0dgfkBRc | https://www.sra.gov.ph/view_file/metro_manila_prices/rzgvtPK2waPNIpq
-2018-06-01,wholesale,,refined,57.066667,mean_of_unique_weekly_reports,6,https://www.sra.gov.ph/view_file/metro_manila_prices/WeiNIDz0dgfkBRc | https://www.sra.gov.ph/view_file/metro_manila_prices/rzgvtPK2waPNIpq
+2018-06-01,wholesale,,refined,56.720000,mean_of_unique_weekly_reports,6,https://www.sra.gov.ph/view_file/metro_manila_prices/WeiNIDz0dgfkBRc | https://www.sra.gov.ph/view_file/metro_manila_prices/rzgvtPK2waPNIpq
 2018-06-01,wholesale,,washed,45.233333,mean_of_unique_weekly_reports,6,https://www.sra.gov.ph/view_file/metro_manila_prices/WeiNIDz0dgfkBRc | https://www.sra.gov.ph/view_file/metro_manila_prices/rzgvtPK2waPNIpq
 2018-09-01,wholesale,,raw,39.166600,published_monthly_average,1,https://www.sra.gov.ph/view_file/metro_manila_prices/PNANSPWnf2mhylA
 2018-09-01,wholesale,,refined,51.395200,published_monthly_average,1,https://www.sra.gov.ph/view_file/metro_manila_prices/PNANSPWnf2mhylA
