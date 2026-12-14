@@ -1,7 +1,7 @@
 date,source,series,php_per_kg
-2017-09-01,Metro Manila SRA price monitoring,,29.004800
-2017-09-01,Metro Manila SRA price monitoring,,39.547600
-2017-09-01,Metro Manila SRA price monitoring,,32.662800
+2017-09-01,Metro Manila SRA price monitoring,wholesale / raw,29.004800
+2017-09-01,Metro Manila SRA price monitoring,wholesale / refined,39.547600
+2017-09-01,Metro Manila SRA price monitoring,wholesale / washed,32.662800
 2017-09-01,Negros SRA Class B warehouse,Negros mean (all mills),27.228889
 2017-09-01,Negros SRA Class B warehouse,Non-URC Negros,27.228889
 2017-10-01,Negros SRA Class B warehouse,La Carlota,26.115250
@@ -16,9 +16,9 @@ date,source,series,php_per_kg
 2017-12-01,Negros SRA Class B warehouse,Negros mean (all mills),26.060228
 2017-12-01,Negros SRA Class B warehouse,Non-URC Negros,26.093552
 2017-12-01,Negros SRA Class B warehouse,URC cohort (fixed),25.960257
-2018-01-01,Metro Manila SRA price monitoring,,19.880000
-2018-01-01,Metro Manila SRA price monitoring,,54.520000
-2018-01-01,Metro Manila SRA price monitoring,,43.250000
+2018-01-01,Metro Manila SRA price monitoring,wholesale / raw,19.880000
+2018-01-01,Metro Manila SRA price monitoring,wholesale / refined,54.520000
+2018-01-01,Metro Manila SRA price monitoring,wholesale / washed,43.250000
 2018-01-01,Negros SRA Class B warehouse,La Carlota,27.921750
 2018-01-01,Negros SRA Class B warehouse,Negros mean (all mills),27.897500
 2018-01-01,Negros SRA Class B warehouse,Non-URC Negros,27.917583
@@ -27,66 +27,66 @@ date,source,series,php_per_kg
 2018-02-01,Negros SRA Class B warehouse,Negros mean (all mills),27.814988
 2018-02-01,Negros SRA Class B warehouse,Non-URC Negros,27.831750
 2018-02-01,Negros SRA Class B warehouse,URC cohort (fixed),27.764700
-2018-03-01,Metro Manila SRA price monitoring,,31.574286
-2018-03-01,Metro Manila SRA price monitoring,,41.734343
-2018-03-01,Metro Manila SRA price monitoring,,33.721429
+2018-03-01,Metro Manila SRA price monitoring,wholesale / raw,31.574286
+2018-03-01,Metro Manila SRA price monitoring,wholesale / refined,41.734343
+2018-03-01,Metro Manila SRA price monitoring,wholesale / washed,33.721429
 2018-03-01,Negros SRA Class B warehouse,La Carlota,30.736850
 2018-03-01,Negros SRA Class B warehouse,Negros mean (all mills),30.458847
 2018-03-01,Negros SRA Class B warehouse,Non-URC Negros,30.465546
 2018-03-01,Negros SRA Class B warehouse,URC cohort (fixed),30.438750
-2018-04-01,Metro Manila SRA price monitoring,,37.080000
-2018-04-01,Metro Manila SRA price monitoring,,47.080000
-2018-04-01,Metro Manila SRA price monitoring,,39.800000
+2018-04-01,Metro Manila SRA price monitoring,wholesale / raw,37.080000
+2018-04-01,Metro Manila SRA price monitoring,wholesale / refined,47.080000
+2018-04-01,Metro Manila SRA price monitoring,wholesale / washed,39.800000
 2018-04-01,Negros SRA Class B warehouse,La Carlota,33.139800
 2018-04-01,Negros SRA Class B warehouse,Negros mean (all mills),33.195437
 2018-04-01,Negros SRA Class B warehouse,Non-URC Negros,33.268978
 2018-04-01,Negros SRA Class B warehouse,URC cohort (fixed),32.974813
-2018-05-01,Metro Manila SRA price monitoring,,38.325000
-2018-05-01,Metro Manila SRA price monitoring,,48.460000
-2018-05-01,Metro Manila SRA price monitoring,,40.912500
+2018-05-01,Metro Manila SRA price monitoring,wholesale / raw,38.325000
+2018-05-01,Metro Manila SRA price monitoring,wholesale / refined,48.460000
+2018-05-01,Metro Manila SRA price monitoring,wholesale / washed,40.912500
 2018-05-01,Negros SRA Class B warehouse,La Carlota,34.417600
 2018-05-01,Negros SRA Class B warehouse,Negros mean (all mills),35.930031
 2018-05-01,Negros SRA Class B warehouse,Non-URC Negros,36.036980
 2018-05-01,Negros SRA Class B warehouse,URC cohort (fixed),35.609183
-2018-06-01,Metro Manila SRA price monitoring,,42.280000
-2018-06-01,Metro Manila SRA price monitoring,,57.066667
-2018-06-01,Metro Manila SRA price monitoring,,45.233333
+2018-06-01,Metro Manila SRA price monitoring,wholesale / raw,42.280000
+2018-06-01,Metro Manila SRA price monitoring,wholesale / refined,57.066667
+2018-06-01,Metro Manila SRA price monitoring,wholesale / washed,45.233333
 2018-06-01,Negros SRA Class B warehouse,Negros mean (all mills),40.098202
 2018-06-01,Negros SRA Class B warehouse,Non-URC Negros,40.061885
 2018-06-01,Negros SRA Class B warehouse,URC cohort (fixed),40.388733
 2018-07-01,Negros SRA Class B warehouse,Negros mean (all mills),40.090667
 2018-07-01,Negros SRA Class B warehouse,Non-URC Negros,40.090667
-2018-09-01,Metro Manila SRA price monitoring,,39.166600
-2018-09-01,Metro Manila SRA price monitoring,,51.395200
-2018-09-01,Metro Manila SRA price monitoring,,43.771400
+2018-09-01,Metro Manila SRA price monitoring,wholesale / raw,39.166600
+2018-09-01,Metro Manila SRA price monitoring,wholesale / refined,51.395200
+2018-09-01,Metro Manila SRA price monitoring,wholesale / washed,43.771400
 2018-09-01,Negros SRA Class B warehouse,La Carlota,32.600000
 2018-09-01,Negros SRA Class B warehouse,Negros mean (all mills),33.468676
 2018-09-01,Negros SRA Class B warehouse,Non-URC Negros,33.689480
 2018-09-01,Negros SRA Class B warehouse,URC cohort (fixed),32.916667
-2018-10-01,Metro Manila SRA price monitoring,,37.918600
-2018-10-01,Metro Manila SRA price monitoring,,49.470400
-2018-10-01,Metro Manila SRA price monitoring,,43.657800
+2018-10-01,Metro Manila SRA price monitoring,wholesale / raw,37.918600
+2018-10-01,Metro Manila SRA price monitoring,wholesale / refined,49.470400
+2018-10-01,Metro Manila SRA price monitoring,wholesale / washed,43.657800
 2018-10-01,Negros SRA Class B warehouse,La Carlota,31.640067
 2018-10-01,Negros SRA Class B warehouse,Negros mean (all mills),32.483889
 2018-10-01,Negros SRA Class B warehouse,Non-URC Negros,32.699990
 2018-10-01,Negros SRA Class B warehouse,URC cohort (fixed),31.727533
-2018-11-01,Metro Manila SRA price monitoring,,35.333400
-2018-11-01,Metro Manila SRA price monitoring,,44.771400
-2018-11-01,Metro Manila SRA price monitoring,,40.822800
+2018-11-01,Metro Manila SRA price monitoring,wholesale / raw,35.333400
+2018-11-01,Metro Manila SRA price monitoring,wholesale / refined,44.771400
+2018-11-01,Metro Manila SRA price monitoring,wholesale / washed,40.822800
 2018-11-01,Negros SRA Class B warehouse,La Carlota,30.050000
 2018-11-01,Negros SRA Class B warehouse,Negros mean (all mills),30.921030
 2018-11-01,Negros SRA Class B warehouse,Non-URC Negros,31.118787
 2018-11-01,Negros SRA Class B warehouse,URC cohort (fixed),30.130000
-2018-12-01,Metro Manila SRA price monitoring,,35.220000
-2018-12-01,Metro Manila SRA price monitoring,,44.260000
-2018-12-01,Metro Manila SRA price monitoring,,40.056000
+2018-12-01,Metro Manila SRA price monitoring,wholesale / raw,35.220000
+2018-12-01,Metro Manila SRA price monitoring,wholesale / refined,44.260000
+2018-12-01,Metro Manila SRA price monitoring,wholesale / washed,40.056000
 2018-12-01,Negros SRA Class B warehouse,La Carlota,30.320000
 2018-12-01,Negros SRA Class B warehouse,Negros mean (all mills),31.417693
 2018-12-01,Negros SRA Class B warehouse,Non-URC Negros,31.561813
 2018-12-01,Negros SRA Class B warehouse,URC cohort (fixed),30.985333
-2019-01-01,Metro Manila SRA price monitoring,,35.200000
-2019-01-01,Metro Manila SRA price monitoring,,44.233400
-2019-01-01,Metro Manila SRA price monitoring,,39.960000
+2019-01-01,Metro Manila SRA price monitoring,wholesale / raw,35.200000
+2019-01-01,Metro Manila SRA price monitoring,wholesale / refined,44.233400
+2019-01-01,Metro Manila SRA price monitoring,wholesale / washed,39.960000
 2019-01-01,Negros SRA Class B warehouse,La Carlota,30.067500
 2019-01-01,Negros SRA Class B warehouse,Negros mean (all mills),30.885338
 2019-01-01,Negros SRA Class B warehouse,Non-URC Negros,31.096839
@@ -108,394 +108,394 @@ date,source,series,php_per_kg
 2019-05-01,Negros SRA Class B warehouse,URC cohort (fixed),30.000000
 2019-06-01,Negros SRA Class B warehouse,Negros mean (all mills),30.265333
 2019-06-01,Negros SRA Class B warehouse,Non-URC Negros,30.265333
-2019-09-01,Metro Manila SRA price monitoring,,33.755000
-2019-09-01,Metro Manila SRA price monitoring,,45.865000
-2019-09-01,Metro Manila SRA price monitoring,,36.443800
+2019-09-01,Metro Manila SRA price monitoring,wholesale / raw,33.755000
+2019-09-01,Metro Manila SRA price monitoring,wholesale / refined,45.865000
+2019-09-01,Metro Manila SRA price monitoring,wholesale / washed,36.443800
 2019-09-01,Negros SRA Class B warehouse,Negros mean (all mills),30.441333
 2019-09-01,Negros SRA Class B warehouse,Non-URC Negros,30.441333
-2019-10-01,Metro Manila SRA price monitoring,,33.773400
-2019-10-01,Metro Manila SRA price monitoring,,45.560000
-2019-10-01,Metro Manila SRA price monitoring,,36.450000
+2019-10-01,Metro Manila SRA price monitoring,wholesale / raw,33.773400
+2019-10-01,Metro Manila SRA price monitoring,wholesale / refined,45.560000
+2019-10-01,Metro Manila SRA price monitoring,wholesale / washed,36.450000
 2019-10-01,Negros SRA Class B warehouse,La Carlota,29.054067
 2019-10-01,Negros SRA Class B warehouse,Negros mean (all mills),29.398965
 2019-10-01,Negros SRA Class B warehouse,Non-URC Negros,29.645231
 2019-10-01,Negros SRA Class B warehouse,URC cohort (fixed),28.537033
-2019-11-01,Metro Manila SRA price monitoring,,33.400000
-2019-11-01,Metro Manila SRA price monitoring,,43.670000
-2019-11-01,Metro Manila SRA price monitoring,,35.712600
+2019-11-01,Metro Manila SRA price monitoring,wholesale / raw,33.400000
+2019-11-01,Metro Manila SRA price monitoring,wholesale / refined,43.670000
+2019-11-01,Metro Manila SRA price monitoring,wholesale / washed,35.712600
 2019-11-01,Negros SRA Class B warehouse,La Carlota,30.060550
 2019-11-01,Negros SRA Class B warehouse,Negros mean (all mills),30.289608
 2019-11-01,Negros SRA Class B warehouse,Non-URC Negros,30.268306
 2019-11-01,Negros SRA Class B warehouse,URC cohort (fixed),30.353517
-2019-12-01,Metro Manila SRA price monitoring,,33.400000
-2019-12-01,Metro Manila SRA price monitoring,,43.520000
-2019-12-01,Metro Manila SRA price monitoring,,35.525000
+2019-12-01,Metro Manila SRA price monitoring,wholesale / raw,33.400000
+2019-12-01,Metro Manila SRA price monitoring,wholesale / refined,43.520000
+2019-12-01,Metro Manila SRA price monitoring,wholesale / washed,35.525000
 2019-12-01,Negros SRA Class B warehouse,La Carlota,29.902267
 2019-12-01,Negros SRA Class B warehouse,Negros mean (all mills),30.362492
 2019-12-01,Negros SRA Class B warehouse,Non-URC Negros,30.403071
 2019-12-01,Negros SRA Class B warehouse,URC cohort (fixed),30.240756
-2020-01-01,Metro Manila SRA price monitoring,,34.235600
-2020-01-01,Metro Manila SRA price monitoring,,44.422200
-2020-01-01,Metro Manila SRA price monitoring,,36.219400
+2020-01-01,Metro Manila SRA price monitoring,wholesale / raw,34.235600
+2020-01-01,Metro Manila SRA price monitoring,wholesale / refined,44.422200
+2020-01-01,Metro Manila SRA price monitoring,wholesale / washed,36.219400
 2020-01-01,Negros SRA Class B warehouse,La Carlota,30.123000
 2020-01-01,Negros SRA Class B warehouse,Negros mean (all mills),30.441936
 2020-01-01,Negros SRA Class B warehouse,Non-URC Negros,30.452217
 2020-01-01,Negros SRA Class B warehouse,URC cohort (fixed),30.407667
-2020-02-01,Metro Manila SRA price monitoring,,34.634200
-2020-02-01,Metro Manila SRA price monitoring,,45.251400
-2020-02-01,Metro Manila SRA price monitoring,,36.214200
+2020-02-01,Metro Manila SRA price monitoring,wholesale / raw,34.634200
+2020-02-01,Metro Manila SRA price monitoring,wholesale / refined,45.251400
+2020-02-01,Metro Manila SRA price monitoring,wholesale / washed,36.214200
 2020-02-01,Negros SRA Class B warehouse,La Carlota,30.538250
 2020-02-01,Negros SRA Class B warehouse,Negros mean (all mills),30.866123
 2020-02-01,Negros SRA Class B warehouse,Non-URC Negros,30.897635
 2020-02-01,Negros SRA Class B warehouse,URC cohort (fixed),30.761083
-2020-03-01,Metro Manila SRA price monitoring,,34.620000
-2020-03-01,Metro Manila SRA price monitoring,,45.680000
-2020-03-01,Metro Manila SRA price monitoring,,36.500000
+2020-03-01,Metro Manila SRA price monitoring,wholesale / raw,34.620000
+2020-03-01,Metro Manila SRA price monitoring,wholesale / refined,45.680000
+2020-03-01,Metro Manila SRA price monitoring,wholesale / washed,36.500000
 2020-03-01,Negros SRA Class B warehouse,La Carlota,29.348440
 2020-03-01,Negros SRA Class B warehouse,Negros mean (all mills),29.109564
 2020-03-01,Negros SRA Class B warehouse,Non-URC Negros,29.707589
 2020-03-01,Negros SRA Class B warehouse,URC cohort (fixed),27.116147
-2020-04-01,Metro Manila SRA price monitoring,,34.183400
-2020-04-01,Metro Manila SRA price monitoring,,45.400000
-2020-04-01,Metro Manila SRA price monitoring,,36.416600
+2020-04-01,Metro Manila SRA price monitoring,wholesale / raw,34.183400
+2020-04-01,Metro Manila SRA price monitoring,wholesale / refined,45.400000
+2020-04-01,Metro Manila SRA price monitoring,wholesale / washed,36.416600
 2020-04-01,Negros SRA Class B warehouse,La Carlota,27.048800
 2020-04-01,Negros SRA Class B warehouse,Negros mean (all mills),28.497461
 2020-04-01,Negros SRA Class B warehouse,Non-URC Negros,28.491474
 2020-04-01,Negros SRA Class B warehouse,URC cohort (fixed),28.524400
-2020-05-01,Metro Manila SRA price monitoring,,35.416600
-2020-05-01,Metro Manila SRA price monitoring,,45.213800
-2020-05-01,Metro Manila SRA price monitoring,,36.986200
+2020-05-01,Metro Manila SRA price monitoring,wholesale / raw,35.416600
+2020-05-01,Metro Manila SRA price monitoring,wholesale / refined,45.213800
+2020-05-01,Metro Manila SRA price monitoring,wholesale / washed,36.986200
 2020-05-01,Negros SRA Class B warehouse,La Carlota,31.157800
 2020-05-01,Negros SRA Class B warehouse,Negros mean (all mills),31.523936
 2020-05-01,Negros SRA Class B warehouse,Non-URC Negros,31.560549
 2020-05-01,Negros SRA Class B warehouse,URC cohort (fixed),31.157800
-2020-06-01,Metro Manila SRA price monitoring,,34.722200
-2020-06-01,Metro Manila SRA price monitoring,,44.897200
-2020-06-01,Metro Manila SRA price monitoring,,37.133400
+2020-06-01,Metro Manila SRA price monitoring,wholesale / raw,34.722200
+2020-06-01,Metro Manila SRA price monitoring,wholesale / refined,44.897200
+2020-06-01,Metro Manila SRA price monitoring,wholesale / washed,37.133400
 2020-06-01,Negros SRA Class B warehouse,Negros mean (all mills),30.710000
 2020-06-01,Negros SRA Class B warehouse,Non-URC Negros,30.710000
-2020-07-01,Metro Manila SRA price monitoring,,34.890000
-2020-07-01,Metro Manila SRA price monitoring,,44.484200
-2020-07-01,Metro Manila SRA price monitoring,,37.872200
+2020-07-01,Metro Manila SRA price monitoring,wholesale / raw,34.890000
+2020-07-01,Metro Manila SRA price monitoring,wholesale / refined,44.484200
+2020-07-01,Metro Manila SRA price monitoring,wholesale / washed,37.872200
 2020-07-01,Negros SRA Class B warehouse,Negros mean (all mills),28.200000
 2020-07-01,Negros SRA Class B warehouse,Non-URC Negros,28.200000
-2020-08-01,Metro Manila SRA price monitoring,,34.622200
-2020-08-01,Metro Manila SRA price monitoring,,42.877800
-2020-08-01,Metro Manila SRA price monitoring,,37.400000
-2020-09-01,Metro Manila SRA price monitoring,,34.826600
-2020-09-01,Metro Manila SRA price monitoring,,43.029000
-2020-09-01,Metro Manila SRA price monitoring,,37.251400
+2020-08-01,Metro Manila SRA price monitoring,wholesale / raw,34.622200
+2020-08-01,Metro Manila SRA price monitoring,wholesale / refined,42.877800
+2020-08-01,Metro Manila SRA price monitoring,wholesale / washed,37.400000
+2020-09-01,Metro Manila SRA price monitoring,wholesale / raw,34.826600
+2020-09-01,Metro Manila SRA price monitoring,wholesale / refined,43.029000
+2020-09-01,Metro Manila SRA price monitoring,wholesale / washed,37.251400
 2020-09-01,Negros SRA Class B warehouse,Negros mean (all mills),30.436867
 2020-09-01,Negros SRA Class B warehouse,Non-URC Negros,30.436867
-2020-10-01,Metro Manila SRA price monitoring,,34.138800
-2020-10-01,Metro Manila SRA price monitoring,,42.439000
-2020-10-01,Metro Manila SRA price monitoring,,37.107200
+2020-10-01,Metro Manila SRA price monitoring,wholesale / raw,34.138800
+2020-10-01,Metro Manila SRA price monitoring,wholesale / refined,42.439000
+2020-10-01,Metro Manila SRA price monitoring,wholesale / washed,37.107200
 2020-10-01,Negros SRA Class B warehouse,La Carlota,28.680600
 2020-10-01,Negros SRA Class B warehouse,Negros mean (all mills),29.213840
 2020-10-01,Negros SRA Class B warehouse,Non-URC Negros,29.387144
 2020-10-01,Negros SRA Class B warehouse,URC cohort (fixed),28.693925
-2020-11-01,Metro Manila SRA price monitoring,,33.905600
-2020-11-01,Metro Manila SRA price monitoring,,42.372200
-2020-11-01,Metro Manila SRA price monitoring,,37.057200
+2020-11-01,Metro Manila SRA price monitoring,wholesale / raw,33.905600
+2020-11-01,Metro Manila SRA price monitoring,wholesale / refined,42.372200
+2020-11-01,Metro Manila SRA price monitoring,wholesale / washed,37.057200
 2020-11-01,Negros SRA Class B warehouse,La Carlota,30.403680
 2020-11-01,Negros SRA Class B warehouse,Negros mean (all mills),30.436561
 2020-11-01,Negros SRA Class B warehouse,Non-URC Negros,30.429512
 2020-11-01,Negros SRA Class B warehouse,URC cohort (fixed),30.455360
-2020-12-01,Metro Manila SRA price monitoring,,34.017800
-2020-12-01,Metro Manila SRA price monitoring,,43.048800
-2020-12-01,Metro Manila SRA price monitoring,,37.040000
+2020-12-01,Metro Manila SRA price monitoring,wholesale / raw,34.017800
+2020-12-01,Metro Manila SRA price monitoring,wholesale / refined,43.048800
+2020-12-01,Metro Manila SRA price monitoring,wholesale / washed,37.040000
 2020-12-01,Negros SRA Class B warehouse,La Carlota,30.216650
 2020-12-01,Negros SRA Class B warehouse,Negros mean (all mills),30.436899
 2020-12-01,Negros SRA Class B warehouse,Non-URC Negros,30.525126
 2020-12-01,Negros SRA Class B warehouse,URC cohort (fixed),30.172217
-2021-01-01,Metro Manila SRA price monitoring,,34.222200
-2021-01-01,Metro Manila SRA price monitoring,,43.311200
-2021-01-01,Metro Manila SRA price monitoring,,36.942800
+2021-01-01,Metro Manila SRA price monitoring,wholesale / raw,34.222200
+2021-01-01,Metro Manila SRA price monitoring,wholesale / refined,43.311200
+2021-01-01,Metro Manila SRA price monitoring,wholesale / washed,36.942800
 2021-01-01,Negros SRA Class B warehouse,La Carlota,30.109760
 2021-01-01,Negros SRA Class B warehouse,Negros mean (all mills),30.320580
 2021-01-01,Negros SRA Class B warehouse,Non-URC Negros,30.397098
 2021-01-01,Negros SRA Class B warehouse,URC cohort (fixed),30.091027
-2021-02-01,Metro Manila SRA price monitoring,,34.389000
-2021-02-01,Metro Manila SRA price monitoring,,43.452800
-2021-02-01,Metro Manila SRA price monitoring,,36.985800
+2021-02-01,Metro Manila SRA price monitoring,wholesale / raw,34.389000
+2021-02-01,Metro Manila SRA price monitoring,wholesale / refined,43.452800
+2021-02-01,Metro Manila SRA price monitoring,wholesale / washed,36.985800
 2021-02-01,Negros SRA Class B warehouse,La Carlota,30.290000
 2021-02-01,Negros SRA Class B warehouse,Negros mean (all mills),30.560109
 2021-02-01,Negros SRA Class B warehouse,Non-URC Negros,30.640642
 2021-02-01,Negros SRA Class B warehouse,URC cohort (fixed),30.291667
-2021-03-01,Metro Manila SRA price monitoring,,34.812200
-2021-03-01,Metro Manila SRA price monitoring,,44.054400
-2021-03-01,Metro Manila SRA price monitoring,,37.200000
+2021-03-01,Metro Manila SRA price monitoring,wholesale / raw,34.812200
+2021-03-01,Metro Manila SRA price monitoring,wholesale / refined,44.054400
+2021-03-01,Metro Manila SRA price monitoring,wholesale / washed,37.200000
 2021-03-01,Negros SRA Class B warehouse,La Carlota,31.940667
 2021-03-01,Negros SRA Class B warehouse,Negros mean (all mills),32.201194
 2021-03-01,Negros SRA Class B warehouse,Non-URC Negros,32.301285
 2021-03-01,Negros SRA Class B warehouse,URC cohort (fixed),31.867556
-2021-04-01,Metro Manila SRA price monitoring,,36.031200
-2021-04-01,Metro Manila SRA price monitoring,,45.518800
-2021-04-01,Metro Manila SRA price monitoring,,38.641600
+2021-04-01,Metro Manila SRA price monitoring,wholesale / raw,36.031200
+2021-04-01,Metro Manila SRA price monitoring,wholesale / refined,45.518800
+2021-04-01,Metro Manila SRA price monitoring,wholesale / washed,38.641600
 2021-04-01,Negros SRA Class B warehouse,La Carlota,33.202650
 2021-04-01,Negros SRA Class B warehouse,Negros mean (all mills),33.578379
 2021-04-01,Negros SRA Class B warehouse,Non-URC Negros,33.739628
 2021-04-01,Negros SRA Class B warehouse,URC cohort (fixed),33.040883
-2021-05-01,Metro Manila SRA price monitoring,,36.437600
-2021-05-01,Metro Manila SRA price monitoring,,46.231200
-2021-05-01,Metro Manila SRA price monitoring,,39.275000
+2021-05-01,Metro Manila SRA price monitoring,wholesale / raw,36.437600
+2021-05-01,Metro Manila SRA price monitoring,wholesale / refined,46.231200
+2021-05-01,Metro Manila SRA price monitoring,wholesale / washed,39.275000
 2021-05-01,Negros SRA Class B warehouse,La Carlota,32.907200
 2021-05-01,Negros SRA Class B warehouse,Negros mean (all mills),33.447489
 2021-05-01,Negros SRA Class B warehouse,Non-URC Negros,33.593731
 2021-05-01,Negros SRA Class B warehouse,URC cohort (fixed),32.960018
-2021-06-01,Metro Manila SRA price monitoring,,36.545000
-2021-06-01,Metro Manila SRA price monitoring,,46.240000
-2021-06-01,Metro Manila SRA price monitoring,,39.593400
+2021-06-01,Metro Manila SRA price monitoring,wholesale / raw,36.545000
+2021-06-01,Metro Manila SRA price monitoring,wholesale / refined,46.240000
+2021-06-01,Metro Manila SRA price monitoring,wholesale / washed,39.593400
 2021-06-01,Negros SRA Class B warehouse,Negros mean (all mills),32.648447
 2021-06-01,Negros SRA Class B warehouse,Non-URC Negros,32.835558
 2021-06-01,Negros SRA Class B warehouse,URC cohort (fixed),31.900000
-2021-07-01,Metro Manila SRA price monitoring,,36.718800
-2021-07-01,Metro Manila SRA price monitoring,,46.187600
-2021-07-01,Metro Manila SRA price monitoring,,40.633400
+2021-07-01,Metro Manila SRA price monitoring,wholesale / raw,36.718800
+2021-07-01,Metro Manila SRA price monitoring,wholesale / refined,46.187600
+2021-07-01,Metro Manila SRA price monitoring,wholesale / washed,40.633400
 2021-07-01,Negros SRA Class B warehouse,Negros mean (all mills),32.266667
 2021-07-01,Negros SRA Class B warehouse,Non-URC Negros,32.266667
-2021-08-01,Metro Manila SRA price monitoring,,36.643750
-2021-08-01,Metro Manila SRA price monitoring,,46.193750
-2021-08-01,Metro Manila SRA price monitoring,,40.750000
+2021-08-01,Metro Manila SRA price monitoring,wholesale / raw,36.643750
+2021-08-01,Metro Manila SRA price monitoring,wholesale / refined,46.193750
+2021-08-01,Metro Manila SRA price monitoring,wholesale / washed,40.750000
 2021-08-01,Negros SRA Class B warehouse,Negros mean (all mills),32.824700
 2021-08-01,Negros SRA Class B warehouse,Non-URC Negros,32.824700
-2021-09-01,Metro Manila SRA price monitoring,,36.365000
-2021-09-01,Metro Manila SRA price monitoring,,46.865000
-2021-09-01,Metro Manila SRA price monitoring,,39.753400
+2021-09-01,Metro Manila SRA price monitoring,wholesale / raw,36.365000
+2021-09-01,Metro Manila SRA price monitoring,wholesale / refined,46.865000
+2021-09-01,Metro Manila SRA price monitoring,wholesale / washed,39.753400
 2021-09-01,Negros SRA Class B warehouse,La Carlota,31.765050
 2021-09-01,Negros SRA Class B warehouse,Negros mean (all mills),32.369979
 2021-09-01,Negros SRA Class B warehouse,Non-URC Negros,32.556960
 2021-09-01,Negros SRA Class B warehouse,URC cohort (fixed),31.902525
-2021-10-01,Metro Manila SRA price monitoring,,36.243800
-2021-10-01,Metro Manila SRA price monitoring,,47.693800
-2021-10-01,Metro Manila SRA price monitoring,,39.516600
+2021-10-01,Metro Manila SRA price monitoring,wholesale / raw,36.243800
+2021-10-01,Metro Manila SRA price monitoring,wholesale / refined,47.693800
+2021-10-01,Metro Manila SRA price monitoring,wholesale / washed,39.516600
 2021-10-01,Negros SRA Class B warehouse,La Carlota,33.798200
 2021-10-01,Negros SRA Class B warehouse,Negros mean (all mills),34.207988
 2021-10-01,Negros SRA Class B warehouse,Non-URC Negros,34.339739
 2021-10-01,Negros SRA Class B warehouse,URC cohort (fixed),33.746860
-2021-11-01,Metro Manila SRA price monitoring,,36.750000
-2021-11-01,Metro Manila SRA price monitoring,,48.225000
-2021-11-01,Metro Manila SRA price monitoring,,39.683400
+2021-11-01,Metro Manila SRA price monitoring,wholesale / raw,36.750000
+2021-11-01,Metro Manila SRA price monitoring,wholesale / refined,48.225000
+2021-11-01,Metro Manila SRA price monitoring,wholesale / washed,39.683400
 2021-11-01,Negros SRA Class B warehouse,La Carlota,33.125150
 2021-11-01,Negros SRA Class B warehouse,Negros mean (all mills),33.703588
 2021-11-01,Negros SRA Class B warehouse,Non-URC Negros,33.845065
 2021-11-01,Negros SRA Class B warehouse,URC cohort (fixed),33.232000
-2021-12-01,Metro Manila SRA price monitoring,,36.975000
-2021-12-01,Metro Manila SRA price monitoring,,49.115000
-2021-12-01,Metro Manila SRA price monitoring,,39.786600
+2021-12-01,Metro Manila SRA price monitoring,wholesale / raw,36.975000
+2021-12-01,Metro Manila SRA price monitoring,wholesale / refined,49.115000
+2021-12-01,Metro Manila SRA price monitoring,wholesale / washed,39.786600
 2021-12-01,Negros SRA Class B warehouse,La Carlota,34.286533
 2021-12-01,Negros SRA Class B warehouse,Negros mean (all mills),34.582719
 2021-12-01,Negros SRA Class B warehouse,Non-URC Negros,34.666882
 2021-12-01,Negros SRA Class B warehouse,URC cohort (fixed),34.302178
-2022-01-01,Metro Manila SRA price monitoring,,39.143800
-2022-01-01,Metro Manila SRA price monitoring,,56.268800
-2022-01-01,Metro Manila SRA price monitoring,,41.841600
+2022-01-01,Metro Manila SRA price monitoring,wholesale / raw,39.143800
+2022-01-01,Metro Manila SRA price monitoring,wholesale / refined,56.268800
+2022-01-01,Metro Manila SRA price monitoring,wholesale / washed,41.841600
 2022-01-01,Negros SRA Class B warehouse,La Carlota,37.829520
 2022-01-01,Negros SRA Class B warehouse,Negros mean (all mills),38.276495
 2022-01-01,Negros SRA Class B warehouse,Non-URC Negros,38.477292
 2022-01-01,Negros SRA Class B warehouse,URC cohort (fixed),37.607173
-2022-02-01,Metro Manila SRA price monitoring,,40.191800
-2022-02-01,Metro Manila SRA price monitoring,,59.625000
-2022-02-01,Metro Manila SRA price monitoring,,42.675000
+2022-02-01,Metro Manila SRA price monitoring,wholesale / raw,40.191800
+2022-02-01,Metro Manila SRA price monitoring,wholesale / refined,59.625000
+2022-02-01,Metro Manila SRA price monitoring,wholesale / washed,42.675000
 2022-02-01,Negros SRA Class B warehouse,La Carlota,36.556200
 2022-02-01,Negros SRA Class B warehouse,Negros mean (all mills),36.777019
 2022-02-01,Negros SRA Class B warehouse,Non-URC Negros,36.934005
 2022-02-01,Negros SRA Class B warehouse,URC cohort (fixed),36.253733
-2022-03-01,Metro Manila SRA price monitoring,,40.889800
-2022-03-01,Metro Manila SRA price monitoring,,59.663400
-2022-03-01,Metro Manila SRA price monitoring,,43.274000
+2022-03-01,Metro Manila SRA price monitoring,wholesale / raw,40.889800
+2022-03-01,Metro Manila SRA price monitoring,wholesale / refined,59.663400
+2022-03-01,Metro Manila SRA price monitoring,wholesale / washed,43.274000
 2022-03-01,Negros SRA Class B warehouse,La Carlota,41.035250
 2022-03-01,Negros SRA Class B warehouse,Negros mean (all mills),41.328222
 2022-03-01,Negros SRA Class B warehouse,Non-URC Negros,41.514798
 2022-03-01,Negros SRA Class B warehouse,URC cohort (fixed),40.706300
-2022-04-01,Metro Manila SRA price monitoring,,46.325400
-2022-04-01,Metro Manila SRA price monitoring,,62.698000
-2022-04-01,Metro Manila SRA price monitoring,,48.440600
+2022-04-01,Metro Manila SRA price monitoring,wholesale / raw,46.325400
+2022-04-01,Metro Manila SRA price monitoring,wholesale / refined,62.698000
+2022-04-01,Metro Manila SRA price monitoring,wholesale / washed,48.440600
 2022-04-01,Negros SRA Class B warehouse,La Carlota,44.050000
 2022-04-01,Negros SRA Class B warehouse,Negros mean (all mills),44.814864
 2022-04-01,Negros SRA Class B warehouse,Non-URC Negros,45.142411
 2022-04-01,Negros SRA Class B warehouse,URC cohort (fixed),43.832222
-2022-05-01,Metro Manila SRA price monitoring,,51.415800
-2022-05-01,Metro Manila SRA price monitoring,,64.695800
-2022-05-01,Metro Manila SRA price monitoring,,54.023800
+2022-05-01,Metro Manila SRA price monitoring,wholesale / raw,51.415800
+2022-05-01,Metro Manila SRA price monitoring,wholesale / refined,64.695800
+2022-05-01,Metro Manila SRA price monitoring,wholesale / washed,54.023800
 2022-05-01,Negros SRA Class B warehouse,La Carlota,46.700000
 2022-05-01,Negros SRA Class B warehouse,Negros mean (all mills),46.967618
 2022-05-01,Negros SRA Class B warehouse,Non-URC Negros,47.052350
 2022-05-01,Negros SRA Class B warehouse,URC cohort (fixed),46.741667
-2022-06-01,Metro Manila SRA price monitoring,,54.774800
-2022-06-01,Metro Manila SRA price monitoring,,71.212000
-2022-06-01,Metro Manila SRA price monitoring,,57.000800
+2022-06-01,Metro Manila SRA price monitoring,wholesale / raw,54.774800
+2022-06-01,Metro Manila SRA price monitoring,wholesale / refined,71.212000
+2022-06-01,Metro Manila SRA price monitoring,wholesale / washed,57.000800
 2022-06-01,Negros SRA Class B warehouse,Negros mean (all mills),47.549950
 2022-06-01,Negros SRA Class B warehouse,Non-URC Negros,47.533267
 2022-06-01,Negros SRA Class B warehouse,URC cohort (fixed),47.600000
-2022-07-01,Metro Manila SRA price monitoring,,60.892200
-2022-07-01,Metro Manila SRA price monitoring,,84.714600
-2022-07-01,Metro Manila SRA price monitoring,,63.907000
+2022-07-01,Metro Manila SRA price monitoring,wholesale / raw,60.892200
+2022-07-01,Metro Manila SRA price monitoring,wholesale / refined,84.714600
+2022-07-01,Metro Manila SRA price monitoring,wholesale / washed,63.907000
 2022-07-01,Negros SRA Class B warehouse,Negros mean (all mills),47.400000
 2022-07-01,Negros SRA Class B warehouse,Non-URC Negros,47.400000
-2022-08-01,Metro Manila SRA price monitoring,,64.691000
-2022-08-01,Metro Manila SRA price monitoring,,92.054600
-2022-08-01,Metro Manila SRA price monitoring,,67.080000
+2022-08-01,Metro Manila SRA price monitoring,wholesale / raw,64.691000
+2022-08-01,Metro Manila SRA price monitoring,wholesale / refined,92.054600
+2022-08-01,Metro Manila SRA price monitoring,wholesale / washed,67.080000
 2022-08-01,Negros SRA Class B warehouse,La Carlota,54.780000
 2022-08-01,Negros SRA Class B warehouse,Negros mean (all mills),56.539820
 2022-08-01,Negros SRA Class B warehouse,Non-URC Negros,56.979775
 2022-08-01,Negros SRA Class B warehouse,URC cohort (fixed),54.780000
-2022-09-01,Metro Manila SRA price monitoring,retail / grocery_supermarket / raw,4.740000
+2022-09-01,Metro Manila SRA price monitoring,retail / grocery_supermarket / raw,74.740000
 2022-09-01,Metro Manila SRA price monitoring,retail / grocery_supermarket / refined,95.020000
 2022-09-01,Metro Manila SRA price monitoring,retail / grocery_supermarket / washed,76.070000
-2022-09-01,Metro Manila SRA price monitoring,retail / wet_market / raw,3.270000
+2022-09-01,Metro Manila SRA price monitoring,retail / wet_market / raw,73.270000
 2022-09-01,Metro Manila SRA price monitoring,retail / wet_market / refined,97.860000
 2022-09-01,Metro Manila SRA price monitoring,retail / wet_market / washed,75.930000
-2022-09-01,Metro Manila SRA price monitoring,,7.667000
-2022-09-01,Metro Manila SRA price monitoring,,92.131600
-2022-09-01,Metro Manila SRA price monitoring,,70.338000
+2022-09-01,Metro Manila SRA price monitoring,wholesale / raw,67.667000
+2022-09-01,Metro Manila SRA price monitoring,wholesale / refined,92.131600
+2022-09-01,Metro Manila SRA price monitoring,wholesale / washed,70.338000
 2022-09-01,Negros SRA Class B warehouse,La Carlota,67.450000
 2022-09-01,Negros SRA Class B warehouse,Negros mean (all mills),68.626461
 2022-09-01,Negros SRA Class B warehouse,Non-URC Negros,69.002550
 2022-09-01,Negros SRA Class B warehouse,URC cohort (fixed),67.310150
-2022-10-01,Metro Manila SRA price monitoring,retail / grocery_supermarket / raw,2.720000
+2022-10-01,Metro Manila SRA price monitoring,retail / grocery_supermarket / raw,82.720000
 2022-10-01,Metro Manila SRA price monitoring,retail / grocery_supermarket / refined,99.700000
 2022-10-01,Metro Manila SRA price monitoring,retail / grocery_supermarket / washed,81.610000
-2022-10-01,Metro Manila SRA price monitoring,retail / wet_market / raw,5.610000
+2022-10-01,Metro Manila SRA price monitoring,retail / wet_market / raw,85.610000
 2022-10-01,Metro Manila SRA price monitoring,retail / wet_market / refined,102.700000
 2022-10-01,Metro Manila SRA price monitoring,retail / wet_market / washed,88.950000
-2022-10-01,Metro Manila SRA price monitoring,,19.435000
-2022-10-01,Metro Manila SRA price monitoring,,94.942600
-2022-10-01,Metro Manila SRA price monitoring,,82.261800
+2022-10-01,Metro Manila SRA price monitoring,wholesale / raw,79.435000
+2022-10-01,Metro Manila SRA price monitoring,wholesale / refined,94.942600
+2022-10-01,Metro Manila SRA price monitoring,wholesale / washed,82.261800
 2022-10-01,Negros SRA Class B warehouse,La Carlota,65.670400
 2022-10-01,Negros SRA Class B warehouse,Negros mean (all mills),65.382425
 2022-10-01,Negros SRA Class B warehouse,Non-URC Negros,65.367578
 2022-10-01,Negros SRA Class B warehouse,URC cohort (fixed),65.449240
-2022-11-01,Metro Manila SRA price monitoring,retail / grocery_supermarket / raw,7.970000
+2022-11-01,Metro Manila SRA price monitoring,retail / grocery_supermarket / raw,87.970000
 2022-11-01,Metro Manila SRA price monitoring,retail / grocery_supermarket / refined,101.850000
 2022-11-01,Metro Manila SRA price monitoring,retail / grocery_supermarket / washed,88.720000
-2022-11-01,Metro Manila SRA price monitoring,retail / wet_market / raw,5.470000
+2022-11-01,Metro Manila SRA price monitoring,retail / wet_market / raw,85.470000
 2022-11-01,Metro Manila SRA price monitoring,retail / wet_market / refined,101.070000
 2022-11-01,Metro Manila SRA price monitoring,retail / wet_market / washed,88.860000
-2022-11-01,Metro Manila SRA price monitoring,,15.953600
-2022-11-01,Metro Manila SRA price monitoring,,90.904000
-2022-11-01,Metro Manila SRA price monitoring,,79.489000
+2022-11-01,Metro Manila SRA price monitoring,wholesale / raw,75.953600
+2022-11-01,Metro Manila SRA price monitoring,wholesale / refined,90.904000
+2022-11-01,Metro Manila SRA price monitoring,wholesale / washed,79.489000
 2022-11-01,Negros SRA Class B warehouse,La Carlota,65.990000
 2022-11-01,Negros SRA Class B warehouse,Negros mean (all mills),66.396138
 2022-11-01,Negros SRA Class B warehouse,Non-URC Negros,66.401320
 2022-11-01,Negros SRA Class B warehouse,URC cohort (fixed),66.378867
-2022-12-01,Metro Manila SRA price monitoring,retail / grocery_supermarket / raw,8.680000
+2022-12-01,Metro Manila SRA price monitoring,retail / grocery_supermarket / raw,88.680000
 2022-12-01,Metro Manila SRA price monitoring,retail / grocery_supermarket / refined,101.450000
 2022-12-01,Metro Manila SRA price monitoring,retail / grocery_supermarket / washed,89.810000
-2022-12-01,Metro Manila SRA price monitoring,retail / wet_market / raw,5.540000
+2022-12-01,Metro Manila SRA price monitoring,retail / wet_market / raw,85.540000
 2022-12-01,Metro Manila SRA price monitoring,retail / wet_market / refined,97.790000
 2022-12-01,Metro Manila SRA price monitoring,retail / wet_market / washed,88.430000
-2022-12-01,Metro Manila SRA price monitoring,,14.049400
-2022-12-01,Metro Manila SRA price monitoring,,88.087200
-2022-12-01,Metro Manila SRA price monitoring,,77.502200
+2022-12-01,Metro Manila SRA price monitoring,wholesale / raw,74.049400
+2022-12-01,Metro Manila SRA price monitoring,wholesale / refined,88.087200
+2022-12-01,Metro Manila SRA price monitoring,wholesale / washed,77.502200
 2022-12-01,Negros SRA Class B warehouse,La Carlota,61.925000
 2022-12-01,Negros SRA Class B warehouse,Negros mean (all mills),62.139642
 2022-12-01,Negros SRA Class B warehouse,Non-URC Negros,62.246930
 2022-12-01,Negros SRA Class B warehouse,URC cohort (fixed),61.782017
-2023-01-01,Metro Manila SRA price monitoring,retail / grocery_supermarket / raw,70.574000
-2023-01-01,Metro Manila SRA price monitoring,retail / grocery_supermarket / refined,97.686000
-2023-01-01,Metro Manila SRA price monitoring,retail / grocery_supermarket / washed,89.224000
-2023-01-01,Metro Manila SRA price monitoring,retail / wet_market / raw,63.504000
-2023-01-01,Metro Manila SRA price monitoring,retail / wet_market / refined,89.242000
-2023-01-01,Metro Manila SRA price monitoring,retail / wet_market / washed,83.094000
-2023-01-01,Metro Manila SRA price monitoring,,13.968200
-2023-01-01,Metro Manila SRA price monitoring,,89.427400
-2023-01-01,Metro Manila SRA price monitoring,,76.861200
+2023-01-01,Metro Manila SRA price monitoring,retail / grocery_supermarket / raw,89.560000
+2023-01-01,Metro Manila SRA price monitoring,retail / grocery_supermarket / refined,100.780000
+2023-01-01,Metro Manila SRA price monitoring,retail / grocery_supermarket / washed,90.350000
+2023-01-01,Metro Manila SRA price monitoring,retail / wet_market / raw,85.480000
+2023-01-01,Metro Manila SRA price monitoring,retail / wet_market / refined,97.220000
+2023-01-01,Metro Manila SRA price monitoring,retail / wet_market / washed,88.090000
+2023-01-01,Metro Manila SRA price monitoring,wholesale / raw,73.968200
+2023-01-01,Metro Manila SRA price monitoring,wholesale / refined,89.427400
+2023-01-01,Metro Manila SRA price monitoring,wholesale / washed,76.861200
 2023-01-01,Negros SRA Class B warehouse,La Carlota,70.240120
 2023-01-01,Negros SRA Class B warehouse,Negros mean (all mills),70.361794
 2023-01-01,Negros SRA Class B warehouse,Non-URC Negros,70.390160
 2023-01-01,Negros SRA Class B warehouse,URC cohort (fixed),70.267240
-2023-02-01,Metro Manila SRA price monitoring,retail / grocery_supermarket / raw,9.510000
+2023-02-01,Metro Manila SRA price monitoring,retail / grocery_supermarket / raw,89.510000
 2023-02-01,Metro Manila SRA price monitoring,retail / grocery_supermarket / refined,104.450000
 2023-02-01,Metro Manila SRA price monitoring,retail / grocery_supermarket / washed,91.280000
-2023-02-01,Metro Manila SRA price monitoring,retail / wet_market / raw,7.360000
+2023-02-01,Metro Manila SRA price monitoring,retail / wet_market / raw,87.360000
 2023-02-01,Metro Manila SRA price monitoring,retail / wet_market / refined,98.340000
 2023-02-01,Metro Manila SRA price monitoring,retail / wet_market / washed,89.290000
-2023-02-01,Metro Manila SRA price monitoring,,15.236400
-2023-02-01,Metro Manila SRA price monitoring,,91.191000
-2023-02-01,Metro Manila SRA price monitoring,,77.405600
+2023-02-01,Metro Manila SRA price monitoring,wholesale / raw,75.236400
+2023-02-01,Metro Manila SRA price monitoring,wholesale / refined,91.191000
+2023-02-01,Metro Manila SRA price monitoring,wholesale / washed,77.405600
 2023-02-01,Negros SRA Class B warehouse,La Carlota,62.110050
 2023-02-01,Negros SRA Class B warehouse,Negros mean (all mills),63.051973
 2023-02-01,Negros SRA Class B warehouse,Non-URC Negros,63.293065
 2023-02-01,Negros SRA Class B warehouse,URC cohort (fixed),62.248333
-2023-03-01,Metro Manila SRA price monitoring,retail / grocery_supermarket / raw,9.770000
+2023-03-01,Metro Manila SRA price monitoring,retail / grocery_supermarket / raw,89.770000
 2023-03-01,Metro Manila SRA price monitoring,retail / grocery_supermarket / refined,105.470000
 2023-03-01,Metro Manila SRA price monitoring,retail / grocery_supermarket / washed,91.590000
-2023-03-01,Metro Manila SRA price monitoring,retail / wet_market / raw,6.980000
+2023-03-01,Metro Manila SRA price monitoring,retail / wet_market / raw,86.980000
 2023-03-01,Metro Manila SRA price monitoring,retail / wet_market / refined,98.060000
 2023-03-01,Metro Manila SRA price monitoring,retail / wet_market / washed,89.330000
-2023-03-01,Metro Manila SRA price monitoring,,12.464800
-2023-03-01,Metro Manila SRA price monitoring,,87.248600
-2023-03-01,Metro Manila SRA price monitoring,,75.505200
+2023-03-01,Metro Manila SRA price monitoring,wholesale / raw,72.464800
+2023-03-01,Metro Manila SRA price monitoring,wholesale / refined,87.248600
+2023-03-01,Metro Manila SRA price monitoring,wholesale / washed,75.505200
 2023-03-01,Negros SRA Class B warehouse,La Carlota,61.325000
 2023-03-01,Negros SRA Class B warehouse,Negros mean (all mills),62.790742
 2023-03-01,Negros SRA Class B warehouse,Non-URC Negros,63.252740
 2023-03-01,Negros SRA Class B warehouse,URC cohort (fixed),61.250750
-2023-04-01,Metro Manila SRA price monitoring,retail / grocery_supermarket / raw,0.040000
+2023-04-01,Metro Manila SRA price monitoring,retail / grocery_supermarket / raw,90.040000
 2023-04-01,Metro Manila SRA price monitoring,retail / grocery_supermarket / refined,105.700000
 2023-04-01,Metro Manila SRA price monitoring,retail / grocery_supermarket / washed,91.860000
-2023-04-01,Metro Manila SRA price monitoring,retail / wet_market / raw,6.630000
+2023-04-01,Metro Manila SRA price monitoring,retail / wet_market / raw,86.630000
 2023-04-01,Metro Manila SRA price monitoring,retail / wet_market / refined,98.860000
 2023-04-01,Metro Manila SRA price monitoring,retail / wet_market / washed,89.700000
-2023-04-01,Metro Manila SRA price monitoring,,11.621400
-2023-04-01,Metro Manila SRA price monitoring,,85.160800
-2023-04-01,Metro Manila SRA price monitoring,,74.445800
+2023-04-01,Metro Manila SRA price monitoring,wholesale / raw,71.621400
+2023-04-01,Metro Manila SRA price monitoring,wholesale / refined,85.160800
+2023-04-01,Metro Manila SRA price monitoring,wholesale / washed,74.445800
 2023-04-01,Negros SRA Class B warehouse,La Carlota,61.300000
 2023-04-01,Negros SRA Class B warehouse,Negros mean (all mills),64.106545
 2023-04-01,Negros SRA Class B warehouse,Non-URC Negros,64.321013
 2023-04-01,Negros SRA Class B warehouse,URC cohort (fixed),63.391650
-2023-05-01,Metro Manila SRA price monitoring,retail / grocery_supermarket / raw,9.140000
+2023-05-01,Metro Manila SRA price monitoring,retail / grocery_supermarket / raw,89.140000
 2023-05-01,Metro Manila SRA price monitoring,retail / grocery_supermarket / refined,105.430000
 2023-05-01,Metro Manila SRA price monitoring,retail / grocery_supermarket / washed,91.520000
-2023-05-01,Metro Manila SRA price monitoring,retail / wet_market / raw,6.130000
+2023-05-01,Metro Manila SRA price monitoring,retail / wet_market / raw,86.130000
 2023-05-01,Metro Manila SRA price monitoring,retail / wet_market / refined,97.430000
 2023-05-01,Metro Manila SRA price monitoring,retail / wet_market / washed,88.380000
-2023-05-01,Metro Manila SRA price monitoring,,12.892800
-2023-05-01,Metro Manila SRA price monitoring,,84.064200
-2023-05-01,Metro Manila SRA price monitoring,,75.633400
+2023-05-01,Metro Manila SRA price monitoring,wholesale / raw,72.892800
+2023-05-01,Metro Manila SRA price monitoring,wholesale / refined,84.064200
+2023-05-01,Metro Manila SRA price monitoring,wholesale / washed,75.633400
 2023-05-01,Negros SRA Class B warehouse,Negros mean (all mills),64.441756
 2023-05-01,Negros SRA Class B warehouse,Non-URC Negros,64.053225
 2023-05-01,Negros SRA Class B warehouse,URC cohort (fixed),67.550000
-2023-06-01,Metro Manila SRA price monitoring,retail / grocery_supermarket / raw,8.140000
+2023-06-01,Metro Manila SRA price monitoring,retail / grocery_supermarket / raw,88.140000
 2023-06-01,Metro Manila SRA price monitoring,retail / grocery_supermarket / refined,104.160000
 2023-06-01,Metro Manila SRA price monitoring,retail / grocery_supermarket / washed,91.160000
-2023-06-01,Metro Manila SRA price monitoring,retail / wet_market / raw,5.660000
+2023-06-01,Metro Manila SRA price monitoring,retail / wet_market / raw,85.660000
 2023-06-01,Metro Manila SRA price monitoring,retail / wet_market / refined,96.220000
 2023-06-01,Metro Manila SRA price monitoring,retail / wet_market / washed,88.010000
-2023-06-01,Metro Manila SRA price monitoring,,13.894400
-2023-06-01,Metro Manila SRA price monitoring,,83.308600
-2023-06-01,Metro Manila SRA price monitoring,,76.403200
+2023-06-01,Metro Manila SRA price monitoring,wholesale / raw,73.894400
+2023-06-01,Metro Manila SRA price monitoring,wholesale / refined,83.308600
+2023-06-01,Metro Manila SRA price monitoring,wholesale / washed,76.403200
 2023-06-01,Negros SRA Class B warehouse,Negros mean (all mills),60.000000
 2023-06-01,Negros SRA Class B warehouse,Non-URC Negros,60.000000
-2023-07-01,Metro Manila SRA price monitoring,retail / grocery_supermarket / raw,7.920000
+2023-07-01,Metro Manila SRA price monitoring,retail / grocery_supermarket / raw,87.920000
 2023-07-01,Metro Manila SRA price monitoring,retail / grocery_supermarket / refined,103.870000
 2023-07-01,Metro Manila SRA price monitoring,retail / grocery_supermarket / washed,91.220000
-2023-07-01,Metro Manila SRA price monitoring,retail / wet_market / raw,5.330000
+2023-07-01,Metro Manila SRA price monitoring,retail / wet_market / raw,85.330000
 2023-07-01,Metro Manila SRA price monitoring,retail / wet_market / refined,95.310000
 2023-07-01,Metro Manila SRA price monitoring,retail / wet_market / washed,87.680000
-2023-07-01,Metro Manila SRA price monitoring,,13.475000
-2023-07-01,Metro Manila SRA price monitoring,,81.546200
-2023-07-01,Metro Manila SRA price monitoring,,76.358400
+2023-07-01,Metro Manila SRA price monitoring,wholesale / raw,73.475000
+2023-07-01,Metro Manila SRA price monitoring,wholesale / refined,81.546200
+2023-07-01,Metro Manila SRA price monitoring,wholesale / washed,76.358400
 2023-07-01,Negros SRA Class B warehouse,Negros mean (all mills),60.000000
 2023-07-01,Negros SRA Class B warehouse,Non-URC Negros,60.000000
-2023-08-01,Metro Manila SRA price monitoring,retail / grocery_supermarket / raw,7.810000
-2023-08-01,Metro Manila SRA price monitoring,retail / grocery_supermarket / refined,103.470000
-2023-08-01,Metro Manila SRA price monitoring,retail / grocery_supermarket / washed,91.020000
-2023-08-01,Metro Manila SRA price monitoring,retail / wet_market / raw,5.230000
-2023-08-01,Metro Manila SRA price monitoring,retail / wet_market / refined,94.620000
-2023-08-01,Metro Manila SRA price monitoring,retail / wet_market / washed,87.620000
-2023-08-01,Metro Manila SRA price monitoring,,13.460000
-2023-08-01,Metro Manila SRA price monitoring,,80.941400
-2023-08-01,Metro Manila SRA price monitoring,,76.053400
+2023-08-01,Metro Manila SRA price monitoring,retail / grocery_supermarket / raw,87.320000
+2023-08-01,Metro Manila SRA price monitoring,retail / grocery_supermarket / refined,102.590000
+2023-08-01,Metro Manila SRA price monitoring,retail / grocery_supermarket / washed,90.730000
+2023-08-01,Metro Manila SRA price monitoring,retail / wet_market / raw,84.860000
+2023-08-01,Metro Manila SRA price monitoring,retail / wet_market / refined,94.280000
+2023-08-01,Metro Manila SRA price monitoring,retail / wet_market / washed,87.250000
+2023-08-01,Metro Manila SRA price monitoring,wholesale / raw,73.460000
+2023-08-01,Metro Manila SRA price monitoring,wholesale / refined,80.941400
+2023-08-01,Metro Manila SRA price monitoring,wholesale / washed,76.053400
 2023-09-01,Metro Manila SRA price monitoring,retail / grocery_supermarket / raw,87.040000
 2023-09-01,Metro Manila SRA price monitoring,retail / grocery_supermarket / refined,101.860000
 2023-09-01,Metro Manila SRA price monitoring,retail / grocery_supermarket / washed,90.590000
 2023-09-01,Metro Manila SRA price monitoring,retail / wet_market / raw,83.870000
 2023-09-01,Metro Manila SRA price monitoring,retail / wet_market / refined,93.080000
 2023-09-01,Metro Manila SRA price monitoring,retail / wet_market / washed,86.250000
-2023-09-01,Metro Manila SRA price monitoring,,70.249400
-2023-09-01,Metro Manila SRA price monitoring,,80.339400
-2023-09-01,Metro Manila SRA price monitoring,,75.461400
+2023-09-01,Metro Manila SRA price monitoring,wholesale / raw,70.249400
+2023-09-01,Metro Manila SRA price monitoring,wholesale / refined,80.339400
+2023-09-01,Metro Manila SRA price monitoring,wholesale / washed,75.461400
 2023-09-01,Negros SRA Class B warehouse,La Carlota,52.516600
 2023-09-01,Negros SRA Class B warehouse,Negros mean (all mills),54.558826
 2023-09-01,Negros SRA Class B warehouse,Non-URC Negros,55.044690
@@ -506,9 +506,9 @@ date,source,series,php_per_kg
 2023-10-01,Metro Manila SRA price monitoring,retail / wet_market / raw,83.020000
 2023-10-01,Metro Manila SRA price monitoring,retail / wet_market / refined,91.440000
 2023-10-01,Metro Manila SRA price monitoring,retail / wet_market / washed,85.140000
-2023-10-01,Metro Manila SRA price monitoring,,67.611600
-2023-10-01,Metro Manila SRA price monitoring,,78.483400
-2023-10-01,Metro Manila SRA price monitoring,,73.512600
+2023-10-01,Metro Manila SRA price monitoring,wholesale / raw,67.611600
+2023-10-01,Metro Manila SRA price monitoring,wholesale / refined,78.483400
+2023-10-01,Metro Manila SRA price monitoring,wholesale / washed,73.512600
 2023-10-01,Negros SRA Class B warehouse,La Carlota,53.409550
 2023-10-01,Negros SRA Class B warehouse,Negros mean (all mills),53.411987
 2023-10-01,Negros SRA Class B warehouse,Non-URC Negros,53.425812
@@ -519,9 +519,9 @@ date,source,series,php_per_kg
 2023-11-01,Metro Manila SRA price monitoring,retail / wet_market / raw,81.480000
 2023-11-01,Metro Manila SRA price monitoring,retail / wet_market / refined,91.060000
 2023-11-01,Metro Manila SRA price monitoring,retail / wet_market / washed,84.620000
-2023-11-01,Metro Manila SRA price monitoring,,65.313200
-2023-11-01,Metro Manila SRA price monitoring,,76.534800
-2023-11-01,Metro Manila SRA price monitoring,,70.480400
+2023-11-01,Metro Manila SRA price monitoring,wholesale / raw,65.313200
+2023-11-01,Metro Manila SRA price monitoring,wholesale / refined,76.534800
+2023-11-01,Metro Manila SRA price monitoring,wholesale / washed,70.480400
 2023-11-01,Negros SRA Class B warehouse,La Carlota,52.525000
 2023-11-01,Negros SRA Class B warehouse,Negros mean (all mills),52.327769
 2023-11-01,Negros SRA Class B warehouse,Non-URC Negros,52.328933
@@ -532,9 +532,9 @@ date,source,series,php_per_kg
 2023-12-01,Metro Manila SRA price monitoring,retail / wet_market / raw,79.830000
 2023-12-01,Metro Manila SRA price monitoring,retail / wet_market / refined,88.720000
 2023-12-01,Metro Manila SRA price monitoring,retail / wet_market / washed,82.740000
-2023-12-01,Metro Manila SRA price monitoring,,62.442600
-2023-12-01,Metro Manila SRA price monitoring,,72.411600
-2023-12-01,Metro Manila SRA price monitoring,,66.700000
+2023-12-01,Metro Manila SRA price monitoring,wholesale / raw,62.442600
+2023-12-01,Metro Manila SRA price monitoring,wholesale / refined,72.411600
+2023-12-01,Metro Manila SRA price monitoring,wholesale / washed,66.700000
 2023-12-01,Negros SRA Class B warehouse,La Carlota,48.849240
 2023-12-01,Negros SRA Class B warehouse,Negros mean (all mills),48.978265
 2023-12-01,Negros SRA Class B warehouse,Non-URC Negros,49.062420
@@ -545,9 +545,9 @@ date,source,series,php_per_kg
 2024-01-01,Metro Manila SRA price monitoring,retail / wet_market / raw,77.660000
 2024-01-01,Metro Manila SRA price monitoring,retail / wet_market / refined,86.960000
 2024-01-01,Metro Manila SRA price monitoring,retail / wet_market / washed,81.750000
-2024-01-01,Metro Manila SRA price monitoring,,58.859000
-2024-01-01,Metro Manila SRA price monitoring,,70.431400
-2024-01-01,Metro Manila SRA price monitoring,,62.774200
+2024-01-01,Metro Manila SRA price monitoring,wholesale / raw,58.859000
+2024-01-01,Metro Manila SRA price monitoring,wholesale / refined,70.431400
+2024-01-01,Metro Manila SRA price monitoring,wholesale / washed,62.774200
 2024-01-01,Negros SRA Class B warehouse,La Carlota,48.316950
 2024-01-01,Negros SRA Class B warehouse,Negros mean (all mills),48.748192
 2024-01-01,Negros SRA Class B warehouse,Non-URC Negros,48.889765
@@ -558,9 +558,9 @@ date,source,series,php_per_kg
 2024-02-01,Metro Manila SRA price monitoring,retail / wet_market / raw,76.520000
 2024-02-01,Metro Manila SRA price monitoring,retail / wet_market / refined,86.270000
 2024-02-01,Metro Manila SRA price monitoring,retail / wet_market / washed,81.170000
-2024-02-01,Metro Manila SRA price monitoring,,58.292800
-2024-02-01,Metro Manila SRA price monitoring,,69.933400
-2024-02-01,Metro Manila SRA price monitoring,,62.019200
+2024-02-01,Metro Manila SRA price monitoring,wholesale / raw,58.292800
+2024-02-01,Metro Manila SRA price monitoring,wholesale / refined,69.933400
+2024-02-01,Metro Manila SRA price monitoring,wholesale / washed,62.019200
 2024-02-01,Negros SRA Class B warehouse,La Carlota,51.663300
 2024-02-01,Negros SRA Class B warehouse,Negros mean (all mills),51.542654
 2024-02-01,Negros SRA Class B warehouse,Non-URC Negros,51.547345
@@ -571,9 +571,9 @@ date,source,series,php_per_kg
 2024-03-01,Metro Manila SRA price monitoring,retail / wet_market / raw,76.330000
 2024-03-01,Metro Manila SRA price monitoring,retail / wet_market / refined,85.400000
 2024-03-01,Metro Manila SRA price monitoring,retail / wet_market / washed,79.510000
-2024-03-01,Metro Manila SRA price monitoring,,59.528600
-2024-03-01,Metro Manila SRA price monitoring,,71.377200
-2024-03-01,Metro Manila SRA price monitoring,,61.749200
+2024-03-01,Metro Manila SRA price monitoring,wholesale / raw,59.528600
+2024-03-01,Metro Manila SRA price monitoring,wholesale / refined,71.377200
+2024-03-01,Metro Manila SRA price monitoring,wholesale / washed,61.749200
 2024-03-01,Negros SRA Class B warehouse,La Carlota,55.816600
 2024-03-01,Negros SRA Class B warehouse,Negros mean (all mills),55.713781
 2024-03-01,Negros SRA Class B warehouse,Non-URC Negros,55.708255
@@ -584,9 +584,9 @@ date,source,series,php_per_kg
 2024-04-01,Metro Manila SRA price monitoring,retail / wet_market / raw,84.040000
 2024-04-01,Metro Manila SRA price monitoring,retail / wet_market / refined,93.240000
 2024-04-01,Metro Manila SRA price monitoring,retail / wet_market / washed,87.480000
-2024-04-01,Metro Manila SRA price monitoring,,60.484200
-2024-04-01,Metro Manila SRA price monitoring,,72.628600
-2024-04-01,Metro Manila SRA price monitoring,,62.596200
+2024-04-01,Metro Manila SRA price monitoring,wholesale / raw,60.484200
+2024-04-01,Metro Manila SRA price monitoring,wholesale / refined,72.628600
+2024-04-01,Metro Manila SRA price monitoring,wholesale / washed,62.596200
 2024-04-01,Negros SRA Class B warehouse,Negros mean (all mills),52.008383
 2024-04-01,Negros SRA Class B warehouse,Non-URC Negros,51.430060
 2024-04-01,Negros SRA Class B warehouse,URC cohort (fixed),54.900000
@@ -596,9 +596,9 @@ date,source,series,php_per_kg
 2024-05-01,Metro Manila SRA price monitoring,retail / wet_market / raw,77.040000
 2024-05-01,Metro Manila SRA price monitoring,retail / wet_market / refined,85.540000
 2024-05-01,Metro Manila SRA price monitoring,retail / wet_market / washed,79.110000
-2024-05-01,Metro Manila SRA price monitoring,,61.073400
-2024-05-01,Metro Manila SRA price monitoring,,73.489800
-2024-05-01,Metro Manila SRA price monitoring,,62.938000
+2024-05-01,Metro Manila SRA price monitoring,wholesale / raw,61.073400
+2024-05-01,Metro Manila SRA price monitoring,wholesale / refined,73.489800
+2024-05-01,Metro Manila SRA price monitoring,wholesale / washed,62.938000
 2024-05-01,Negros SRA Class B warehouse,Negros mean (all mills),49.689233
 2024-05-01,Negros SRA Class B warehouse,Non-URC Negros,49.689233
 2024-06-01,Metro Manila SRA price monitoring,retail / grocery_supermarket / raw,83.150000
@@ -607,36 +607,36 @@ date,source,series,php_per_kg
 2024-06-01,Metro Manila SRA price monitoring,retail / wet_market / raw,78.070000
 2024-06-01,Metro Manila SRA price monitoring,retail / wet_market / refined,86.730000
 2024-06-01,Metro Manila SRA price monitoring,retail / wet_market / washed,79.790000
-2024-06-01,Metro Manila SRA price monitoring,,60.940000
-2024-06-01,Metro Manila SRA price monitoring,,73.482400
-2024-06-01,Metro Manila SRA price monitoring,,63.138600
+2024-06-01,Metro Manila SRA price monitoring,wholesale / raw,60.940000
+2024-06-01,Metro Manila SRA price monitoring,wholesale / refined,73.482400
+2024-06-01,Metro Manila SRA price monitoring,wholesale / washed,63.138600
 2024-07-01,Metro Manila SRA price monitoring,retail / grocery_supermarket / raw,82.420000
 2024-07-01,Metro Manila SRA price monitoring,retail / grocery_supermarket / refined,92.600000
 2024-07-01,Metro Manila SRA price monitoring,retail / grocery_supermarket / washed,85.810000
 2024-07-01,Metro Manila SRA price monitoring,retail / wet_market / raw,77.500000
 2024-07-01,Metro Manila SRA price monitoring,retail / wet_market / refined,85.630000
 2024-07-01,Metro Manila SRA price monitoring,retail / wet_market / washed,79.620000
-2024-07-01,Metro Manila SRA price monitoring,,60.627400
-2024-07-01,Metro Manila SRA price monitoring,,73.263000
-2024-07-01,Metro Manila SRA price monitoring,,63.317400
+2024-07-01,Metro Manila SRA price monitoring,wholesale / raw,60.627400
+2024-07-01,Metro Manila SRA price monitoring,wholesale / refined,73.263000
+2024-07-01,Metro Manila SRA price monitoring,wholesale / washed,63.317400
 2024-08-01,Metro Manila SRA price monitoring,retail / grocery_supermarket / raw,82.240000
 2024-08-01,Metro Manila SRA price monitoring,retail / grocery_supermarket / refined,92.364000
 2024-08-01,Metro Manila SRA price monitoring,retail / grocery_supermarket / washed,84.794000
 2024-08-01,Metro Manila SRA price monitoring,retail / wet_market / raw,76.924000
 2024-08-01,Metro Manila SRA price monitoring,retail / wet_market / refined,84.662000
 2024-08-01,Metro Manila SRA price monitoring,retail / wet_market / washed,78.768000
-2024-08-01,Metro Manila SRA price monitoring,,60.506280
-2024-08-01,Metro Manila SRA price monitoring,,72.287520
-2024-08-01,Metro Manila SRA price monitoring,,63.288640
+2024-08-01,Metro Manila SRA price monitoring,wholesale / raw,60.506280
+2024-08-01,Metro Manila SRA price monitoring,wholesale / refined,72.287520
+2024-08-01,Metro Manila SRA price monitoring,wholesale / washed,63.288640
 2024-09-01,Metro Manila SRA price monitoring,retail / grocery_supermarket / raw,81.270000
 2024-09-01,Metro Manila SRA price monitoring,retail / grocery_supermarket / refined,91.600000
 2024-09-01,Metro Manila SRA price monitoring,retail / grocery_supermarket / washed,83.860000
 2024-09-01,Metro Manila SRA price monitoring,retail / wet_market / raw,76.890000
 2024-09-01,Metro Manila SRA price monitoring,retail / wet_market / refined,84.520000
 2024-09-01,Metro Manila SRA price monitoring,retail / wet_market / washed,79.350000
-2024-09-01,Metro Manila SRA price monitoring,,60.484400
-2024-09-01,Metro Manila SRA price monitoring,,71.868800
-2024-09-01,Metro Manila SRA price monitoring,,63.328550
+2024-09-01,Metro Manila SRA price monitoring,wholesale / raw,60.484400
+2024-09-01,Metro Manila SRA price monitoring,wholesale / refined,71.868800
+2024-09-01,Metro Manila SRA price monitoring,wholesale / washed,63.328550
 2024-09-01,Negros SRA Class B warehouse,Negros mean (all mills),54.419150
 2024-09-01,Negros SRA Class B warehouse,Non-URC Negros,54.419150
 2024-10-01,Metro Manila SRA price monitoring,retail / grocery_supermarket / raw,80.570000
@@ -645,9 +645,9 @@ date,source,series,php_per_kg
 2024-10-01,Metro Manila SRA price monitoring,retail / wet_market / raw,76.170000
 2024-10-01,Metro Manila SRA price monitoring,retail / wet_market / refined,84.590000
 2024-10-01,Metro Manila SRA price monitoring,retail / wet_market / washed,78.310000
-2024-10-01,Metro Manila SRA price monitoring,,60.520040
-2024-10-01,Metro Manila SRA price monitoring,,71.827560
-2024-10-01,Metro Manila SRA price monitoring,,64.091400
+2024-10-01,Metro Manila SRA price monitoring,wholesale / raw,60.520040
+2024-10-01,Metro Manila SRA price monitoring,wholesale / refined,71.827560
+2024-10-01,Metro Manila SRA price monitoring,wholesale / washed,64.091400
 2024-10-01,Negros SRA Class B warehouse,La Carlota,54.829950
 2024-10-01,Negros SRA Class B warehouse,Negros mean (all mills),56.025585
 2024-10-01,Negros SRA Class B warehouse,Non-URC Negros,56.424956
@@ -658,9 +658,9 @@ date,source,series,php_per_kg
 2024-11-01,Metro Manila SRA price monitoring,retail / wet_market / raw,74.700000
 2024-11-01,Metro Manila SRA price monitoring,retail / wet_market / refined,83.600000
 2024-11-01,Metro Manila SRA price monitoring,retail / wet_market / washed,77.210000
-2024-11-01,Metro Manila SRA price monitoring,,61.015650
-2024-11-01,Metro Manila SRA price monitoring,,71.465700
-2024-11-01,Metro Manila SRA price monitoring,,65.546450
+2024-11-01,Metro Manila SRA price monitoring,wholesale / raw,61.015650
+2024-11-01,Metro Manila SRA price monitoring,wholesale / refined,71.465700
+2024-11-01,Metro Manila SRA price monitoring,wholesale / washed,65.546450
 2024-11-01,Negros SRA Class B warehouse,La Carlota,52.013600
 2024-11-01,Negros SRA Class B warehouse,Negros mean (all mills),53.017160
 2024-11-01,Negros SRA Class B warehouse,Non-URC Negros,53.274125
@@ -671,9 +671,9 @@ date,source,series,php_per_kg
 2024-12-01,Metro Manila SRA price monitoring,retail / wet_market / raw,74.230000
 2024-12-01,Metro Manila SRA price monitoring,retail / wet_market / refined,82.960000
 2024-12-01,Metro Manila SRA price monitoring,retail / wet_market / washed,76.460000
-2024-12-01,Metro Manila SRA price monitoring,,61.050000
-2024-12-01,Metro Manila SRA price monitoring,,71.512600
-2024-12-01,Metro Manila SRA price monitoring,,65.778600
+2024-12-01,Metro Manila SRA price monitoring,wholesale / raw,61.050000
+2024-12-01,Metro Manila SRA price monitoring,wholesale / refined,71.512600
+2024-12-01,Metro Manila SRA price monitoring,wholesale / washed,65.778600
 2024-12-01,Negros SRA Class B warehouse,La Carlota,50.304250
 2024-12-01,Negros SRA Class B warehouse,Negros mean (all mills),50.469086
 2024-12-01,Negros SRA Class B warehouse,Non-URC Negros,50.580166
@@ -684,9 +684,9 @@ date,source,series,php_per_kg
 2025-01-01,Metro Manila SRA price monitoring,retail / wet_market / raw,74.430000
 2025-01-01,Metro Manila SRA price monitoring,retail / wet_market / refined,83.120000
 2025-01-01,Metro Manila SRA price monitoring,retail / wet_market / washed,77.180000
-2025-01-01,Metro Manila SRA price monitoring,,61.218800
-2025-01-01,Metro Manila SRA price monitoring,,71.412600
-2025-01-01,Metro Manila SRA price monitoring,,65.985800
+2025-01-01,Metro Manila SRA price monitoring,wholesale / raw,61.218800
+2025-01-01,Metro Manila SRA price monitoring,wholesale / refined,71.412600
+2025-01-01,Metro Manila SRA price monitoring,wholesale / washed,65.985800
 2025-01-01,Negros SRA Class B warehouse,La Carlota,55.602200
 2025-01-01,Negros SRA Class B warehouse,Negros mean (all mills),55.610864
 2025-01-01,Negros SRA Class B warehouse,Non-URC Negros,55.584385
@@ -697,9 +697,9 @@ date,source,series,php_per_kg
 2025-02-01,Metro Manila SRA price monitoring,retail / wet_market / raw,74.370000
 2025-02-01,Metro Manila SRA price monitoring,retail / wet_market / refined,82.910000
 2025-02-01,Metro Manila SRA price monitoring,retail / wet_market / washed,77.350000
-2025-02-01,Metro Manila SRA price monitoring,,62.428200
-2025-02-01,Metro Manila SRA price monitoring,,72.137600
-2025-02-01,Metro Manila SRA price monitoring,,66.050000
+2025-02-01,Metro Manila SRA price monitoring,wholesale / raw,62.428200
+2025-02-01,Metro Manila SRA price monitoring,wholesale / refined,72.137600
+2025-02-01,Metro Manila SRA price monitoring,wholesale / washed,66.050000
 2025-02-01,Negros SRA Class B warehouse,La Carlota,58.659400
 2025-02-01,Negros SRA Class B warehouse,Negros mean (all mills),58.746374
 2025-02-01,Negros SRA Class B warehouse,Non-URC Negros,58.853209
@@ -710,9 +710,9 @@ date,source,series,php_per_kg
 2025-03-01,Metro Manila SRA price monitoring,retail / wet_market / raw,76.170000
 2025-03-01,Metro Manila SRA price monitoring,retail / wet_market / refined,83.460000
 2025-03-01,Metro Manila SRA price monitoring,retail / wet_market / washed,78.960000
-2025-03-01,Metro Manila SRA price monitoring,,64.682400
-2025-03-01,Metro Manila SRA price monitoring,,73.967000
-2025-03-01,Metro Manila SRA price monitoring,,65.998000
+2025-03-01,Metro Manila SRA price monitoring,wholesale / raw,64.682400
+2025-03-01,Metro Manila SRA price monitoring,wholesale / refined,73.967000
+2025-03-01,Metro Manila SRA price monitoring,wholesale / washed,65.998000
 2025-03-01,Negros SRA Class B warehouse,La Carlota,55.623640
 2025-03-01,Negros SRA Class B warehouse,Negros mean (all mills),55.850747
 2025-03-01,Negros SRA Class B warehouse,Non-URC Negros,56.021036
@@ -723,9 +723,9 @@ date,source,series,php_per_kg
 2025-04-01,Metro Manila SRA price monitoring,retail / wet_market / raw,76.500000
 2025-04-01,Metro Manila SRA price monitoring,retail / wet_market / refined,83.180000
 2025-04-01,Metro Manila SRA price monitoring,retail / wet_market / washed,79.270000
-2025-04-01,Metro Manila SRA price monitoring,,64.000000
-2025-04-01,Metro Manila SRA price monitoring,,74.455000
-2025-04-01,Metro Manila SRA price monitoring,,65.730800
+2025-04-01,Metro Manila SRA price monitoring,wholesale / raw,64.000000
+2025-04-01,Metro Manila SRA price monitoring,wholesale / refined,74.455000
+2025-04-01,Metro Manila SRA price monitoring,wholesale / washed,65.730800
 2025-04-01,Negros SRA Class B warehouse,La Carlota,51.931867
 2025-04-01,Negros SRA Class B warehouse,Negros mean (all mills),52.684906
 2025-04-01,Negros SRA Class B warehouse,Non-URC Negros,52.857074
@@ -736,9 +736,9 @@ date,source,series,php_per_kg
 2025-05-01,Metro Manila SRA price monitoring,retail / wet_market / raw,75.650000
 2025-05-01,Metro Manila SRA price monitoring,retail / wet_market / refined,83.010000
 2025-05-01,Metro Manila SRA price monitoring,retail / wet_market / washed,78.110000
-2025-05-01,Metro Manila SRA price monitoring,,63.078800
-2025-05-01,Metro Manila SRA price monitoring,,73.391800
-2025-05-01,Metro Manila SRA price monitoring,,65.174600
+2025-05-01,Metro Manila SRA price monitoring,wholesale / raw,63.078800
+2025-05-01,Metro Manila SRA price monitoring,wholesale / refined,73.391800
+2025-05-01,Metro Manila SRA price monitoring,wholesale / washed,65.174600
 2025-05-01,Negros SRA Class B warehouse,La Carlota,53.963500
 2025-05-01,Negros SRA Class B warehouse,Negros mean (all mills),54.447938
 2025-05-01,Negros SRA Class B warehouse,Non-URC Negros,54.608406
@@ -749,9 +749,9 @@ date,source,series,php_per_kg
 2025-06-01,Metro Manila SRA price monitoring,retail / wet_market / raw,74.810000
 2025-06-01,Metro Manila SRA price monitoring,retail / wet_market / refined,83.560000
 2025-06-01,Metro Manila SRA price monitoring,retail / wet_market / washed,77.810000
-2025-06-01,Metro Manila SRA price monitoring,,62.781400
-2025-06-01,Metro Manila SRA price monitoring,,72.789200
-2025-06-01,Metro Manila SRA price monitoring,,64.891000
+2025-06-01,Metro Manila SRA price monitoring,wholesale / raw,62.781400
+2025-06-01,Metro Manila SRA price monitoring,wholesale / refined,72.789200
+2025-06-01,Metro Manila SRA price monitoring,wholesale / washed,64.891000
 2025-06-01,Negros SRA Class B warehouse,Negros mean (all mills),54.313248
 2025-06-01,Negros SRA Class B warehouse,Non-URC Negros,54.459896
 2025-06-01,Negros SRA Class B warehouse,URC cohort (fixed),53.653333
@@ -761,150 +761,150 @@ date,source,series,php_per_kg
 2025-07-01,Metro Manila SRA price monitoring,retail / wet_market / raw,74.480000
 2025-07-01,Metro Manila SRA price monitoring,retail / wet_market / refined,83.370000
 2025-07-01,Metro Manila SRA price monitoring,retail / wet_market / washed,77.640000
-2025-07-01,Metro Manila SRA price monitoring,,62.453200
-2025-07-01,Metro Manila SRA price monitoring,,72.778200
-2025-07-01,Metro Manila SRA price monitoring,,64.807200
+2025-07-01,Metro Manila SRA price monitoring,wholesale / raw,62.453200
+2025-07-01,Metro Manila SRA price monitoring,wholesale / refined,72.778200
+2025-07-01,Metro Manila SRA price monitoring,wholesale / washed,64.807200
 2025-08-01,Metro Manila SRA price monitoring,retail / grocery_supermarket / raw,79.210000
 2025-08-01,Metro Manila SRA price monitoring,retail / grocery_supermarket / refined,89.370000
 2025-08-01,Metro Manila SRA price monitoring,retail / grocery_supermarket / washed,82.610000
 2025-08-01,Metro Manila SRA price monitoring,retail / wet_market / raw,75.030000
 2025-08-01,Metro Manila SRA price monitoring,retail / wet_market / refined,84.170000
 2025-08-01,Metro Manila SRA price monitoring,retail / wet_market / washed,78.350000
-2025-08-01,Metro Manila SRA price monitoring,,61.458600
-2025-08-01,Metro Manila SRA price monitoring,,70.917600
-2025-08-01,Metro Manila SRA price monitoring,,64.222800
+2025-08-01,Metro Manila SRA price monitoring,wholesale / raw,61.458600
+2025-08-01,Metro Manila SRA price monitoring,wholesale / refined,70.917600
+2025-08-01,Metro Manila SRA price monitoring,wholesale / washed,64.222800
 2025-09-01,Metro Manila SRA price monitoring,retail / grocery_supermarket / raw,79.360000
 2025-09-01,Metro Manila SRA price monitoring,retail / grocery_supermarket / refined,89.270000
 2025-09-01,Metro Manila SRA price monitoring,retail / grocery_supermarket / washed,82.610000
 2025-09-01,Metro Manila SRA price monitoring,retail / wet_market / raw,76.230000
 2025-09-01,Metro Manila SRA price monitoring,retail / wet_market / refined,84.640000
 2025-09-01,Metro Manila SRA price monitoring,retail / wet_market / washed,79.080000
-2025-09-01,Metro Manila SRA price monitoring,,60.243800
-2025-09-01,Metro Manila SRA price monitoring,,69.547000
-2025-09-01,Metro Manila SRA price monitoring,,63.500000
+2025-09-01,Metro Manila SRA price monitoring,wholesale / raw,60.243800
+2025-09-01,Metro Manila SRA price monitoring,wholesale / refined,69.547000
+2025-09-01,Metro Manila SRA price monitoring,wholesale / washed,63.500000
 2025-10-01,Metro Manila SRA price monitoring,retail / grocery_supermarket / raw,79.420000
 2025-10-01,Metro Manila SRA price monitoring,retail / grocery_supermarket / refined,88.710000
 2025-10-01,Metro Manila SRA price monitoring,retail / grocery_supermarket / washed,82.430000
 2025-10-01,Metro Manila SRA price monitoring,retail / wet_market / raw,74.860000
 2025-10-01,Metro Manila SRA price monitoring,retail / wet_market / refined,83.390000
 2025-10-01,Metro Manila SRA price monitoring,retail / wet_market / washed,77.860000
-2025-10-01,Metro Manila SRA price monitoring,,59.764800
-2025-10-01,Metro Manila SRA price monitoring,,68.676000
-2025-10-01,Metro Manila SRA price monitoring,,63.128600
+2025-10-01,Metro Manila SRA price monitoring,wholesale / raw,59.764800
+2025-10-01,Metro Manila SRA price monitoring,wholesale / refined,68.676000
+2025-10-01,Metro Manila SRA price monitoring,wholesale / washed,63.128600
 2025-11-01,Metro Manila SRA price monitoring,retail / grocery_supermarket / raw,79.220000
 2025-11-01,Metro Manila SRA price monitoring,retail / grocery_supermarket / refined,88.560000
 2025-11-01,Metro Manila SRA price monitoring,retail / grocery_supermarket / washed,82.390000
 2025-11-01,Metro Manila SRA price monitoring,retail / wet_market / raw,73.250000
 2025-11-01,Metro Manila SRA price monitoring,retail / wet_market / refined,81.380000
 2025-11-01,Metro Manila SRA price monitoring,retail / wet_market / washed,76.320000
-2025-11-01,Metro Manila SRA price monitoring,,58.643800
-2025-11-01,Metro Manila SRA price monitoring,,67.543800
-2025-11-01,Metro Manila SRA price monitoring,,62.392800
+2025-11-01,Metro Manila SRA price monitoring,wholesale / raw,58.643800
+2025-11-01,Metro Manila SRA price monitoring,wholesale / refined,67.543800
+2025-11-01,Metro Manila SRA price monitoring,wholesale / washed,62.392800
 2025-12-01,Metro Manila SRA price monitoring,retail / grocery_supermarket / raw,79.120000
 2025-12-01,Metro Manila SRA price monitoring,retail / grocery_supermarket / refined,88.430000
 2025-12-01,Metro Manila SRA price monitoring,retail / grocery_supermarket / washed,82.350000
 2025-12-01,Metro Manila SRA price monitoring,retail / wet_market / raw,73.310000
 2025-12-01,Metro Manila SRA price monitoring,retail / wet_market / refined,81.230000
 2025-12-01,Metro Manila SRA price monitoring,retail / wet_market / washed,75.960000
-2025-12-01,Metro Manila SRA price monitoring,,58.268800
-2025-12-01,Metro Manila SRA price monitoring,,67.418800
-2025-12-01,Metro Manila SRA price monitoring,,62.250000
+2025-12-01,Metro Manila SRA price monitoring,wholesale / raw,58.268800
+2025-12-01,Metro Manila SRA price monitoring,wholesale / refined,67.418800
+2025-12-01,Metro Manila SRA price monitoring,wholesale / washed,62.250000
 2026-01-01,Metro Manila SRA price monitoring,retail / grocery_supermarket / raw,78.970000
 2026-01-01,Metro Manila SRA price monitoring,retail / grocery_supermarket / refined,88.270000
 2026-01-01,Metro Manila SRA price monitoring,retail / grocery_supermarket / washed,82.170000
 2026-01-01,Metro Manila SRA price monitoring,retail / wet_market / raw,73.250000
 2026-01-01,Metro Manila SRA price monitoring,retail / wet_market / refined,80.780000
 2026-01-01,Metro Manila SRA price monitoring,retail / wet_market / washed,75.510000
-2026-01-01,Metro Manila SRA price monitoring,,57.555000
-2026-01-01,Metro Manila SRA price monitoring,,66.896400
-2026-01-01,Metro Manila SRA price monitoring,,61.291400
+2026-01-01,Metro Manila SRA price monitoring,wholesale / raw,57.555000
+2026-01-01,Metro Manila SRA price monitoring,wholesale / refined,66.896400
+2026-01-01,Metro Manila SRA price monitoring,wholesale / washed,61.291400
 2026-02-01,Metro Manila SRA price monitoring,retail / grocery_supermarket / raw,78.360000
 2026-02-01,Metro Manila SRA price monitoring,retail / grocery_supermarket / refined,87.400000
 2026-02-01,Metro Manila SRA price monitoring,retail / grocery_supermarket / washed,81.030000
 2026-02-01,Metro Manila SRA price monitoring,retail / wet_market / raw,72.170000
 2026-02-01,Metro Manila SRA price monitoring,retail / wet_market / refined,79.950000
 2026-02-01,Metro Manila SRA price monitoring,retail / wet_market / washed,74.640000
-2026-02-01,Metro Manila SRA price monitoring,,57.162600
-2026-02-01,Metro Manila SRA price monitoring,,66.981200
-2026-02-01,Metro Manila SRA price monitoring,,60.071400
+2026-02-01,Metro Manila SRA price monitoring,wholesale / raw,57.162600
+2026-02-01,Metro Manila SRA price monitoring,wholesale / refined,66.981200
+2026-02-01,Metro Manila SRA price monitoring,wholesale / washed,60.071400
 2026-03-01,Metro Manila SRA price monitoring,retail / grocery_supermarket / raw,77.800000
 2026-03-01,Metro Manila SRA price monitoring,retail / grocery_supermarket / refined,87.130000
 2026-03-01,Metro Manila SRA price monitoring,retail / grocery_supermarket / washed,80.770000
 2026-03-01,Metro Manila SRA price monitoring,retail / wet_market / raw,72.690000
 2026-03-01,Metro Manila SRA price monitoring,retail / wet_market / refined,79.850000
 2026-03-01,Metro Manila SRA price monitoring,retail / wet_market / washed,75.620000
-2026-03-01,Metro Manila SRA price monitoring,,57.225000
-2026-03-01,Metro Manila SRA price monitoring,,67.781200
-2026-03-01,Metro Manila SRA price monitoring,,60.400000
+2026-03-01,Metro Manila SRA price monitoring,wholesale / raw,57.225000
+2026-03-01,Metro Manila SRA price monitoring,wholesale / refined,67.781200
+2026-03-01,Metro Manila SRA price monitoring,wholesale / washed,60.400000
 2026-04-01,Metro Manila SRA price monitoring,retail / grocery_supermarket / raw,77.700000
 2026-04-01,Metro Manila SRA price monitoring,retail / grocery_supermarket / refined,87.130000
 2026-04-01,Metro Manila SRA price monitoring,retail / grocery_supermarket / washed,80.590000
 2026-04-01,Metro Manila SRA price monitoring,retail / wet_market / raw,73.890000
 2026-04-01,Metro Manila SRA price monitoring,retail / wet_market / refined,79.750000
 2026-04-01,Metro Manila SRA price monitoring,retail / wet_market / washed,75.660000
-2026-04-01,Metro Manila SRA price monitoring,,56.614200
-2026-04-01,Metro Manila SRA price monitoring,,68.072000
-2026-04-01,Metro Manila SRA price monitoring,,59.728000
+2026-04-01,Metro Manila SRA price monitoring,wholesale / raw,56.614200
+2026-04-01,Metro Manila SRA price monitoring,wholesale / refined,68.072000
+2026-04-01,Metro Manila SRA price monitoring,wholesale / washed,59.728000
 2026-05-01,Metro Manila SRA price monitoring,retail / grocery_supermarket / raw,77.880000
 2026-05-01,Metro Manila SRA price monitoring,retail / grocery_supermarket / refined,87.200000
 2026-05-01,Metro Manila SRA price monitoring,retail / grocery_supermarket / washed,81.150000
 2026-05-01,Metro Manila SRA price monitoring,retail / wet_market / raw,73.710000
 2026-05-01,Metro Manila SRA price monitoring,retail / wet_market / refined,80.220000
 2026-05-01,Metro Manila SRA price monitoring,retail / wet_market / washed,75.740000
-2026-05-01,Metro Manila SRA price monitoring,,55.355000
-2026-05-01,Metro Manila SRA price monitoring,,67.115000
-2026-05-01,Metro Manila SRA price monitoring,,58.535800
+2026-05-01,Metro Manila SRA price monitoring,wholesale / raw,55.355000
+2026-05-01,Metro Manila SRA price monitoring,wholesale / refined,67.115000
+2026-05-01,Metro Manila SRA price monitoring,wholesale / washed,58.535800
 2026-06-01,Metro Manila SRA price monitoring,retail / grocery_supermarket / raw,78.090000
 2026-06-01,Metro Manila SRA price monitoring,retail / grocery_supermarket / refined,86.770000
 2026-06-01,Metro Manila SRA price monitoring,retail / grocery_supermarket / washed,81.100000
 2026-06-01,Metro Manila SRA price monitoring,retail / wet_market / raw,74.710000
 2026-06-01,Metro Manila SRA price monitoring,retail / wet_market / refined,81.920000
 2026-06-01,Metro Manila SRA price monitoring,retail / wet_market / washed,76.250000
-2026-06-01,Metro Manila SRA price monitoring,,55.262600
-2026-06-01,Metro Manila SRA price monitoring,,66.765600
-2026-06-01,Metro Manila SRA price monitoring,,58.032200
+2026-06-01,Metro Manila SRA price monitoring,wholesale / raw,55.262600
+2026-06-01,Metro Manila SRA price monitoring,wholesale / refined,66.765600
+2026-06-01,Metro Manila SRA price monitoring,wholesale / washed,58.032200
 2026-07-01,Metro Manila SRA price monitoring,retail / grocery_supermarket / raw,78.290000
 2026-07-01,Metro Manila SRA price monitoring,retail / grocery_supermarket / refined,86.880000
 2026-07-01,Metro Manila SRA price monitoring,retail / grocery_supermarket / washed,81.020000
 2026-07-01,Metro Manila SRA price monitoring,retail / wet_market / raw,74.810000
 2026-07-01,Metro Manila SRA price monitoring,retail / wet_market / refined,81.760000
 2026-07-01,Metro Manila SRA price monitoring,retail / wet_market / washed,76.630000
-2026-07-01,Metro Manila SRA price monitoring,,55.861800
-2026-07-01,Metro Manila SRA price monitoring,,66.703800
-2026-07-01,Metro Manila SRA price monitoring,,59.435600
+2026-07-01,Metro Manila SRA price monitoring,wholesale / raw,55.861800
+2026-07-01,Metro Manila SRA price monitoring,wholesale / refined,66.703800
+2026-07-01,Metro Manila SRA price monitoring,wholesale / washed,59.435600
 2026-08-01,Metro Manila SRA price monitoring,retail / grocery_supermarket / raw,78.340000
 2026-08-01,Metro Manila SRA price monitoring,retail / grocery_supermarket / refined,86.950000
 2026-08-01,Metro Manila SRA price monitoring,retail / grocery_supermarket / washed,81.150000
 2026-08-01,Metro Manila SRA price monitoring,retail / wet_market / raw,74.170000
 2026-08-01,Metro Manila SRA price monitoring,retail / wet_market / refined,81.750000
 2026-08-01,Metro Manila SRA price monitoring,retail / wet_market / washed,76.110000
-2026-08-01,Metro Manila SRA price monitoring,,56.291600
-2026-08-01,Metro Manila SRA price monitoring,,66.437600
-2026-08-01,Metro Manila SRA price monitoring,,61.123800
+2026-08-01,Metro Manila SRA price monitoring,wholesale / raw,56.291600
+2026-08-01,Metro Manila SRA price monitoring,wholesale / refined,66.437600
+2026-08-01,Metro Manila SRA price monitoring,wholesale / washed,61.123800
 2026-09-01,Metro Manila SRA price monitoring,retail / grocery_supermarket / raw,78.460000
 2026-09-01,Metro Manila SRA price monitoring,retail / grocery_supermarket / refined,87.110000
 2026-09-01,Metro Manila SRA price monitoring,retail / grocery_supermarket / washed,81.350000
 2026-09-01,Metro Manila SRA price monitoring,retail / wet_market / raw,73.850000
 2026-09-01,Metro Manila SRA price monitoring,retail / wet_market / refined,81.540000
 2026-09-01,Metro Manila SRA price monitoring,retail / wet_market / washed,76.730000
-2026-09-01,Metro Manila SRA price monitoring,,56.475600
-2026-09-01,Metro Manila SRA price monitoring,,66.893800
-2026-09-01,Metro Manila SRA price monitoring,,61.896400
+2026-09-01,Metro Manila SRA price monitoring,wholesale / raw,56.475600
+2026-09-01,Metro Manila SRA price monitoring,wholesale / refined,66.893800
+2026-09-01,Metro Manila SRA price monitoring,wholesale / washed,61.896400
 2026-10-01,Metro Manila SRA price monitoring,retail / grocery_supermarket / raw,78.620000
 2026-10-01,Metro Manila SRA price monitoring,retail / grocery_supermarket / refined,87.260000
 2026-10-01,Metro Manila SRA price monitoring,retail / grocery_supermarket / washed,81.290000
 2026-10-01,Metro Manila SRA price monitoring,retail / wet_market / raw,74.310000
 2026-10-01,Metro Manila SRA price monitoring,retail / wet_market / refined,81.450000
 2026-10-01,Metro Manila SRA price monitoring,retail / wet_market / washed,76.460000
-2026-10-01,Metro Manila SRA price monitoring,,56.959800
-2026-10-01,Metro Manila SRA price monitoring,,66.962600
-2026-10-01,Metro Manila SRA price monitoring,,62.244200
+2026-10-01,Metro Manila SRA price monitoring,wholesale / raw,56.959800
+2026-10-01,Metro Manila SRA price monitoring,wholesale / refined,66.962600
+2026-10-01,Metro Manila SRA price monitoring,wholesale / washed,62.244200
 2026-11-01,Metro Manila SRA price monitoring,retail / grocery_supermarket / raw,78.805000
 2026-11-01,Metro Manila SRA price monitoring,retail / grocery_supermarket / refined,87.250000
 2026-11-01,Metro Manila SRA price monitoring,retail / grocery_supermarket / washed,81.225000
 2026-11-01,Metro Manila SRA price monitoring,retail / wet_market / raw,75.075000
 2026-11-01,Metro Manila SRA price monitoring,retail / wet_market / refined,81.810000
 2026-11-01,Metro Manila SRA price monitoring,retail / wet_market / washed,76.597500
-2026-11-01,Metro Manila SRA price monitoring,,59.668800
-2026-11-01,Metro Manila SRA price monitoring,,69.037600
-2026-11-01,Metro Manila SRA price monitoring,,63.878600
+2026-11-01,Metro Manila SRA price monitoring,wholesale / raw,59.668800
+2026-11-01,Metro Manila SRA price monitoring,wholesale / refined,69.037600
+2026-11-01,Metro Manila SRA price monitoring,wholesale / washed,63.878600

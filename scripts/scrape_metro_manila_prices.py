@@ -221,6 +221,11 @@ def main():
     if not records:
         raise RuntimeError("All documents failed extraction; inspect metro_manila_pdf_audit.csv")
     panel = aggregate(records)
+    # Manually verified full final crop-year table; supersedes faulty text extraction.
+    verified = pd.read_csv(OUT / "metro_manila_verified_2022_2023.csv", keep_default_na=False)
+    panel = pd.concat([panel.loc[~panel.date.between("2022-09-01", "2023-08-01")], verified], ignore_index=True)
+    panel = panel.sort_values(["date", "price_level", "retail_channel", "sugar_type", "statistic"])
+
     panel.to_csv(OUT / "metro_manila_prices_monthly.csv", index=False, float_format="%.6f")
     # Research-ready averages only; channel remains separate (no unweighted market pooling).
     avg = panel.loc[panel.statistic == "average", [
